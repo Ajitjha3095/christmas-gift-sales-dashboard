@@ -1,9 +1,6 @@
 <div align="center">
-  
-  # Christmas Gift Sales Analysis | Multi-Platform BI Dashboard
 
-  
-
+# Christmas Gift Sales Analysis | Multi-Platform BI Dashboard
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
@@ -12,14 +9,13 @@
 [![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/ajitjha01/christmas-gift-sales-india-2025)
 ![Status](https://img.shields.io/badge/Season-2025%20Complete-success)
 
+**Data Sourcing → Validation → Data Preparation → KPI Modelling → Visualization → Insights**
+
 </div>
+
 An end-to-end retail analytics project on **Christmas-season gift purchases across eight Indian cities**. The same analysis was built in **Microsoft Power BI**, **Tableau** and **Google Looker Studio**. It covers when customers buy, what they buy, who they buy for, where demand is concentrated, and how discounts and services such as gift wrapping affect order value.
 
-### Data Generation → Cleaning → Feature Engineering → KPI Modelling → Visualization → BI Dashboards
-
 > **One dataset · Three BI tools · 1,500 orders · ₹2.99M revenue · 15+ business insights**
-> 
-> **GitHub repository:** [`christmas-gift-sales-dashboard`](https://github.com/Ajitjha3095/christmas-gift-sales-dashboard)
 
 ---
 
@@ -80,27 +76,27 @@ Gift retailers make a large part of their annual revenue in a short holiday wind
 
 | Platform | Access |
 |---|---|
-| Tableau Public | [View Interactive Dashboard](https://public.tableau.com/app/profile/ajit.jha/viz/ChristmasGiftSalesDashboard/Dashboard1) |
+| Tableau Public | [View Interactive Dashboard](https://public.tableau.com/app/profile/ajit.jha/viz/ChristmasGiftSalesDashboard/Dashboard1) · [Workbook `.twb`](2025/Dashboard/Christmas%20Gift%20Sales%20Dashboard.twb) |
 | Looker Studio | [View Interactive Dashboard](https://datastudio.google.com/s/gpO4v6dLrNk) |
-| Power BI | [Download `.pbix`](Dashboard/) |
+| Power BI | [Download `.pbix`](2025/Dashboard/Christmas%20Gift%20Sales%20Dashboard.pbix) |
 | Dataset | [Kaggle: Christmas Gift Sales India 2025](https://www.kaggle.com/datasets/ajitjha01/christmas-gift-sales-india-2025) |
 
 <details open>
 <summary><b>Power BI</b></summary>
 
-![Power BI Dashboard](Screenshots/powerbi_dashboard.jpg)
+![Power BI Dashboard](2025/Screenshots/powerbi_dashboard.jpg)
 </details>
 
 <details>
 <summary><b>Tableau</b> (click to expand)</summary>
 
-![Tableau Dashboard](Screenshots/tableau_dashboard.jpg)
+![Tableau Dashboard](2025/Screenshots/tableau_dashboard.jpg)
 </details>
 
 <details>
 <summary><b>Looker Studio</b> (click to expand)</summary>
 
-![Looker Studio Dashboard](Screenshots/looker_dashboard.jpg)
+![Looker Studio Dashboard](2025/Screenshots/looker_dashboard.jpg)
 </details>
 
 ---
@@ -110,7 +106,7 @@ Gift retailers make a large part of their annual revenue in a short holiday wind
 | Attribute | Detail |
 |---|---|
 | Source | [Kaggle: Christmas Gift Sales India 2025](https://www.kaggle.com/datasets/ajitjha01/christmas-gift-sales-india-2025) |
-| File | [`data/christmas_gift_sales.csv`](data/christmas_gift_sales.csv) |
+| File | [`christmas_gift_sales.csv`](2025/data/christmas_gift_sales.csv) |
 | Records | 1,500 orders (one row per order) |
 | Fields | 16 (10 categorical, 5 numeric, 1 date) |
 | Period | 1–24 December 2025 |
@@ -169,12 +165,12 @@ flowchart LR
 | **2. Data Sourcing** | Downloaded the Christmas Gift Sales India 2025 dataset (1,500 orders, 16 fields) from Kaggle | `data/christmas_gift_sales.csv` |
 | **3. Data Profiling & Validation** | Checked row counts, data types, value ranges, missing values and duplicate Order IDs. Verified that `TotalAmount = Quantity × UnitPrice × (1 − Discount)` | Clean, validated dataset |
 | **4. Data Preparation** | Set data types in Power Query (date, whole number, text) and used the date hierarchy for daily trends. Confirmed revenue columns use **Sum** and not **Count** | Analysis-ready model |
-| **5. KPI Development** | Built 6 measures in DAX: Total Sales, Total Orders, Units Sold, AOV, Gift Wrap Orders and Gift Wrap %. Built the same logic as calculated fields in Tableau and Looker Studio | [`Measures_and_Formulas.md`](Docs/Measures_and_Formulas.md) |
+| **5. KPI Development** | Built 6 measures in DAX: Total Sales, Total Orders, Units Sold, AOV, Gift Wrap Orders and Gift Wrap %. Built the same logic as calculated fields in Tableau and Looker Studio | [`Measures_and_Formulas.md`](2025/Docs/Measures_and_Formulas.md) |
 | **6. Dashboard Wireframing** | Designed a one-page layout and cut a first draft of 8 visuals down to 5 core visuals to make the page easier to read | Layout blueprint |
 | **7. Build in Power BI** | Created KPI cards, line/area, bar and donut charts. Added slicers and cross-filtering, and applied consistent formatting (₹, thousands, sorted bars) | Power BI dashboard |
 | **8. Rebuild in Tableau & Looker** | Rebuilt the same layout and KPIs in Tableau Public and Looker Studio | 2 published dashboards |
 | **9. Cross-Tool Reconciliation** | Compared every KPI and chart total across the three tools and Excel. Found and fixed filter-scope and aggregation errors | Matching numbers in every tool |
-| **10. Insights & Recommendations** | Analysed segments beyond the dashboard (discounts, AOV, premium mix, city efficiency) and turned the findings into actions | Sections 8 and 9 of this README |
+| **10. Insights & Recommendations** | Analysed segments beyond the dashboard (discounts, AOV, premium mix, city efficiency) and turned the findings into actions | Sections 8–9 and [`Insights_2025.md`](2025/Docs/Insights_2025.md) |
 | **11. Publish & Document** | Published to Tableau Public and Looker Studio, released the dataset on Kaggle, and documented everything on GitHub | This repository |
 
 ---
@@ -190,7 +186,7 @@ flowchart LR
 | Gift Wrap Orders | Orders with gift wrapping | `CALCULATE(COUNTROWS(GiftSales), GiftSales[GiftWrap] = "Yes")` |
 | Gift Wrap % | Share of orders with gift wrapping | `DIVIDE([Gift Wrap Orders], [Total Orders], 0)` |
 
-Equivalent formulas for Tableau, Looker Studio and Excel: [`Docs/Measures_and_Formulas.md`](Docs/Measures_and_Formulas.md)
+Equivalent formulas for Tableau, Looker Studio and Excel: [`Measures_and_Formulas.md`](2025/Docs/Measures_and_Formulas.md)
 
 ---
 
@@ -362,26 +358,38 @@ Equivalent formulas for Tableau, Looker Studio and Excel: [`Docs/Measures_and_Fo
 ```
 christmas-gift-sales-dashboard/
 │
-├── README.md                           Project documentation
-├── LICENSE                             MIT License
-├── 2025  
-  └── data/
-  │   └── christmas_gift_sales.csv        Source dataset (Kaggle)
-  │
-  ├── Dashboard/
-  │   └── Power BI (.pbix) and Tableau (.twbx) files
-  │
-  ├── Docs/
-       ├── Measures_and_Formulas.md        DAX, Tableau, Looker & Excel formulas
-       └── Insights_2025.md                Detailed analysis tables
-   │
-       └── Screenshots/
-      ├── powerbi.jpg
-      ├── tableau.jpg
-       └── looker.jpg
-
-
+├── README.md                                   Project documentation
+├── LICENSE                                     MIT License
+│
+├── 2025/                                       Season 2025 (complete)
+│   │
+│   ├── data/
+│   │   └── christmas_gift_sales.csv            Source dataset (Kaggle)
+│   │
+│   ├── Dashboard/
+│   │   ├── Christmas Gift Sales Dashboard.pbix Power BI report
+│   │   └── Christmas Gift Sales Dashboard.twb  Tableau workbook
+│   │
+│   ├── Docs/
+│   │   ├── Measures_and_Formulas.md            DAX, Tableau, Looker & Excel formulas
+│   │   └── Insights_2025.md                    Detailed analysis tables
+│   │
+│   └── Screenshots/
+│       ├── powerbi_dashboard.jpg
+│       ├── tableau_dashboard.jpg
+│       └── looker_dashboard.jpg
+│
+└── 2026/                                       Next season (coming soon)
 ```
+
+Each holiday season is stored in its own year folder with the same sub-folders, so results can be compared year over year.
+
+| Folder | Contents |
+|---|---|
+| [`2025/data`](2025/data) | Raw dataset used by all three dashboards |
+| [`2025/Dashboard`](2025/Dashboard) | Power BI and Tableau source files |
+| [`2025/Docs`](2025/Docs) | Formula reference and detailed insights |
+| [`2025/Screenshots`](2025/Screenshots) | Dashboard previews used in this README |
 
 ---
 
@@ -393,13 +401,13 @@ git clone https://github.com/Ajitjha3095/christmas-gift-sales-dashboard.git
 cd christmas-gift-sales-dashboard
 ```
 
-**2. Get the data:** use [`data/christmas_gift_sales.csv`](data/christmas_gift_sales.csv), or download it from [Kaggle](https://www.kaggle.com/datasets/ajitjha01/christmas-gift-sales-india-2025).
+**2. Get the data:** use [`christmas_gift_sales.csv`](2025/data/christmas_gift_sales.csv), or download it from [Kaggle](https://www.kaggle.com/datasets/ajitjha01/christmas-gift-sales-india-2025).
 
 **3. Open the dashboards**
 | Tool | Steps |
 |---|---|
-| Power BI | Open the `.pbix` file from `Dashboard/` in Power BI Desktop. If prompted, point the data source to `data/christmas_gift_sales.csv` |
-| Tableau | Open the [live dashboard](https://public.tableau.com/app/profile/ajit.jha/viz/ChristmasGiftSalesDashboard/Dashboard1), or download the workbook from Tableau Public |
+| Power BI | Open `2025/Dashboard/Christmas Gift Sales Dashboard.pbix` in Power BI Desktop. If prompted, point the data source to `2025/data/christmas_gift_sales.csv` |
+| Tableau | Open the [live dashboard](https://public.tableau.com/app/profile/ajit.jha/viz/ChristmasGiftSalesDashboard/Dashboard1), or open `2025/Dashboard/Christmas Gift Sales Dashboard.twb` in Tableau Desktop/Public and reconnect it to the CSV |
 | Looker Studio | Open the [live dashboard](https://datastudio.google.com/s/gpO4v6dLrNk), then use **Make a copy** to edit it with your own data source |
 
 ---
@@ -427,26 +435,20 @@ cd christmas-gift-sales-dashboard
 
 ## 15. Author
 
-# Author
-
 **Ajit Jha**
-
 Analytics Professional | Business Intelligence & Data Analytics
 
-### Core Areas
-
-`Data Analytics` • `Business Intelligence` • `Python` • `pandas` • `SQL` • `Power BI` • `DAX` • `Tableau` • `Looker Studio` • `Data Visualization`
-
----
-
-**If you find this project useful, feel free to explore the dashboards, the cleaning pipeline, and the KPI model.**
+`Data Analytics` • `Business Intelligence` • `SQL` • `Python` • `pandas` • `Power BI` • `DAX` • `Tableau` • `Looker Studio` • `Excel` • `Data Visualization`
 
 | Platform | Link |
 |---|---|
-| LinkedIn | [linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/ajitjha01) |
+| LinkedIn | [linkedin.com/in/ajitjha01](https://www.linkedin.com/in/ajitjha01) |
 | GitHub | [github.com/Ajitjha3095](https://github.com/Ajitjha3095) |
-| T0/public.tableau.com/app/profile/ajit.jha) |
+| Tableau Public | [public.tableau.com/app/profile/ajit.jha](https://public.tableau.com/app/profile/ajit.jha) |
 | Kaggle | [kaggle.com/ajitjha01](https://www.kaggle.com/ajitjha01) |
+
+If you find this project useful, feel free to explore the dashboards, the KPI model and the insights, and consider giving the repository a star.
+
 ---
 
-<sub>Code and documentation licensed under the MIT License. Dataset: <a href="https://www.kaggle.com/datasets/ajitjha01/christmas-gift-sales-india-2025">Kaggle</a> (CC0: Public Domain). If you find this project useful, please consider starring the repository.</sub>
+<sub>Code and documentation licensed under the MIT License. Dataset: <a href="https://www.kaggle.com/datasets/ajitjha01/christmas-gift-sales-india-2025">Kaggle</a> (CC0: Public Domain).</sub>
