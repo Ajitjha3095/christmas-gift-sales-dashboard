@@ -12,7 +12,7 @@
 [![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/ajitjha01/christmas-gift-sales-india-2025)
 ![Status](https://img.shields.io/badge/Season-2025%20Complete-success)
 
-0</div>
+</div>
 An end-to-end retail analytics project on **Christmas-season gift purchases across eight Indian cities**. The same analysis was built in **Microsoft Power BI**, **Tableau** and **Google Looker Studio**. It covers when customers buy, what they buy, who they buy for, where demand is concentrated, and how discounts and services such as gift wrapping affect order value.
 
 ### Data Generation → Cleaning → Feature Engineering → KPI Modelling → Visualization → BI Dashboards
