@@ -1,0 +1,1501 @@
+OrderID,OrderDate,City,AgeGroup,Gender,Recipient,GiftCategory,GiftItem,Quantity,UnitPrice,DiscountPct,TotalAmount,Channel,PaymentMode,GiftWrap,Rating
+XM00001,2025-12-14,Pune,36-45,Male,Kids,Personalized,Name Cushion,2,799,0,1598,Online,UPI,Yes,3
+XM00002,2025-12-19,Kolkata,26-35,Male,Friends,Books & Stationery,Novel,3,399,0,1197,Store,Cash,No,5
+XM00003,2025-12-14,Delhi,36-45,Male,Family,Chocolates & Sweets,Chocolate Hamper,1,999,15,849,Online,UPI,Yes,5
+XM00004,2025-12-21,Mumbai,18-25,Female,Family,Chocolates & Sweets,Cookies Jar,1,399,10,359,Store,UPI,No,3
+XM00005,2025-12-22,Chennai,46-60,Male,Colleagues,Chocolates & Sweets,Plum Cake,1,549,0,549,Online,UPI,No,4
+XM00006,2025-12-10,Bengaluru,26-35,Female,Family,Clothing,Hoodie,1,1599,5,1519,Online,UPI,No,3
+XM00007,2025-12-20,Hyderabad,26-35,Male,Friends,Chocolates & Sweets,Plum Cake,2,549,0,1098,Store,UPI,No,3
+XM00008,2025-12-21,Delhi,36-45,Male,Colleagues,Home Decor,LED Fairy Lights,2,449,0,898,Online,UPI,No,5
+XM00009,2025-12-07,Goa,26-35,Male,Friends,Clothing,Santa Cap Set,1,299,15,254,Online,UPI,Yes,3
+XM00010,2025-12-08,Delhi,18-25,Female,Friends,Toys,Lego Set,1,2999,5,2849,Online,UPI,No,3
+XM00011,2025-12-18,Pune,18-25,Female,Colleagues,Toys,Remote Car,1,1499,5,1424,Online,COD,No,4
+XM00012,2025-12-06,Kolkata,18-25,Male,Kids,Toys,Remote Car,3,1499,10,4047,Store,Card,No,4
+XM00013,2025-12-22,Delhi,36-45,Male,Kids,Personalized,Name Cushion,5,799,0,3995,Online,Card,No,4
+XM00014,2025-12-21,Hyderabad,36-45,Female,Kids,Books & Stationery,Story Book Set,1,699,0,699,Store,Card,Yes,5
+XM00015,2025-12-17,Bengaluru,36-45,Male,Kids,Toys,Remote Car,1,1499,15,1274,Online,COD,Yes,4
+XM00016,2025-12-20,Goa,18-25,Female,Kids,Toys,Doll House,3,1999,20,4798,Online,UPI,Yes,5
+XM00017,2025-12-10,Mumbai,36-45,Female,Friends,Home Decor,LED Fairy Lights,2,449,5,853,Online,Cash,Yes,5
+XM00018,2025-12-20,Delhi,36-45,Male,Kids,Clothing,Hoodie,1,1599,15,1359,Store,UPI,Yes,5
+XM00019,2025-12-21,Hyderabad,26-35,Male,Kids,Toys,Doll House,1,1999,15,1699,Online,UPI,Yes,3
+XM00020,2025-12-20,Pune,26-35,Female,Kids,Toys,Teddy Bear,1,799,20,639,Store,Card,Yes,4
+XM00021,2025-12-09,Goa,18-25,Female,Family,Clothing,Christmas Sweater,1,1299,10,1169,Store,Card,No,3
+XM00022,2025-12-14,Pune,26-35,Male,Family,Electronics,Bluetooth Speaker,1,2499,5,2374,Online,Card,No,3
+XM00023,2025-12-11,Mumbai,46-60,Female,Partner,Clothing,Christmas Sweater,1,1299,0,1299,Online,UPI,Yes,5
+XM00024,2025-12-17,Chennai,46-60,Male,Colleagues,Clothing,Christmas Sweater,1,1299,10,1169,Online,UPI,Yes,5
+XM00025,2025-12-22,Goa,36-45,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,10,899,Store,Card,No,4
+XM00026,2025-12-17,Mumbai,26-35,Male,Family,Personalized,Engraved Keychain,3,299,5,852,Online,UPI,Yes,4
+XM00027,2025-12-17,Mumbai,26-35,Female,Family,Clothing,Winter Scarf,1,699,20,559,Store,COD,No,5
+XM00028,2025-12-10,Chennai,46-60,Male,Colleagues,Electronics,Bluetooth Speaker,3,2499,5,7122,Online,UPI,Yes,5
+XM00029,2025-12-16,Bengaluru,36-45,Male,Colleagues,Chocolates & Sweets,Cookies Jar,1,399,15,339,Store,UPI,Yes,4
+XM00030,2025-12-17,Goa,46-60,Female,Kids,Home Decor,Christmas Tree,1,2199,5,2089,Store,Card,No,3
+XM00031,2025-12-12,Mumbai,46-60,Male,Colleagues,Electronics,Bluetooth Earbuds,1,1999,20,1599,Online,Card,Yes,3
+XM00032,2025-12-13,Mumbai,60+,Male,Partner,Books & Stationery,Diary & Pen Set,1,499,0,499,Store,COD,Yes,4
+XM00033,2025-12-17,Kolkata,18-25,Male,Family,Home Decor,LED Fairy Lights,1,449,5,427,Online,Cash,No,5
+XM00034,2025-12-10,Bengaluru,18-25,Female,Family,Clothing,Santa Cap Set,1,299,0,299,Online,UPI,Yes,4
+XM00035,2025-12-17,Chennai,36-45,Male,Kids,Chocolates & Sweets,Chocolate Hamper,3,999,5,2847,Online,UPI,Yes,3
+XM00036,2025-12-11,Mumbai,46-60,Female,Kids,Personalized,Custom Mug,1,449,15,382,Online,COD,Yes,5
+XM00037,2025-12-10,Bengaluru,26-35,Male,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,Card,Yes,5
+XM00038,2025-12-14,Chennai,26-35,Female,Kids,Electronics,Bluetooth Earbuds,2,1999,0,3998,Online,UPI,No,3
+XM00039,2025-12-17,Hyderabad,18-25,Male,Partner,Toys,Doll House,1,1999,5,1899,Online,COD,Yes,5
+XM00040,2025-12-13,Hyderabad,36-45,Male,Friends,Clothing,Winter Scarf,1,699,0,699,Store,UPI,Yes,5
+XM00041,2025-12-18,Delhi,60+,Male,Colleagues,Personalized,Name Cushion,1,799,10,719,Online,UPI,Yes,5
+XM00042,2025-12-19,Kolkata,26-35,Male,Kids,Clothing,Winter Scarf,2,699,0,1398,Online,Card,Yes,3
+XM00043,2025-12-10,Bengaluru,46-60,Male,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,10,899,Store,Card,Yes,4
+XM00044,2025-12-23,Chennai,36-45,Female,Family,Electronics,Bluetooth Speaker,4,2499,5,9496,Online,UPI,Yes,4
+XM00045,2025-12-22,Delhi,26-35,Female,Family,Clothing,Santa Cap Set,3,299,20,718,Online,UPI,Yes,4
+XM00046,2025-12-12,Goa,18-25,Female,Friends,Electronics,Power Bank,2,1299,20,2078,Online,COD,Yes,3
+XM00047,2025-12-17,Delhi,18-25,Female,Partner,Electronics,Bluetooth Earbuds,1,1999,20,1599,Store,Cash,No,5
+XM00048,2025-12-11,Mumbai,36-45,Male,Friends,Books & Stationery,Novel,2,399,5,758,Online,UPI,Yes,5
+XM00049,2025-12-12,Mumbai,26-35,Male,Partner,Home Decor,Scented Candles,1,599,10,539,Online,UPI,Yes,5
+XM00050,2025-12-14,Bengaluru,60+,Female,Kids,Electronics,Power Bank,1,1299,10,1169,Store,Card,Yes,3
+XM00051,2025-12-20,Pune,36-45,Male,Colleagues,Chocolates & Sweets,Plum Cake,1,549,10,494,Online,UPI,Yes,4
+XM00052,2025-12-20,Hyderabad,36-45,Male,Family,Home Decor,Wreath,2,899,0,1798,Online,Card,No,3
+XM00053,2025-12-12,Delhi,18-25,Male,Colleagues,Home Decor,LED Fairy Lights,1,449,0,449,Online,COD,Yes,5
+XM00054,2025-12-15,Pune,26-35,Female,Family,Toys,Remote Car,1,1499,0,1499,Store,UPI,Yes,4
+XM00055,2025-12-15,Delhi,18-25,Male,Friends,Clothing,Santa Cap Set,1,299,0,299,Online,Card,Yes,5
+XM00056,2025-12-18,Kolkata,26-35,Female,Friends,Chocolates & Sweets,Chocolate Hamper,3,999,0,2997,Online,UPI,No,4
+XM00057,2025-12-23,Pune,18-25,Male,Partner,Clothing,Santa Cap Set,1,299,10,269,Store,UPI,Yes,4
+XM00058,2025-12-21,Delhi,26-35,Male,Kids,Home Decor,Christmas Tree,1,2199,20,1759,Store,Card,No,4
+XM00059,2025-12-09,Pune,26-35,Female,Kids,Personalized,Engraved Keychain,1,299,15,254,Store,Cash,Yes,5
+XM00060,2025-12-11,Goa,18-25,Male,Friends,Books & Stationery,Diary & Pen Set,1,499,10,449,Online,UPI,Yes,4
+XM00061,2025-12-03,Chennai,46-60,Male,Partner,Home Decor,LED Fairy Lights,1,449,0,449,Online,UPI,Yes,5
+XM00062,2025-12-22,Bengaluru,18-25,Female,Kids,Electronics,Bluetooth Speaker,4,2499,10,8996,Online,UPI,Yes,4
+XM00063,2025-12-19,Mumbai,18-25,Male,Kids,Toys,Doll House,1,1999,0,1999,Store,UPI,Yes,3
+XM00064,2025-12-22,Delhi,18-25,Male,Friends,Home Decor,Scented Candles,2,599,10,1078,Store,Card,No,5
+XM00065,2025-12-09,Hyderabad,46-60,Female,Partner,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Store,UPI,Yes,4
+XM00066,2025-12-18,Pune,26-35,Male,Kids,Toys,Remote Car,2,1499,10,2698,Store,UPI,No,3
+XM00067,2025-12-08,Goa,36-45,Female,Friends,Home Decor,LED Fairy Lights,2,449,0,898,Online,UPI,Yes,3
+XM00068,2025-12-19,Goa,18-25,Male,Kids,Chocolates & Sweets,Cookies Jar,1,399,20,319,Store,COD,No,4
+XM00069,2025-12-19,Hyderabad,18-25,Male,Family,Personalized,Engraved Keychain,1,299,0,299,Online,UPI,No,4
+XM00070,2025-12-18,Mumbai,26-35,Female,Friends,Clothing,Christmas Sweater,3,1299,20,3118,Store,UPI,Yes,3
+XM00071,2025-12-18,Delhi,26-35,Female,Colleagues,Books & Stationery,Diary & Pen Set,1,499,0,499,Online,Card,Yes,5
+XM00072,2025-12-20,Delhi,46-60,Female,Kids,Home Decor,Wreath,1,899,15,764,Online,UPI,Yes,5
+XM00073,2025-12-18,Bengaluru,18-25,Male,Colleagues,Personalized,Custom Mug,1,449,15,382,Online,UPI,Yes,5
+XM00074,2025-12-17,Mumbai,26-35,Male,Family,Electronics,Smart Watch,2,3499,5,6648,Online,UPI,Yes,5
+XM00075,2025-12-13,Mumbai,36-45,Male,Family,Books & Stationery,Novel,1,399,5,379,Online,COD,No,5
+XM00076,2025-12-22,Chennai,36-45,Female,Kids,Clothing,Winter Scarf,5,699,20,2796,Online,Card,Yes,5
+XM00077,2025-12-12,Chennai,26-35,Male,Colleagues,Personalized,Photo Frame,2,699,0,1398,Store,Cash,Yes,4
+XM00078,2025-12-17,Kolkata,36-45,Male,Partner,Clothing,Santa Cap Set,1,299,0,299,Online,UPI,No,3
+XM00079,2025-12-24,Hyderabad,26-35,Female,Family,Chocolates & Sweets,Dry Fruit Box,2,1299,10,2338,Online,Card,Yes,5
+XM00080,2025-12-18,Goa,36-45,Male,Kids,Clothing,Hoodie,1,1599,20,1279,Online,COD,Yes,4
+XM00081,2025-12-22,Bengaluru,26-35,Male,Kids,Clothing,Santa Cap Set,1,299,20,239,Online,COD,Yes,5
+XM00082,2025-12-19,Mumbai,46-60,Female,Family,Toys,Lego Set,3,2999,5,8547,Online,COD,Yes,3
+XM00083,2025-12-16,Mumbai,36-45,Male,Partner,Electronics,Bluetooth Earbuds,3,1999,5,5697,Online,Cash,Yes,4
+XM00084,2025-12-06,Chennai,26-35,Male,Kids,Chocolates & Sweets,Plum Cake,2,549,5,1043,Online,COD,Yes,5
+XM00085,2025-12-12,Goa,18-25,Female,Colleagues,Personalized,Custom Mug,5,449,15,1908,Online,UPI,No,5
+XM00086,2025-12-07,Mumbai,26-35,Female,Partner,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,UPI,Yes,4
+XM00087,2025-12-20,Hyderabad,18-25,Male,Kids,Chocolates & Sweets,Cookies Jar,1,399,5,379,Store,Cash,Yes,5
+XM00088,2025-12-17,Bengaluru,36-45,Male,Kids,Toys,Doll House,1,1999,0,1999,Online,Card,Yes,5
+XM00089,2025-12-21,Kolkata,36-45,Female,Family,Chocolates & Sweets,Chocolate Hamper,1,999,10,899,Online,Card,Yes,4
+XM00090,2025-12-17,Mumbai,36-45,Female,Kids,Home Decor,Scented Candles,5,599,15,2546,Online,UPI,Yes,4
+XM00091,2025-12-11,Delhi,26-35,Female,Partner,Electronics,Bluetooth Earbuds,1,1999,0,1999,Online,COD,No,5
+XM00092,2025-12-17,Mumbai,36-45,Female,Family,Personalized,Name Cushion,1,799,15,679,Online,Card,Yes,4
+XM00093,2025-12-23,Mumbai,26-35,Male,Friends,Chocolates & Sweets,Plum Cake,4,549,15,1867,Online,UPI,Yes,4
+XM00094,2025-12-20,Goa,46-60,Female,Kids,Chocolates & Sweets,Cookies Jar,1,399,10,359,Online,COD,Yes,4
+XM00095,2025-12-22,Goa,36-45,Female,Kids,Books & Stationery,Art Kit,1,899,5,854,Online,COD,No,3
+XM00096,2025-12-12,Mumbai,18-25,Male,Family,Electronics,Power Bank,5,1299,20,5196,Online,UPI,Yes,4
+XM00097,2025-12-24,Pune,18-25,Male,Colleagues,Electronics,Smart Watch,1,3499,15,2974,Store,COD,No,4
+XM00098,2025-12-17,Pune,26-35,Male,Kids,Personalized,Engraved Keychain,2,299,15,508,Store,UPI,Yes,3
+XM00099,2025-12-20,Hyderabad,26-35,Male,Partner,Clothing,Santa Cap Set,3,299,20,718,Online,UPI,No,5
+XM00100,2025-12-22,Chennai,26-35,Female,Partner,Chocolates & Sweets,Plum Cake,1,549,10,494,Online,COD,No,3
+XM00101,2025-12-22,Chennai,36-45,Female,Partner,Personalized,Custom Mug,1,449,10,404,Online,UPI,Yes,3
+XM00102,2025-12-20,Chennai,60+,Female,Kids,Books & Stationery,Novel,1,399,0,399,Store,UPI,No,4
+XM00103,2025-12-17,Chennai,60+,Male,Kids,Books & Stationery,Story Book Set,1,699,0,699,Store,UPI,Yes,5
+XM00104,2025-12-20,Kolkata,26-35,Female,Kids,Books & Stationery,Art Kit,5,899,0,4495,Online,UPI,Yes,5
+XM00105,2025-12-10,Bengaluru,36-45,Male,Kids,Electronics,Power Bank,1,1299,0,1299,Online,UPI,Yes,5
+XM00106,2025-12-02,Hyderabad,36-45,Male,Kids,Books & Stationery,Novel,1,399,15,339,Store,UPI,Yes,5
+XM00107,2025-12-15,Mumbai,60+,Female,Friends,Clothing,Hoodie,1,1599,20,1279,Online,UPI,Yes,5
+XM00108,2025-12-12,Delhi,18-25,Male,Kids,Toys,Teddy Bear,5,799,0,3995,Store,Card,Yes,4
+XM00109,2025-12-24,Goa,18-25,Male,Kids,Chocolates & Sweets,Plum Cake,1,549,10,494,Store,UPI,No,4
+XM00110,2025-12-16,Goa,46-60,Female,Family,Books & Stationery,Art Kit,1,899,15,764,Online,UPI,Yes,4
+XM00111,2025-12-08,Goa,46-60,Female,Kids,Electronics,Bluetooth Speaker,3,2499,0,7497,Store,Card,No,5
+XM00112,2025-12-15,Goa,26-35,Male,Kids,Toys,Teddy Bear,1,799,0,799,Online,Card,No,4
+XM00113,2025-12-12,Chennai,26-35,Female,Friends,Chocolates & Sweets,Cookies Jar,1,399,20,319,Online,UPI,Yes,4
+XM00114,2025-12-19,Bengaluru,26-35,Female,Family,Books & Stationery,Diary & Pen Set,3,499,15,1272,Online,Cash,No,4
+XM00115,2025-12-08,Mumbai,36-45,Male,Family,Electronics,Power Bank,1,1299,10,1169,Online,Card,Yes,5
+XM00116,2025-12-03,Goa,18-25,Male,Kids,Chocolates & Sweets,Plum Cake,2,549,15,933,Online,UPI,Yes,4
+XM00117,2025-12-20,Chennai,26-35,Male,Family,Chocolates & Sweets,Plum Cake,4,549,5,2086,Store,Cash,No,5
+XM00118,2025-12-22,Bengaluru,36-45,Female,Family,Electronics,Bluetooth Earbuds,1,1999,0,1999,Online,UPI,Yes,4
+XM00119,2025-12-19,Mumbai,18-25,Female,Kids,Personalized,Custom Mug,1,449,0,449,Store,UPI,Yes,4
+XM00120,2025-12-13,Mumbai,46-60,Female,Colleagues,Books & Stationery,Story Book Set,4,699,10,2516,Online,UPI,Yes,4
+XM00121,2025-12-19,Chennai,46-60,Female,Friends,Clothing,Winter Scarf,3,699,10,1887,Online,UPI,Yes,4
+XM00122,2025-12-09,Delhi,60+,Female,Kids,Toys,Doll House,1,1999,10,1799,Online,Cash,Yes,4
+XM00123,2025-12-22,Delhi,26-35,Male,Partner,Clothing,Hoodie,1,1599,15,1359,Online,UPI,No,4
+XM00124,2025-12-09,Kolkata,18-25,Male,Family,Chocolates & Sweets,Chocolate Hamper,4,999,20,3197,Store,Card,No,5
+XM00125,2025-12-21,Goa,26-35,Male,Kids,Chocolates & Sweets,Dry Fruit Box,4,1299,20,4157,Online,Card,Yes,5
+XM00126,2025-12-11,Bengaluru,26-35,Male,Partner,Clothing,Christmas Sweater,1,1299,0,1299,Online,Card,Yes,5
+XM00127,2025-12-24,Pune,18-25,Female,Colleagues,Toys,Lego Set,1,2999,15,2549,Store,Card,Yes,5
+XM00128,2025-12-19,Pune,46-60,Female,Kids,Clothing,Winter Scarf,1,699,20,559,Online,COD,No,5
+XM00129,2025-12-10,Pune,18-25,Male,Friends,Electronics,Power Bank,1,1299,0,1299,Online,Card,No,4
+XM00130,2025-12-13,Kolkata,46-60,Male,Kids,Home Decor,Wreath,1,899,0,899,Online,UPI,Yes,3
+XM00131,2025-12-06,Hyderabad,36-45,Male,Family,Chocolates & Sweets,Plum Cake,1,549,15,467,Online,Card,Yes,3
+XM00132,2025-12-19,Mumbai,26-35,Male,Family,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,UPI,Yes,5
+XM00133,2025-12-19,Kolkata,36-45,Female,Friends,Books & Stationery,Story Book Set,2,699,10,1258,Store,UPI,Yes,5
+XM00134,2025-12-13,Hyderabad,46-60,Male,Partner,Books & Stationery,Novel,1,399,10,359,Online,UPI,No,3
+XM00135,2025-12-20,Hyderabad,26-35,Male,Family,Personalized,Custom Mug,5,449,20,1796,Online,COD,Yes,5
+XM00136,2025-12-20,Chennai,26-35,Male,Kids,Home Decor,Christmas Tree,2,2199,10,3958,Online,UPI,No,4
+XM00137,2025-12-15,Delhi,26-35,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Online,UPI,Yes,4
+XM00138,2025-12-19,Chennai,18-25,Male,Family,Electronics,Bluetooth Speaker,1,2499,0,2499,Store,UPI,No,3
+XM00139,2025-12-16,Delhi,26-35,Female,Kids,Electronics,Bluetooth Speaker,3,2499,10,6747,Store,UPI,No,5
+XM00140,2025-12-09,Delhi,18-25,Male,Partner,Home Decor,LED Fairy Lights,1,449,5,427,Online,Cash,No,5
+XM00141,2025-12-22,Pune,36-45,Male,Friends,Electronics,Power Bank,2,1299,15,2208,Online,COD,No,4
+XM00142,2025-12-18,Mumbai,26-35,Male,Family,Books & Stationery,Novel,5,399,0,1995,Online,COD,Yes,4
+XM00143,2025-12-19,Hyderabad,46-60,Female,Partner,Books & Stationery,Novel,1,399,0,399,Online,Card,No,4
+XM00144,2025-12-16,Delhi,36-45,Male,Family,Home Decor,Wreath,1,899,0,899,Online,Card,No,5
+XM00145,2025-12-18,Bengaluru,18-25,Male,Kids,Toys,Teddy Bear,1,799,20,639,Store,Cash,Yes,5
+XM00146,2025-12-22,Bengaluru,18-25,Female,Friends,Books & Stationery,Novel,2,399,0,798,Online,UPI,Yes,3
+XM00147,2025-12-15,Goa,18-25,Male,Family,Chocolates & Sweets,Plum Cake,2,549,20,878,Online,COD,Yes,5
+XM00148,2025-12-13,Mumbai,36-45,Female,Colleagues,Books & Stationery,Novel,1,399,15,339,Store,Card,No,3
+XM00149,2025-12-21,Delhi,36-45,Female,Partner,Home Decor,Christmas Tree,1,2199,0,2199,Online,Card,No,5
+XM00150,2025-12-15,Kolkata,46-60,Male,Friends,Electronics,Smart Watch,1,3499,10,3149,Online,Card,No,5
+XM00151,2025-12-24,Delhi,26-35,Male,Friends,Toys,Doll House,2,1999,0,3998,Store,UPI,Yes,5
+XM00152,2025-12-19,Chennai,26-35,Male,Kids,Home Decor,Wreath,2,899,5,1708,Online,UPI,Yes,4
+XM00153,2025-12-16,Delhi,18-25,Male,Friends,Clothing,Santa Cap Set,4,299,5,1136,Online,Card,Yes,4
+XM00154,2025-12-09,Mumbai,46-60,Female,Family,Clothing,Santa Cap Set,2,299,0,598,Store,Card,No,5
+XM00155,2025-12-09,Mumbai,26-35,Female,Friends,Home Decor,LED Fairy Lights,1,449,15,382,Online,Card,No,5
+XM00156,2025-12-06,Delhi,60+,Male,Colleagues,Electronics,Bluetooth Speaker,3,2499,20,5998,Online,UPI,No,5
+XM00157,2025-12-19,Pune,18-25,Male,Friends,Toys,Lego Set,1,2999,15,2549,Store,COD,No,5
+XM00158,2025-12-14,Pune,36-45,Male,Family,Toys,Teddy Bear,3,799,5,2277,Online,Card,Yes,4
+XM00159,2025-12-19,Chennai,36-45,Female,Partner,Electronics,Power Bank,2,1299,5,2468,Online,COD,No,4
+XM00160,2025-12-13,Delhi,26-35,Male,Partner,Clothing,Christmas Sweater,1,1299,10,1169,Online,UPI,Yes,5
+XM00161,2025-12-16,Hyderabad,18-25,Female,Partner,Personalized,Engraved Keychain,1,299,15,254,Store,Card,No,4
+XM00162,2025-12-22,Kolkata,18-25,Female,Friends,Toys,Lego Set,3,2999,5,8547,Online,UPI,Yes,4
+XM00163,2025-12-14,Chennai,46-60,Female,Partner,Clothing,Santa Cap Set,1,299,5,284,Online,UPI,Yes,5
+XM00164,2025-12-18,Mumbai,36-45,Male,Friends,Clothing,Santa Cap Set,1,299,0,299,Online,UPI,Yes,3
+XM00165,2025-12-18,Chennai,18-25,Female,Friends,Personalized,Engraved Keychain,1,299,15,254,Store,Card,Yes,4
+XM00166,2025-12-20,Hyderabad,46-60,Male,Kids,Home Decor,Christmas Tree,2,2199,10,3958,Online,UPI,No,5
+XM00167,2025-12-18,Bengaluru,36-45,Female,Partner,Electronics,Smart Watch,2,3499,0,6998,Store,Cash,No,4
+XM00168,2025-12-21,Delhi,26-35,Male,Family,Electronics,Power Bank,1,1299,10,1169,Store,UPI,Yes,3
+XM00169,2025-12-18,Mumbai,26-35,Female,Kids,Electronics,Smart Watch,1,3499,5,3324,Online,Cash,Yes,5
+XM00170,2025-12-22,Hyderabad,46-60,Male,Friends,Chocolates & Sweets,Dry Fruit Box,4,1299,15,4417,Store,UPI,No,5
+XM00171,2025-12-21,Bengaluru,26-35,Male,Family,Clothing,Christmas Sweater,1,1299,0,1299,Store,UPI,Yes,5
+XM00172,2025-12-01,Mumbai,26-35,Female,Friends,Clothing,Hoodie,2,1599,0,3198,Store,UPI,No,4
+XM00173,2025-12-22,Bengaluru,18-25,Male,Family,Electronics,Power Bank,1,1299,10,1169,Store,Card,Yes,5
+XM00174,2025-12-19,Goa,26-35,Female,Kids,Toys,Teddy Bear,1,799,5,759,Store,UPI,Yes,5
+XM00175,2025-12-11,Delhi,26-35,Female,Kids,Electronics,Smart Watch,2,3499,20,5598,Online,UPI,Yes,4
+XM00176,2025-12-22,Goa,26-35,Male,Colleagues,Clothing,Christmas Sweater,1,1299,5,1234,Store,UPI,Yes,5
+XM00177,2025-12-11,Goa,60+,Female,Kids,Toys,Teddy Bear,1,799,5,759,Online,COD,No,5
+XM00178,2025-12-22,Delhi,26-35,Male,Friends,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,UPI,No,4
+XM00179,2025-12-13,Delhi,26-35,Female,Friends,Personalized,Engraved Keychain,1,299,10,269,Online,Card,Yes,3
+XM00180,2025-12-19,Hyderabad,18-25,Male,Kids,Toys,Doll House,2,1999,10,3598,Store,UPI,No,5
+XM00181,2025-12-23,Goa,26-35,Female,Friends,Electronics,Power Bank,1,1299,20,1039,Online,UPI,No,3
+XM00182,2025-12-19,Delhi,18-25,Male,Family,Books & Stationery,Story Book Set,2,699,0,1398,Online,UPI,No,3
+XM00183,2025-12-03,Mumbai,26-35,Male,Partner,Home Decor,Scented Candles,2,599,0,1198,Online,Card,Yes,5
+XM00184,2025-12-19,Bengaluru,46-60,Male,Family,Books & Stationery,Art Kit,1,899,5,854,Online,Cash,No,4
+XM00185,2025-12-21,Kolkata,26-35,Male,Colleagues,Toys,Remote Car,2,1499,0,2998,Online,UPI,Yes,5
+XM00186,2025-12-17,Chennai,46-60,Female,Partner,Chocolates & Sweets,Cookies Jar,1,399,20,319,Store,Card,No,5
+XM00187,2025-12-20,Delhi,46-60,Female,Partner,Personalized,Custom Mug,1,449,0,449,Store,Card,No,5
+XM00188,2025-12-20,Mumbai,46-60,Male,Family,Home Decor,Scented Candles,1,599,0,599,Online,Card,Yes,4
+XM00189,2025-12-11,Pune,46-60,Male,Family,Chocolates & Sweets,Cookies Jar,1,399,0,399,Store,COD,Yes,4
+XM00190,2025-12-21,Mumbai,18-25,Female,Kids,Chocolates & Sweets,Cookies Jar,2,399,10,718,Online,Cash,No,4
+XM00191,2025-12-21,Pune,26-35,Female,Partner,Home Decor,LED Fairy Lights,1,449,0,449,Store,UPI,Yes,4
+XM00192,2025-12-16,Goa,18-25,Male,Kids,Toys,Remote Car,3,1499,5,4272,Online,UPI,Yes,3
+XM00193,2025-12-22,Hyderabad,18-25,Male,Family,Electronics,Smart Watch,2,3499,15,5948,Store,UPI,Yes,4
+XM00194,2025-12-12,Goa,36-45,Female,Friends,Home Decor,Christmas Tree,4,2199,10,7916,Online,COD,No,4
+XM00195,2025-12-18,Chennai,26-35,Female,Family,Clothing,Winter Scarf,3,699,0,2097,Store,UPI,Yes,5
+XM00196,2025-12-17,Pune,18-25,Male,Friends,Home Decor,Christmas Tree,2,2199,20,3518,Online,Card,Yes,4
+XM00197,2025-12-18,Kolkata,18-25,Female,Partner,Electronics,Power Bank,5,1299,20,5196,Online,Card,Yes,3
+XM00198,2025-12-19,Kolkata,60+,Male,Partner,Home Decor,LED Fairy Lights,1,449,5,427,Online,UPI,Yes,4
+XM00199,2025-12-20,Kolkata,36-45,Female,Friends,Personalized,Name Cushion,2,799,20,1278,Store,UPI,Yes,3
+XM00200,2025-12-18,Pune,26-35,Female,Kids,Toys,Remote Car,2,1499,0,2998,Store,UPI,No,4
+XM00201,2025-12-06,Delhi,36-45,Female,Partner,Clothing,Santa Cap Set,2,299,10,538,Online,COD,Yes,4
+XM00202,2025-12-20,Hyderabad,46-60,Female,Kids,Home Decor,Wreath,2,899,0,1798,Online,UPI,No,3
+XM00203,2025-12-13,Bengaluru,46-60,Male,Partner,Chocolates & Sweets,Dry Fruit Box,1,1299,20,1039,Store,UPI,Yes,5
+XM00204,2025-12-24,Goa,36-45,Female,Colleagues,Personalized,Name Cushion,1,799,10,719,Online,Card,No,3
+XM00205,2025-12-21,Mumbai,26-35,Male,Kids,Home Decor,Scented Candles,1,599,0,599,Store,UPI,Yes,5
+XM00206,2025-12-06,Delhi,26-35,Female,Partner,Home Decor,LED Fairy Lights,1,449,0,449,Store,Cash,Yes,4
+XM00207,2025-12-13,Bengaluru,60+,Female,Kids,Home Decor,Wreath,1,899,0,899,Online,UPI,Yes,4
+XM00208,2025-12-18,Hyderabad,26-35,Male,Colleagues,Clothing,Santa Cap Set,2,299,10,538,Online,UPI,No,4
+XM00209,2025-12-04,Bengaluru,26-35,Male,Colleagues,Electronics,Smart Watch,3,3499,5,9972,Store,UPI,Yes,5
+XM00210,2025-12-09,Delhi,18-25,Female,Kids,Toys,Teddy Bear,1,799,0,799,Online,UPI,No,5
+XM00211,2025-12-23,Delhi,26-35,Female,Family,Chocolates & Sweets,Chocolate Hamper,4,999,0,3996,Online,COD,Yes,5
+XM00212,2025-12-12,Mumbai,26-35,Male,Kids,Chocolates & Sweets,Plum Cake,1,549,10,494,Store,UPI,Yes,3
+XM00213,2025-12-18,Pune,46-60,Female,Family,Personalized,Photo Frame,2,699,20,1118,Online,Card,No,5
+XM00214,2025-12-08,Bengaluru,36-45,Female,Family,Electronics,Bluetooth Earbuds,1,1999,0,1999,Online,UPI,Yes,5
+XM00215,2025-12-11,Bengaluru,18-25,Female,Family,Clothing,Hoodie,1,1599,15,1359,Store,Card,No,5
+XM00216,2025-12-21,Kolkata,46-60,Male,Kids,Toys,Lego Set,1,2999,0,2999,Store,Card,Yes,3
+XM00217,2025-12-15,Hyderabad,36-45,Male,Kids,Toys,Teddy Bear,2,799,5,1518,Online,UPI,Yes,5
+XM00218,2025-12-20,Bengaluru,36-45,Male,Kids,Toys,Doll House,1,1999,0,1999,Online,UPI,Yes,5
+XM00219,2025-12-06,Mumbai,26-35,Male,Friends,Personalized,Name Cushion,1,799,0,799,Online,UPI,Yes,5
+XM00220,2025-12-13,Bengaluru,26-35,Male,Kids,Electronics,Power Bank,3,1299,10,3507,Store,UPI,Yes,5
+XM00221,2025-12-04,Goa,36-45,Female,Family,Books & Stationery,Art Kit,2,899,0,1798,Store,UPI,Yes,4
+XM00222,2025-12-07,Mumbai,46-60,Female,Kids,Toys,Teddy Bear,1,799,10,719,Online,UPI,Yes,4
+XM00223,2025-12-22,Pune,46-60,Female,Colleagues,Personalized,Custom Mug,3,449,15,1145,Online,UPI,Yes,5
+XM00224,2025-12-11,Kolkata,18-25,Female,Kids,Home Decor,Wreath,3,899,5,2562,Online,Card,Yes,5
+XM00225,2025-12-12,Kolkata,46-60,Female,Family,Electronics,Smart Watch,1,3499,0,3499,Online,Card,Yes,5
+XM00226,2025-12-17,Pune,26-35,Male,Kids,Personalized,Name Cushion,1,799,0,799,Store,UPI,Yes,4
+XM00227,2025-12-11,Kolkata,26-35,Male,Friends,Home Decor,Wreath,3,899,15,2292,Store,UPI,Yes,5
+XM00228,2025-12-09,Chennai,26-35,Female,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,10,899,Online,Card,Yes,5
+XM00229,2025-12-20,Hyderabad,46-60,Male,Family,Personalized,Photo Frame,1,699,10,629,Online,UPI,No,3
+XM00230,2025-12-13,Mumbai,36-45,Female,Kids,Toys,Doll House,1,1999,0,1999,Online,COD,Yes,3
+XM00231,2025-12-18,Pune,26-35,Female,Colleagues,Books & Stationery,Art Kit,4,899,5,3416,Online,Card,No,4
+XM00232,2025-12-22,Chennai,46-60,Male,Kids,Clothing,Winter Scarf,2,699,0,1398,Store,UPI,Yes,4
+XM00233,2025-12-22,Goa,18-25,Female,Friends,Electronics,Bluetooth Earbuds,2,1999,15,3398,Store,UPI,Yes,5
+XM00234,2025-12-20,Delhi,36-45,Female,Family,Clothing,Christmas Sweater,1,1299,0,1299,Online,UPI,No,4
+XM00235,2025-12-19,Mumbai,26-35,Male,Friends,Toys,Doll House,1,1999,0,1999,Online,Cash,Yes,4
+XM00236,2025-12-17,Goa,18-25,Female,Friends,Electronics,Bluetooth Earbuds,1,1999,10,1799,Store,UPI,Yes,3
+XM00237,2025-12-12,Chennai,60+,Female,Partner,Books & Stationery,Diary & Pen Set,2,499,5,948,Online,UPI,Yes,4
+XM00238,2025-12-07,Delhi,36-45,Female,Partner,Chocolates & Sweets,Cookies Jar,4,399,20,1277,Online,UPI,No,4
+XM00239,2025-12-22,Kolkata,46-60,Male,Family,Chocolates & Sweets,Chocolate Hamper,3,999,0,2997,Online,UPI,Yes,4
+XM00240,2025-12-18,Mumbai,18-25,Female,Partner,Personalized,Custom Mug,1,449,15,382,Online,Card,Yes,5
+XM00241,2025-12-12,Goa,26-35,Female,Kids,Clothing,Hoodie,1,1599,20,1279,Online,COD,Yes,5
+XM00242,2025-12-16,Delhi,26-35,Female,Partner,Home Decor,Wreath,3,899,20,2158,Online,COD,Yes,5
+XM00243,2025-12-11,Goa,46-60,Female,Family,Home Decor,LED Fairy Lights,1,449,5,427,Online,UPI,Yes,5
+XM00244,2025-12-19,Goa,26-35,Female,Kids,Electronics,Bluetooth Speaker,2,2499,15,4248,Online,Card,No,5
+XM00245,2025-12-12,Mumbai,36-45,Male,Colleagues,Toys,Lego Set,3,2999,5,8547,Online,UPI,No,5
+XM00246,2025-12-10,Goa,18-25,Female,Kids,Electronics,Smart Watch,2,3499,5,6648,Online,Card,No,5
+XM00247,2025-12-10,Hyderabad,46-60,Male,Friends,Clothing,Christmas Sweater,2,1299,0,2598,Store,Card,No,4
+XM00248,2025-12-17,Bengaluru,26-35,Female,Partner,Chocolates & Sweets,Plum Cake,4,549,0,2196,Store,COD,Yes,5
+XM00249,2025-12-20,Hyderabad,26-35,Male,Partner,Electronics,Smart Watch,1,3499,20,2799,Online,UPI,No,3
+XM00250,2025-12-22,Pune,46-60,Male,Family,Toys,Teddy Bear,1,799,0,799,Online,UPI,Yes,3
+XM00251,2025-12-17,Delhi,46-60,Male,Kids,Clothing,Santa Cap Set,2,299,0,598,Online,UPI,Yes,4
+XM00252,2025-12-19,Mumbai,46-60,Female,Friends,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,Card,Yes,4
+XM00253,2025-12-20,Hyderabad,18-25,Female,Colleagues,Toys,Remote Car,1,1499,10,1349,Online,Card,No,5
+XM00254,2025-12-17,Goa,36-45,Male,Kids,Home Decor,Wreath,5,899,5,4270,Store,Cash,Yes,5
+XM00255,2025-12-21,Goa,46-60,Female,Family,Personalized,Name Cushion,1,799,5,759,Store,Cash,No,5
+XM00256,2025-12-05,Chennai,18-25,Female,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Store,Cash,Yes,4
+XM00257,2025-12-17,Bengaluru,18-25,Male,Family,Home Decor,Christmas Tree,1,2199,15,1869,Online,Card,Yes,5
+XM00258,2025-12-21,Bengaluru,36-45,Male,Friends,Chocolates & Sweets,Plum Cake,1,549,0,549,Online,UPI,Yes,5
+XM00259,2025-12-13,Chennai,36-45,Female,Kids,Toys,Lego Set,3,2999,0,8997,Store,UPI,Yes,4
+XM00260,2025-12-20,Bengaluru,18-25,Female,Family,Chocolates & Sweets,Cookies Jar,2,399,5,758,Online,UPI,Yes,4
+XM00261,2025-12-16,Bengaluru,36-45,Female,Partner,Books & Stationery,Story Book Set,1,699,0,699,Online,Card,Yes,5
+XM00262,2025-12-11,Bengaluru,26-35,Female,Colleagues,Chocolates & Sweets,Chocolate Hamper,1,999,10,899,Store,Card,Yes,4
+XM00263,2025-12-11,Mumbai,46-60,Female,Family,Clothing,Christmas Sweater,1,1299,20,1039,Store,Card,Yes,5
+XM00264,2025-12-21,Mumbai,26-35,Male,Friends,Electronics,Power Bank,1,1299,15,1104,Store,Card,Yes,5
+XM00265,2025-12-14,Mumbai,26-35,Male,Colleagues,Personalized,Photo Frame,1,699,0,699,Online,Card,No,5
+XM00266,2025-12-13,Goa,36-45,Female,Family,Chocolates & Sweets,Plum Cake,4,549,0,2196,Store,COD,No,5
+XM00267,2025-12-16,Chennai,26-35,Male,Partner,Home Decor,LED Fairy Lights,2,449,15,763,Store,Card,No,5
+XM00268,2025-12-13,Mumbai,18-25,Male,Colleagues,Home Decor,Christmas Tree,4,2199,20,7037,Online,UPI,No,4
+XM00269,2025-12-06,Hyderabad,26-35,Male,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Store,UPI,Yes,4
+XM00270,2025-12-14,Chennai,26-35,Male,Partner,Books & Stationery,Art Kit,4,899,10,3236,Store,UPI,Yes,5
+XM00271,2025-12-22,Mumbai,36-45,Male,Family,Personalized,Engraved Keychain,3,299,0,897,Online,UPI,No,5
+XM00272,2025-12-18,Pune,36-45,Male,Partner,Personalized,Engraved Keychain,2,299,5,568,Online,UPI,Yes,5
+XM00273,2025-12-08,Delhi,26-35,Female,Kids,Electronics,Smart Watch,3,3499,5,9972,Online,UPI,Yes,4
+XM00274,2025-12-22,Hyderabad,46-60,Female,Friends,Personalized,Photo Frame,2,699,5,1328,Online,COD,Yes,4
+XM00275,2025-12-20,Delhi,36-45,Male,Partner,Personalized,Engraved Keychain,1,299,20,239,Online,Card,No,4
+XM00276,2025-12-11,Delhi,60+,Female,Family,Toys,Lego Set,1,2999,5,2849,Online,Card,Yes,4
+XM00277,2025-12-21,Mumbai,26-35,Female,Family,Chocolates & Sweets,Cookies Jar,1,399,10,359,Online,UPI,No,5
+XM00278,2025-12-22,Delhi,36-45,Male,Family,Chocolates & Sweets,Plum Cake,1,549,0,549,Online,Card,Yes,5
+XM00279,2025-12-19,Chennai,46-60,Female,Friends,Personalized,Name Cushion,1,799,10,719,Store,COD,Yes,3
+XM00280,2025-12-15,Bengaluru,18-25,Male,Kids,Clothing,Winter Scarf,1,699,0,699,Online,COD,Yes,3
+XM00281,2025-12-06,Delhi,36-45,Male,Family,Electronics,Bluetooth Earbuds,2,1999,5,3798,Online,UPI,Yes,3
+XM00282,2025-12-19,Delhi,18-25,Male,Partner,Electronics,Bluetooth Speaker,2,2499,20,3998,Store,UPI,Yes,4
+XM00283,2025-12-12,Delhi,18-25,Male,Kids,Personalized,Photo Frame,1,699,5,664,Online,UPI,Yes,5
+XM00284,2025-12-22,Delhi,36-45,Male,Family,Chocolates & Sweets,Chocolate Hamper,1,999,10,899,Store,Card,No,4
+XM00285,2025-12-10,Delhi,36-45,Female,Friends,Personalized,Engraved Keychain,1,299,0,299,Store,Card,Yes,5
+XM00286,2025-12-17,Pune,36-45,Female,Colleagues,Home Decor,LED Fairy Lights,5,449,0,2245,Store,COD,Yes,5
+XM00287,2025-12-22,Bengaluru,46-60,Male,Partner,Chocolates & Sweets,Cookies Jar,1,399,15,339,Store,UPI,Yes,4
+XM00288,2025-12-13,Kolkata,26-35,Male,Family,Home Decor,LED Fairy Lights,4,449,10,1616,Online,UPI,Yes,5
+XM00289,2025-12-11,Mumbai,18-25,Female,Family,Books & Stationery,Diary & Pen Set,1,499,20,399,Online,COD,No,4
+XM00290,2025-12-06,Chennai,46-60,Male,Kids,Electronics,Smart Watch,5,3499,0,17495,Store,UPI,Yes,4
+XM00291,2025-12-10,Mumbai,26-35,Male,Kids,Home Decor,Wreath,2,899,0,1798,Online,UPI,Yes,5
+XM00292,2025-12-19,Delhi,60+,Male,Friends,Books & Stationery,Novel,2,399,5,758,Online,COD,Yes,3
+XM00293,2025-12-15,Mumbai,26-35,Male,Friends,Clothing,Christmas Sweater,1,1299,10,1169,Online,COD,Yes,4
+XM00294,2025-12-19,Chennai,18-25,Male,Partner,Home Decor,Christmas Tree,1,2199,5,2089,Store,COD,Yes,4
+XM00295,2025-12-22,Bengaluru,46-60,Male,Kids,Chocolates & Sweets,Dry Fruit Box,3,1299,20,3118,Online,Card,No,5
+XM00296,2025-12-09,Chennai,18-25,Male,Friends,Electronics,Power Bank,1,1299,10,1169,Store,UPI,Yes,3
+XM00297,2025-12-09,Chennai,18-25,Female,Kids,Toys,Lego Set,1,2999,10,2699,Online,COD,No,5
+XM00298,2025-12-23,Goa,26-35,Female,Colleagues,Electronics,Smart Watch,1,3499,15,2974,Online,COD,No,5
+XM00299,2025-12-20,Goa,46-60,Male,Friends,Electronics,Power Bank,4,1299,20,4157,Online,UPI,Yes,4
+XM00300,2025-12-20,Bengaluru,18-25,Female,Family,Toys,Remote Car,1,1499,20,1199,Store,UPI,Yes,5
+XM00301,2025-12-09,Mumbai,26-35,Male,Kids,Toys,Teddy Bear,1,799,0,799,Store,UPI,No,4
+XM00302,2025-12-22,Hyderabad,36-45,Female,Kids,Toys,Doll House,1,1999,10,1799,Online,Cash,Yes,4
+XM00303,2025-12-14,Kolkata,60+,Female,Kids,Toys,Lego Set,1,2999,0,2999,Online,COD,Yes,3
+XM00304,2025-12-18,Hyderabad,46-60,Male,Kids,Clothing,Winter Scarf,3,699,5,1992,Online,COD,Yes,4
+XM00305,2025-12-09,Hyderabad,26-35,Female,Partner,Books & Stationery,Art Kit,4,899,5,3416,Online,UPI,No,4
+XM00306,2025-12-07,Bengaluru,18-25,Male,Family,Books & Stationery,Art Kit,2,899,15,1528,Online,Card,Yes,5
+XM00307,2025-12-14,Delhi,36-45,Female,Family,Electronics,Power Bank,1,1299,20,1039,Online,COD,Yes,4
+XM00308,2025-12-04,Mumbai,18-25,Female,Friends,Personalized,Engraved Keychain,2,299,15,508,Store,UPI,No,3
+XM00309,2025-12-22,Delhi,60+,Female,Kids,Toys,Lego Set,3,2999,0,8997,Online,Card,No,3
+XM00310,2025-12-06,Delhi,36-45,Female,Kids,Toys,Lego Set,1,2999,5,2849,Online,Cash,Yes,3
+XM00311,2025-12-22,Chennai,18-25,Female,Kids,Clothing,Winter Scarf,2,699,0,1398,Online,UPI,Yes,5
+XM00312,2025-12-16,Goa,26-35,Male,Friends,Clothing,Winter Scarf,1,699,10,629,Store,COD,Yes,4
+XM00313,2025-12-15,Chennai,36-45,Male,Partner,Clothing,Christmas Sweater,1,1299,0,1299,Online,Card,No,4
+XM00314,2025-12-19,Goa,46-60,Female,Family,Clothing,Winter Scarf,2,699,5,1328,Online,Card,Yes,5
+XM00315,2025-12-12,Chennai,60+,Male,Partner,Clothing,Hoodie,2,1599,20,2558,Online,Card,Yes,3
+XM00316,2025-12-18,Hyderabad,18-25,Male,Family,Personalized,Photo Frame,1,699,0,699,Online,UPI,No,5
+XM00317,2025-12-18,Kolkata,26-35,Female,Kids,Clothing,Christmas Sweater,1,1299,15,1104,Store,Card,No,4
+XM00318,2025-12-19,Pune,26-35,Female,Kids,Chocolates & Sweets,Plum Cake,4,549,15,1867,Online,UPI,Yes,4
+XM00319,2025-12-16,Kolkata,26-35,Female,Friends,Chocolates & Sweets,Chocolate Hamper,2,999,0,1998,Store,COD,Yes,5
+XM00320,2025-12-12,Pune,18-25,Female,Friends,Home Decor,Wreath,2,899,20,1438,Online,UPI,Yes,3
+XM00321,2025-12-12,Bengaluru,26-35,Male,Family,Electronics,Bluetooth Earbuds,1,1999,10,1799,Store,COD,Yes,4
+XM00322,2025-12-17,Hyderabad,18-25,Male,Family,Toys,Lego Set,1,2999,5,2849,Online,Card,Yes,3
+XM00323,2025-12-23,Delhi,46-60,Female,Partner,Chocolates & Sweets,Chocolate Hamper,2,999,0,1998,Store,Card,Yes,5
+XM00324,2025-12-18,Delhi,26-35,Female,Colleagues,Electronics,Smart Watch,2,3499,20,5598,Store,UPI,Yes,3
+XM00325,2025-12-21,Delhi,36-45,Female,Friends,Clothing,Christmas Sweater,2,1299,0,2598,Online,COD,Yes,3
+XM00326,2025-12-16,Goa,26-35,Male,Family,Chocolates & Sweets,Cookies Jar,2,399,5,758,Online,Card,Yes,5
+XM00327,2025-12-14,Chennai,36-45,Female,Friends,Clothing,Christmas Sweater,1,1299,10,1169,Store,UPI,Yes,3
+XM00328,2025-12-22,Goa,18-25,Male,Kids,Toys,Doll House,1,1999,20,1599,Store,Card,No,4
+XM00329,2025-12-09,Bengaluru,36-45,Male,Kids,Chocolates & Sweets,Plum Cake,2,549,0,1098,Online,Cash,Yes,4
+XM00330,2025-12-22,Mumbai,26-35,Female,Kids,Toys,Remote Car,4,1499,10,5396,Store,Card,Yes,5
+XM00331,2025-12-18,Delhi,26-35,Female,Family,Chocolates & Sweets,Cookies Jar,1,399,15,339,Store,UPI,Yes,4
+XM00332,2025-12-23,Delhi,36-45,Female,Kids,Toys,Lego Set,5,2999,0,14995,Store,Card,Yes,4
+XM00333,2025-12-11,Kolkata,36-45,Male,Family,Chocolates & Sweets,Chocolate Hamper,1,999,20,799,Online,UPI,Yes,5
+XM00334,2025-12-10,Bengaluru,18-25,Female,Colleagues,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,Card,Yes,5
+XM00335,2025-12-19,Kolkata,36-45,Male,Friends,Books & Stationery,Novel,1,399,15,339,Online,UPI,No,5
+XM00336,2025-12-20,Delhi,26-35,Female,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,15,849,Online,UPI,No,5
+XM00337,2025-12-08,Hyderabad,26-35,Female,Family,Books & Stationery,Novel,1,399,15,339,Store,UPI,No,5
+XM00338,2025-12-23,Bengaluru,26-35,Male,Partner,Books & Stationery,Diary & Pen Set,5,499,15,2121,Store,Cash,Yes,5
+XM00339,2025-12-16,Delhi,60+,Male,Family,Chocolates & Sweets,Plum Cake,1,549,0,549,Online,Card,No,5
+XM00340,2025-12-19,Kolkata,36-45,Female,Partner,Home Decor,LED Fairy Lights,2,449,10,808,Store,COD,Yes,5
+XM00341,2025-12-10,Mumbai,18-25,Female,Partner,Books & Stationery,Diary & Pen Set,3,499,0,1497,Online,COD,Yes,4
+XM00342,2025-12-16,Mumbai,26-35,Female,Family,Home Decor,LED Fairy Lights,2,449,15,763,Store,COD,Yes,5
+XM00343,2025-12-22,Delhi,36-45,Male,Kids,Toys,Remote Car,2,1499,0,2998,Store,UPI,No,5
+XM00344,2025-12-19,Mumbai,36-45,Female,Kids,Toys,Teddy Bear,1,799,0,799,Online,COD,Yes,3
+XM00345,2025-12-10,Chennai,46-60,Male,Kids,Toys,Remote Car,3,1499,0,4497,Store,Card,Yes,4
+XM00346,2025-12-06,Mumbai,36-45,Female,Partner,Home Decor,Christmas Tree,2,2199,10,3958,Online,Card,No,4
+XM00347,2025-12-18,Mumbai,18-25,Male,Friends,Home Decor,Christmas Tree,1,2199,10,1979,Store,UPI,No,5
+XM00348,2025-12-15,Mumbai,36-45,Female,Partner,Books & Stationery,Novel,2,399,15,678,Online,Card,No,4
+XM00349,2025-12-16,Delhi,26-35,Male,Colleagues,Clothing,Christmas Sweater,2,1299,20,2078,Online,UPI,Yes,4
+XM00350,2025-12-12,Mumbai,18-25,Male,Friends,Personalized,Custom Mug,1,449,5,427,Online,UPI,Yes,5
+XM00351,2025-12-16,Kolkata,36-45,Female,Family,Books & Stationery,Art Kit,2,899,15,1528,Online,UPI,Yes,4
+XM00352,2025-12-11,Goa,26-35,Male,Kids,Home Decor,Wreath,1,899,20,719,Store,UPI,No,5
+XM00353,2025-12-20,Delhi,26-35,Male,Colleagues,Home Decor,LED Fairy Lights,1,449,20,359,Online,Cash,Yes,3
+XM00354,2025-12-22,Chennai,36-45,Female,Partner,Home Decor,Christmas Tree,1,2199,0,2199,Store,Card,Yes,5
+XM00355,2025-12-06,Chennai,26-35,Male,Partner,Personalized,Engraved Keychain,3,299,15,762,Online,COD,Yes,5
+XM00356,2025-12-10,Kolkata,36-45,Female,Colleagues,Chocolates & Sweets,Cookies Jar,1,399,10,359,Online,Card,Yes,4
+XM00357,2025-12-16,Chennai,36-45,Female,Family,Clothing,Winter Scarf,1,699,15,594,Online,COD,Yes,5
+XM00358,2025-12-14,Delhi,36-45,Male,Friends,Personalized,Photo Frame,1,699,0,699,Online,Cash,Yes,4
+XM00359,2025-12-20,Chennai,26-35,Female,Partner,Clothing,Santa Cap Set,1,299,5,284,Online,UPI,Yes,4
+XM00360,2025-12-18,Chennai,46-60,Female,Partner,Clothing,Winter Scarf,1,699,15,594,Store,UPI,No,4
+XM00361,2025-12-14,Pune,26-35,Female,Partner,Personalized,Photo Frame,2,699,5,1328,Online,UPI,No,5
+XM00362,2025-12-08,Mumbai,36-45,Male,Family,Electronics,Smart Watch,1,3499,0,3499,Online,Card,No,4
+XM00363,2025-12-19,Mumbai,26-35,Male,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,10,1169,Store,Card,Yes,5
+XM00364,2025-12-10,Hyderabad,18-25,Male,Kids,Toys,Remote Car,1,1499,20,1199,Store,Card,Yes,3
+XM00365,2025-12-18,Hyderabad,46-60,Female,Partner,Clothing,Santa Cap Set,2,299,0,598,Online,Cash,Yes,5
+XM00366,2025-12-16,Mumbai,36-45,Female,Kids,Personalized,Photo Frame,4,699,0,2796,Store,Card,No,5
+XM00367,2025-12-21,Bengaluru,60+,Female,Kids,Chocolates & Sweets,Chocolate Hamper,4,999,5,3796,Online,Card,Yes,4
+XM00368,2025-12-14,Bengaluru,18-25,Male,Partner,Electronics,Bluetooth Speaker,4,2499,0,9996,Store,UPI,Yes,5
+XM00369,2025-12-07,Pune,60+,Female,Colleagues,Chocolates & Sweets,Cookies Jar,3,399,10,1077,Online,UPI,Yes,5
+XM00370,2025-12-12,Mumbai,18-25,Female,Friends,Chocolates & Sweets,Cookies Jar,1,399,15,339,Online,COD,Yes,4
+XM00371,2025-12-21,Hyderabad,26-35,Male,Family,Home Decor,Christmas Tree,2,2199,0,4398,Online,UPI,Yes,5
+XM00372,2025-12-20,Hyderabad,26-35,Female,Kids,Home Decor,Scented Candles,3,599,0,1797,Store,UPI,Yes,4
+XM00373,2025-12-09,Hyderabad,26-35,Female,Friends,Home Decor,Scented Candles,2,599,10,1078,Online,COD,No,3
+XM00374,2025-12-17,Mumbai,18-25,Male,Family,Home Decor,Scented Candles,1,599,15,509,Store,UPI,No,4
+XM00375,2025-12-21,Mumbai,18-25,Male,Family,Books & Stationery,Story Book Set,5,699,10,3146,Store,Cash,Yes,4
+XM00376,2025-12-13,Delhi,36-45,Male,Colleagues,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Store,Cash,Yes,5
+XM00377,2025-12-19,Hyderabad,46-60,Female,Partner,Home Decor,Scented Candles,2,599,20,958,Online,UPI,Yes,5
+XM00378,2025-12-21,Hyderabad,26-35,Male,Family,Clothing,Hoodie,1,1599,5,1519,Store,UPI,Yes,5
+XM00379,2025-12-08,Hyderabad,60+,Female,Kids,Toys,Doll House,1,1999,5,1899,Store,UPI,Yes,3
+XM00380,2025-12-13,Bengaluru,60+,Female,Friends,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,UPI,Yes,4
+XM00381,2025-12-21,Delhi,36-45,Female,Partner,Electronics,Power Bank,4,1299,10,4676,Online,Card,No,3
+XM00382,2025-12-15,Kolkata,36-45,Female,Family,Books & Stationery,Art Kit,1,899,5,854,Online,Cash,Yes,5
+XM00383,2025-12-08,Hyderabad,36-45,Female,Friends,Toys,Remote Car,1,1499,10,1349,Online,UPI,No,5
+XM00384,2025-12-20,Bengaluru,36-45,Male,Friends,Home Decor,Christmas Tree,1,2199,20,1759,Store,UPI,No,4
+XM00385,2025-12-22,Hyderabad,36-45,Female,Partner,Books & Stationery,Story Book Set,2,699,5,1328,Store,Card,Yes,3
+XM00386,2025-12-17,Hyderabad,36-45,Female,Friends,Personalized,Name Cushion,4,799,10,2876,Online,COD,No,3
+XM00387,2025-12-10,Kolkata,26-35,Female,Friends,Electronics,Bluetooth Speaker,2,2499,0,4998,Online,UPI,Yes,5
+XM00388,2025-12-18,Delhi,26-35,Male,Kids,Books & Stationery,Art Kit,2,899,10,1618,Online,UPI,Yes,4
+XM00389,2025-12-20,Kolkata,60+,Female,Friends,Chocolates & Sweets,Dry Fruit Box,4,1299,0,5196,Store,UPI,Yes,5
+XM00390,2025-12-14,Mumbai,26-35,Female,Partner,Home Decor,Christmas Tree,2,2199,0,4398,Store,UPI,Yes,5
+XM00391,2025-12-22,Chennai,46-60,Male,Kids,Chocolates & Sweets,Plum Cake,1,549,0,549,Online,Card,Yes,3
+XM00392,2025-12-18,Kolkata,36-45,Male,Partner,Toys,Doll House,5,1999,0,9995,Online,Card,Yes,4
+XM00393,2025-12-13,Delhi,46-60,Male,Friends,Personalized,Photo Frame,1,699,0,699,Online,Cash,No,3
+XM00394,2025-12-12,Pune,18-25,Female,Friends,Personalized,Custom Mug,1,449,10,404,Online,Card,Yes,5
+XM00395,2025-12-14,Bengaluru,18-25,Male,Family,Books & Stationery,Story Book Set,4,699,15,2377,Online,UPI,Yes,5
+XM00396,2025-12-20,Bengaluru,36-45,Female,Friends,Chocolates & Sweets,Chocolate Hamper,1,999,20,799,Online,Cash,Yes,4
+XM00397,2025-12-16,Mumbai,26-35,Male,Kids,Toys,Lego Set,1,2999,20,2399,Store,UPI,No,5
+XM00398,2025-12-11,Chennai,36-45,Male,Partner,Home Decor,Christmas Tree,3,2199,0,6597,Online,UPI,Yes,5
+XM00399,2025-12-12,Chennai,36-45,Female,Kids,Home Decor,LED Fairy Lights,2,449,0,898,Store,Card,No,5
+XM00400,2025-12-02,Mumbai,18-25,Female,Kids,Clothing,Santa Cap Set,3,299,0,897,Online,UPI,Yes,5
+XM00401,2025-12-19,Bengaluru,26-35,Female,Colleagues,Personalized,Name Cushion,1,799,10,719,Online,UPI,Yes,4
+XM00402,2025-12-19,Mumbai,60+,Female,Kids,Toys,Doll House,1,1999,10,1799,Store,COD,No,5
+XM00403,2025-12-22,Mumbai,26-35,Male,Partner,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,UPI,Yes,3
+XM00404,2025-12-11,Goa,36-45,Female,Friends,Chocolates & Sweets,Plum Cake,2,549,0,1098,Online,COD,No,4
+XM00405,2025-12-07,Mumbai,36-45,Male,Family,Chocolates & Sweets,Dry Fruit Box,5,1299,10,5846,Online,Cash,Yes,5
+XM00406,2025-12-13,Delhi,26-35,Male,Kids,Clothing,Santa Cap Set,1,299,10,269,Store,UPI,Yes,5
+XM00407,2025-12-18,Mumbai,26-35,Female,Kids,Books & Stationery,Novel,3,399,10,1077,Online,Card,Yes,4
+XM00408,2025-12-15,Hyderabad,36-45,Female,Kids,Books & Stationery,Novel,2,399,20,638,Online,UPI,Yes,4
+XM00409,2025-12-13,Delhi,60+,Female,Family,Personalized,Engraved Keychain,1,299,10,269,Online,UPI,Yes,5
+XM00410,2025-12-19,Delhi,46-60,Male,Friends,Clothing,Santa Cap Set,1,299,0,299,Store,COD,Yes,5
+XM00411,2025-12-19,Kolkata,26-35,Male,Partner,Toys,Teddy Bear,3,799,20,1918,Store,Card,Yes,5
+XM00412,2025-12-12,Delhi,26-35,Female,Kids,Home Decor,Scented Candles,1,599,15,509,Store,COD,Yes,5
+XM00413,2025-12-14,Goa,36-45,Male,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,15,849,Online,UPI,Yes,3
+XM00414,2025-12-23,Chennai,46-60,Male,Kids,Toys,Remote Car,1,1499,10,1349,Store,UPI,Yes,3
+XM00415,2025-12-20,Chennai,26-35,Female,Colleagues,Home Decor,Scented Candles,1,599,0,599,Online,UPI,Yes,5
+XM00416,2025-12-07,Hyderabad,26-35,Male,Colleagues,Clothing,Christmas Sweater,1,1299,0,1299,Online,UPI,No,5
+XM00417,2025-12-17,Mumbai,46-60,Male,Family,Toys,Teddy Bear,2,799,20,1278,Store,UPI,Yes,5
+XM00418,2025-12-02,Chennai,26-35,Male,Colleagues,Personalized,Engraved Keychain,1,299,0,299,Store,UPI,Yes,5
+XM00419,2025-12-22,Mumbai,18-25,Male,Friends,Personalized,Custom Mug,1,449,0,449,Store,UPI,Yes,4
+XM00420,2025-12-18,Kolkata,26-35,Female,Partner,Toys,Doll House,2,1999,5,3798,Store,UPI,Yes,5
+XM00421,2025-12-16,Hyderabad,26-35,Female,Kids,Toys,Doll House,1,1999,10,1799,Store,COD,No,4
+XM00422,2025-12-20,Pune,18-25,Male,Kids,Toys,Teddy Bear,3,799,10,2157,Store,UPI,Yes,5
+XM00423,2025-12-18,Mumbai,26-35,Female,Kids,Toys,Lego Set,1,2999,10,2699,Online,COD,No,4
+XM00424,2025-12-19,Chennai,36-45,Female,Friends,Home Decor,Wreath,2,899,20,1438,Online,UPI,No,5
+XM00425,2025-12-16,Chennai,60+,Female,Kids,Chocolates & Sweets,Cookies Jar,5,399,10,1796,Online,UPI,Yes,5
+XM00426,2025-12-10,Hyderabad,26-35,Male,Kids,Chocolates & Sweets,Cookies Jar,1,399,15,339,Store,UPI,Yes,5
+XM00427,2025-12-21,Hyderabad,18-25,Male,Family,Clothing,Santa Cap Set,1,299,0,299,Online,UPI,Yes,3
+XM00428,2025-12-18,Delhi,18-25,Female,Family,Chocolates & Sweets,Dry Fruit Box,4,1299,20,4157,Store,Card,Yes,4
+XM00429,2025-12-08,Chennai,60+,Female,Family,Books & Stationery,Diary & Pen Set,1,499,5,474,Online,Card,Yes,4
+XM00430,2025-12-22,Pune,46-60,Female,Friends,Personalized,Photo Frame,2,699,15,1188,Store,UPI,Yes,3
+XM00431,2025-12-22,Bengaluru,18-25,Male,Friends,Books & Stationery,Diary & Pen Set,1,499,0,499,Online,UPI,Yes,5
+XM00432,2025-12-14,Mumbai,26-35,Female,Kids,Electronics,Smart Watch,1,3499,10,3149,Online,Card,Yes,5
+XM00433,2025-12-20,Bengaluru,36-45,Female,Colleagues,Electronics,Bluetooth Earbuds,1,1999,0,1999,Online,UPI,Yes,5
+XM00434,2025-12-22,Hyderabad,36-45,Female,Partner,Toys,Lego Set,1,2999,10,2699,Online,Cash,No,3
+XM00435,2025-12-20,Chennai,36-45,Female,Partner,Toys,Remote Car,3,1499,10,4047,Online,Card,No,5
+XM00436,2025-12-21,Bengaluru,26-35,Male,Kids,Electronics,Bluetooth Speaker,1,2499,10,2249,Online,UPI,Yes,4
+XM00437,2025-12-11,Delhi,36-45,Female,Colleagues,Clothing,Santa Cap Set,1,299,20,239,Store,UPI,Yes,5
+XM00438,2025-12-18,Bengaluru,18-25,Female,Colleagues,Clothing,Winter Scarf,1,699,15,594,Online,UPI,Yes,4
+XM00439,2025-12-21,Delhi,60+,Female,Friends,Home Decor,LED Fairy Lights,1,449,5,427,Online,UPI,No,3
+XM00440,2025-12-20,Chennai,46-60,Male,Friends,Home Decor,Christmas Tree,5,2199,5,10445,Online,COD,No,5
+XM00441,2025-12-05,Chennai,26-35,Female,Friends,Electronics,Bluetooth Earbuds,1,1999,0,1999,Store,Card,No,4
+XM00442,2025-12-18,Bengaluru,18-25,Female,Friends,Electronics,Bluetooth Speaker,2,2499,10,4498,Online,UPI,Yes,3
+XM00443,2025-12-14,Chennai,26-35,Male,Kids,Toys,Lego Set,4,2999,0,11996,Online,COD,No,4
+XM00444,2025-12-07,Goa,18-25,Male,Kids,Personalized,Photo Frame,3,699,0,2097,Online,Cash,No,5
+XM00445,2025-12-16,Mumbai,26-35,Male,Family,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,Card,Yes,4
+XM00446,2025-12-16,Mumbai,18-25,Male,Kids,Books & Stationery,Novel,2,399,5,758,Online,UPI,No,3
+XM00447,2025-12-18,Pune,26-35,Male,Friends,Home Decor,LED Fairy Lights,1,449,10,404,Online,COD,No,3
+XM00448,2025-12-20,Mumbai,26-35,Male,Kids,Home Decor,Scented Candles,1,599,5,569,Online,Card,Yes,3
+XM00449,2025-12-21,Delhi,46-60,Male,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,20,799,Online,UPI,No,4
+XM00450,2025-12-17,Mumbai,26-35,Female,Family,Home Decor,Christmas Tree,2,2199,0,4398,Store,Card,Yes,5
+XM00451,2025-12-18,Chennai,18-25,Male,Kids,Personalized,Name Cushion,2,799,15,1358,Online,Cash,Yes,5
+XM00452,2025-12-20,Kolkata,26-35,Male,Family,Electronics,Bluetooth Earbuds,2,1999,0,3998,Store,Card,Yes,5
+XM00453,2025-12-15,Goa,36-45,Female,Friends,Electronics,Bluetooth Earbuds,1,1999,5,1899,Online,UPI,No,3
+XM00454,2025-12-13,Goa,46-60,Female,Friends,Home Decor,Christmas Tree,1,2199,10,1979,Store,COD,Yes,5
+XM00455,2025-12-19,Mumbai,26-35,Male,Kids,Personalized,Custom Mug,1,449,15,382,Online,UPI,No,5
+XM00456,2025-12-20,Goa,60+,Female,Kids,Personalized,Custom Mug,1,449,10,404,Store,Cash,No,4
+XM00457,2025-12-11,Delhi,26-35,Female,Friends,Chocolates & Sweets,Dry Fruit Box,4,1299,10,4676,Online,UPI,No,4
+XM00458,2025-12-18,Bengaluru,26-35,Female,Family,Clothing,Christmas Sweater,1,1299,15,1104,Store,UPI,No,3
+XM00459,2025-12-21,Bengaluru,18-25,Male,Kids,Home Decor,Wreath,2,899,15,1528,Store,Cash,No,5
+XM00460,2025-12-11,Delhi,46-60,Male,Partner,Toys,Teddy Bear,1,799,20,639,Online,Card,Yes,5
+XM00461,2025-12-17,Bengaluru,18-25,Male,Partner,Personalized,Photo Frame,2,699,0,1398,Online,UPI,Yes,5
+XM00462,2025-12-16,Hyderabad,36-45,Male,Colleagues,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,Cash,No,5
+XM00463,2025-12-22,Mumbai,46-60,Male,Friends,Home Decor,Scented Candles,1,599,5,569,Online,UPI,Yes,4
+XM00464,2025-12-11,Pune,18-25,Female,Kids,Home Decor,Scented Candles,3,599,5,1707,Store,Cash,No,3
+XM00465,2025-12-12,Goa,60+,Male,Kids,Home Decor,Wreath,1,899,0,899,Store,Cash,Yes,4
+XM00466,2025-12-15,Hyderabad,36-45,Female,Kids,Electronics,Bluetooth Earbuds,2,1999,10,3598,Online,Cash,No,4
+XM00467,2025-12-14,Kolkata,26-35,Male,Colleagues,Toys,Remote Car,3,1499,0,4497,Online,Cash,Yes,3
+XM00468,2025-12-21,Mumbai,36-45,Female,Family,Personalized,Custom Mug,1,449,15,382,Online,Card,Yes,5
+XM00469,2025-12-13,Goa,18-25,Male,Family,Personalized,Engraved Keychain,2,299,5,568,Store,Cash,Yes,5
+XM00470,2025-12-22,Hyderabad,26-35,Male,Friends,Chocolates & Sweets,Cookies Jar,1,399,10,359,Online,UPI,Yes,5
+XM00471,2025-12-16,Delhi,36-45,Female,Kids,Chocolates & Sweets,Plum Cake,2,549,0,1098,Store,Cash,No,5
+XM00472,2025-12-12,Kolkata,26-35,Male,Partner,Books & Stationery,Story Book Set,2,699,0,1398,Online,Cash,No,5
+XM00473,2025-12-21,Bengaluru,36-45,Male,Kids,Toys,Teddy Bear,1,799,20,639,Online,Card,Yes,5
+XM00474,2025-12-18,Bengaluru,26-35,Male,Kids,Personalized,Photo Frame,2,699,20,1118,Store,UPI,No,5
+XM00475,2025-12-22,Mumbai,36-45,Male,Friends,Home Decor,LED Fairy Lights,3,449,15,1145,Online,COD,No,4
+XM00476,2025-12-16,Bengaluru,46-60,Male,Family,Electronics,Smart Watch,1,3499,20,2799,Online,Card,Yes,5
+XM00477,2025-12-22,Chennai,26-35,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,UPI,Yes,5
+XM00478,2025-12-16,Mumbai,46-60,Male,Family,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,UPI,No,5
+XM00479,2025-12-11,Mumbai,26-35,Male,Kids,Clothing,Santa Cap Set,2,299,10,538,Store,UPI,No,4
+XM00480,2025-12-22,Chennai,18-25,Female,Partner,Electronics,Bluetooth Earbuds,2,1999,10,3598,Online,UPI,Yes,5
+XM00481,2025-12-03,Hyderabad,60+,Male,Kids,Clothing,Winter Scarf,1,699,10,629,Online,Card,Yes,4
+XM00482,2025-12-13,Chennai,46-60,Male,Kids,Chocolates & Sweets,Dry Fruit Box,2,1299,0,2598,Online,COD,No,4
+XM00483,2025-12-11,Hyderabad,60+,Male,Partner,Electronics,Smart Watch,1,3499,0,3499,Store,COD,Yes,4
+XM00484,2025-12-20,Mumbai,18-25,Female,Kids,Toys,Teddy Bear,2,799,0,1598,Store,UPI,Yes,5
+XM00485,2025-12-13,Mumbai,26-35,Male,Kids,Toys,Teddy Bear,1,799,20,639,Online,COD,Yes,4
+XM00486,2025-12-21,Hyderabad,46-60,Male,Kids,Personalized,Engraved Keychain,3,299,15,762,Store,Cash,No,4
+XM00487,2025-12-12,Delhi,60+,Female,Partner,Books & Stationery,Art Kit,1,899,0,899,Online,Cash,Yes,5
+XM00488,2025-12-21,Kolkata,36-45,Female,Family,Home Decor,Scented Candles,2,599,15,1018,Store,Cash,Yes,5
+XM00489,2025-12-15,Delhi,46-60,Male,Family,Books & Stationery,Story Book Set,2,699,0,1398,Online,Card,No,5
+XM00490,2025-12-12,Bengaluru,60+,Male,Friends,Toys,Remote Car,1,1499,0,1499,Online,UPI,No,4
+XM00491,2025-12-14,Kolkata,26-35,Male,Kids,Chocolates & Sweets,Plum Cake,2,549,5,1043,Store,UPI,Yes,3
+XM00492,2025-12-24,Delhi,18-25,Male,Family,Electronics,Smart Watch,2,3499,5,6648,Store,UPI,Yes,5
+XM00493,2025-12-19,Goa,36-45,Male,Family,Home Decor,Scented Candles,1,599,20,479,Online,UPI,Yes,5
+XM00494,2025-12-23,Hyderabad,60+,Female,Kids,Personalized,Photo Frame,1,699,0,699,Online,UPI,No,4
+XM00495,2025-12-19,Hyderabad,26-35,Male,Kids,Clothing,Winter Scarf,1,699,15,594,Online,UPI,No,4
+XM00496,2025-12-21,Goa,26-35,Male,Family,Personalized,Name Cushion,2,799,0,1598,Online,UPI,Yes,5
+XM00497,2025-12-11,Kolkata,26-35,Female,Partner,Personalized,Engraved Keychain,3,299,20,718,Online,Cash,Yes,4
+XM00498,2025-12-16,Chennai,60+,Female,Partner,Personalized,Engraved Keychain,2,299,0,598,Online,Card,Yes,3
+XM00499,2025-12-11,Delhi,46-60,Male,Kids,Electronics,Smart Watch,5,3499,10,15746,Online,Card,No,4
+XM00500,2025-12-03,Pune,36-45,Male,Colleagues,Home Decor,LED Fairy Lights,1,449,20,359,Online,UPI,Yes,4
+XM00501,2025-12-18,Kolkata,26-35,Male,Partner,Personalized,Photo Frame,1,699,0,699,Online,Cash,Yes,4
+XM00502,2025-12-10,Chennai,46-60,Female,Friends,Personalized,Custom Mug,1,449,10,404,Online,COD,Yes,3
+XM00503,2025-12-22,Kolkata,26-35,Female,Kids,Electronics,Bluetooth Speaker,1,2499,20,1999,Online,UPI,No,4
+XM00504,2025-12-11,Bengaluru,26-35,Male,Friends,Chocolates & Sweets,Dry Fruit Box,2,1299,0,2598,Store,Card,Yes,5
+XM00505,2025-12-22,Hyderabad,18-25,Male,Kids,Home Decor,Wreath,1,899,5,854,Online,COD,No,4
+XM00506,2025-12-22,Pune,18-25,Female,Friends,Home Decor,Christmas Tree,1,2199,10,1979,Store,UPI,Yes,5
+XM00507,2025-12-08,Goa,26-35,Male,Kids,Home Decor,Christmas Tree,1,2199,10,1979,Store,UPI,Yes,4
+XM00508,2025-12-12,Delhi,26-35,Female,Friends,Electronics,Smart Watch,1,3499,5,3324,Store,Cash,Yes,5
+XM00509,2025-12-12,Bengaluru,18-25,Male,Family,Toys,Lego Set,2,2999,5,5698,Online,Cash,Yes,5
+XM00510,2025-12-17,Mumbai,26-35,Male,Colleagues,Home Decor,Scented Candles,1,599,15,509,Online,COD,Yes,5
+XM00511,2025-12-06,Mumbai,18-25,Male,Kids,Personalized,Name Cushion,1,799,0,799,Online,Card,No,5
+XM00512,2025-12-23,Chennai,26-35,Male,Friends,Personalized,Custom Mug,1,449,10,404,Store,Card,Yes,5
+XM00513,2025-12-22,Bengaluru,26-35,Female,Kids,Personalized,Photo Frame,1,699,10,629,Online,Card,Yes,3
+XM00514,2025-12-18,Bengaluru,36-45,Female,Kids,Toys,Doll House,2,1999,10,3598,Online,UPI,Yes,4
+XM00515,2025-12-17,Mumbai,26-35,Female,Kids,Toys,Remote Car,2,1499,0,2998,Online,UPI,Yes,4
+XM00516,2025-12-16,Goa,18-25,Female,Family,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Store,COD,Yes,4
+XM00517,2025-12-17,Chennai,26-35,Female,Family,Home Decor,LED Fairy Lights,4,449,5,1706,Online,UPI,Yes,4
+XM00518,2025-12-15,Delhi,46-60,Male,Family,Toys,Lego Set,3,2999,15,7647,Online,UPI,No,5
+XM00519,2025-12-22,Bengaluru,26-35,Male,Kids,Toys,Lego Set,1,2999,5,2849,Store,UPI,Yes,5
+XM00520,2025-12-19,Hyderabad,26-35,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,UPI,Yes,4
+XM00521,2025-12-15,Mumbai,18-25,Male,Kids,Books & Stationery,Story Book Set,1,699,10,629,Store,UPI,Yes,5
+XM00522,2025-12-17,Kolkata,18-25,Male,Friends,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,UPI,Yes,5
+XM00523,2025-12-07,Kolkata,18-25,Male,Partner,Clothing,Winter Scarf,1,699,10,629,Online,Cash,Yes,5
+XM00524,2025-12-11,Mumbai,26-35,Male,Partner,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,COD,No,5
+XM00525,2025-12-21,Mumbai,60+,Female,Kids,Toys,Doll House,3,1999,10,5397,Store,UPI,No,5
+XM00526,2025-12-19,Pune,26-35,Male,Kids,Chocolates & Sweets,Chocolate Hamper,3,999,0,2997,Online,COD,Yes,3
+XM00527,2025-12-10,Hyderabad,36-45,Male,Partner,Books & Stationery,Art Kit,1,899,10,809,Online,UPI,Yes,4
+XM00528,2025-12-13,Hyderabad,18-25,Female,Kids,Electronics,Smart Watch,3,3499,15,8922,Online,UPI,No,4
+XM00529,2025-12-15,Bengaluru,26-35,Male,Family,Home Decor,LED Fairy Lights,2,449,20,718,Store,UPI,Yes,3
+XM00530,2025-12-16,Goa,26-35,Male,Partner,Chocolates & Sweets,Plum Cake,5,549,10,2470,Store,Card,Yes,3
+XM00531,2025-12-13,Goa,36-45,Male,Kids,Books & Stationery,Novel,1,399,10,359,Online,Cash,Yes,3
+XM00532,2025-12-08,Chennai,36-45,Male,Partner,Personalized,Engraved Keychain,1,299,0,299,Store,UPI,No,5
+XM00533,2025-12-16,Delhi,26-35,Female,Kids,Books & Stationery,Art Kit,4,899,15,3057,Online,COD,Yes,4
+XM00534,2025-12-05,Delhi,60+,Female,Kids,Chocolates & Sweets,Plum Cake,2,549,0,1098,Online,UPI,Yes,5
+XM00535,2025-12-19,Chennai,26-35,Female,Family,Home Decor,LED Fairy Lights,2,449,5,853,Online,Card,No,5
+XM00536,2025-12-20,Delhi,26-35,Female,Partner,Home Decor,LED Fairy Lights,3,449,10,1212,Store,UPI,No,4
+XM00537,2025-12-23,Chennai,60+,Female,Kids,Toys,Remote Car,1,1499,20,1199,Store,Cash,Yes,5
+XM00538,2025-12-22,Goa,18-25,Female,Colleagues,Electronics,Power Bank,3,1299,20,3118,Online,Card,Yes,5
+XM00539,2025-12-23,Chennai,36-45,Female,Colleagues,Toys,Doll House,2,1999,15,3398,Online,UPI,Yes,4
+XM00540,2025-12-17,Mumbai,36-45,Female,Family,Electronics,Bluetooth Earbuds,3,1999,20,4798,Store,UPI,No,3
+XM00541,2025-12-21,Mumbai,26-35,Male,Family,Books & Stationery,Story Book Set,1,699,10,629,Store,Card,Yes,4
+XM00542,2025-12-14,Goa,26-35,Male,Family,Chocolates & Sweets,Chocolate Hamper,2,999,20,1598,Online,COD,Yes,5
+XM00543,2025-12-22,Goa,36-45,Male,Family,Chocolates & Sweets,Plum Cake,5,549,0,2745,Online,Card,No,5
+XM00544,2025-12-18,Delhi,26-35,Female,Partner,Electronics,Bluetooth Speaker,1,2499,0,2499,Store,COD,Yes,4
+XM00545,2025-12-09,Kolkata,18-25,Female,Friends,Chocolates & Sweets,Plum Cake,1,549,0,549,Online,Card,No,4
+XM00546,2025-12-11,Mumbai,26-35,Male,Kids,Books & Stationery,Novel,3,399,20,958,Online,Card,Yes,4
+XM00547,2025-12-18,Delhi,18-25,Female,Partner,Chocolates & Sweets,Plum Cake,3,549,0,1647,Online,UPI,No,5
+XM00548,2025-12-01,Mumbai,46-60,Male,Kids,Clothing,Santa Cap Set,1,299,15,254,Store,UPI,Yes,4
+XM00549,2025-12-10,Delhi,18-25,Male,Family,Books & Stationery,Diary & Pen Set,1,499,0,499,Online,UPI,Yes,5
+XM00550,2025-12-17,Chennai,26-35,Female,Family,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Store,Cash,No,3
+XM00551,2025-12-12,Bengaluru,36-45,Female,Kids,Toys,Doll House,3,1999,15,5097,Online,UPI,No,4
+XM00552,2025-12-18,Pune,18-25,Female,Kids,Books & Stationery,Diary & Pen Set,3,499,20,1198,Online,Card,Yes,3
+XM00553,2025-12-19,Kolkata,46-60,Female,Colleagues,Electronics,Bluetooth Speaker,1,2499,15,2124,Online,COD,No,5
+XM00554,2025-12-15,Chennai,26-35,Male,Kids,Toys,Remote Car,1,1499,15,1274,Store,COD,Yes,3
+XM00555,2025-12-20,Delhi,26-35,Male,Partner,Electronics,Bluetooth Earbuds,2,1999,0,3998,Store,Card,No,3
+XM00556,2025-12-15,Mumbai,36-45,Female,Kids,Toys,Lego Set,2,2999,0,5998,Online,UPI,Yes,5
+XM00557,2025-12-15,Delhi,36-45,Male,Friends,Electronics,Bluetooth Speaker,2,2499,5,4748,Store,UPI,Yes,4
+XM00558,2025-12-18,Delhi,36-45,Female,Family,Personalized,Name Cushion,2,799,5,1518,Online,Card,Yes,4
+XM00559,2025-12-22,Mumbai,18-25,Male,Kids,Toys,Remote Car,1,1499,0,1499,Store,Card,Yes,4
+XM00560,2025-12-18,Bengaluru,26-35,Male,Kids,Chocolates & Sweets,Cookies Jar,2,399,0,798,Online,COD,No,5
+XM00561,2025-12-14,Goa,60+,Female,Colleagues,Chocolates & Sweets,Dry Fruit Box,1,1299,5,1234,Online,Card,No,5
+XM00562,2025-12-18,Hyderabad,26-35,Male,Kids,Personalized,Custom Mug,3,449,5,1280,Online,Cash,Yes,4
+XM00563,2025-12-02,Hyderabad,26-35,Male,Colleagues,Chocolates & Sweets,Cookies Jar,1,399,10,359,Online,UPI,No,5
+XM00564,2025-12-03,Goa,36-45,Male,Kids,Toys,Teddy Bear,3,799,0,2397,Online,Card,Yes,4
+XM00565,2025-12-21,Delhi,26-35,Female,Partner,Personalized,Engraved Keychain,3,299,5,852,Online,UPI,Yes,4
+XM00566,2025-12-23,Chennai,36-45,Male,Family,Chocolates & Sweets,Plum Cake,1,549,20,439,Online,Cash,Yes,4
+XM00567,2025-12-18,Hyderabad,46-60,Female,Colleagues,Chocolates & Sweets,Plum Cake,1,549,5,522,Store,COD,Yes,4
+XM00568,2025-12-13,Delhi,26-35,Male,Kids,Clothing,Winter Scarf,2,699,20,1118,Online,UPI,Yes,5
+XM00569,2025-12-12,Pune,46-60,Male,Kids,Home Decor,Christmas Tree,1,2199,0,2199,Online,COD,Yes,5
+XM00570,2025-12-15,Chennai,36-45,Female,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,COD,No,5
+XM00571,2025-12-20,Kolkata,26-35,Male,Kids,Toys,Lego Set,1,2999,10,2699,Store,Card,No,5
+XM00572,2025-12-07,Bengaluru,36-45,Male,Kids,Clothing,Santa Cap Set,3,299,0,897,Online,Card,No,4
+XM00573,2025-12-19,Bengaluru,46-60,Male,Kids,Home Decor,Wreath,3,899,10,2427,Store,UPI,No,4
+XM00574,2025-12-15,Delhi,26-35,Male,Kids,Personalized,Engraved Keychain,1,299,5,284,Online,UPI,Yes,5
+XM00575,2025-12-10,Chennai,46-60,Female,Kids,Personalized,Photo Frame,1,699,5,664,Online,COD,No,5
+XM00576,2025-12-12,Pune,26-35,Female,Friends,Home Decor,Wreath,1,899,15,764,Online,Card,No,5
+XM00577,2025-12-22,Bengaluru,26-35,Female,Kids,Toys,Doll House,1,1999,20,1599,Store,COD,Yes,5
+XM00578,2025-12-21,Delhi,26-35,Male,Partner,Home Decor,LED Fairy Lights,2,449,0,898,Online,COD,Yes,5
+XM00579,2025-12-20,Chennai,26-35,Female,Friends,Electronics,Power Bank,5,1299,15,5521,Online,Card,Yes,3
+XM00580,2025-12-22,Goa,26-35,Female,Family,Books & Stationery,Diary & Pen Set,1,499,0,499,Online,Cash,No,5
+XM00581,2025-12-06,Pune,36-45,Female,Family,Books & Stationery,Art Kit,2,899,0,1798,Online,COD,Yes,3
+XM00582,2025-12-15,Bengaluru,36-45,Male,Family,Home Decor,Christmas Tree,5,2199,0,10995,Online,UPI,No,5
+XM00583,2025-12-06,Bengaluru,26-35,Female,Kids,Toys,Remote Car,2,1499,10,2698,Online,UPI,Yes,5
+XM00584,2025-12-20,Goa,46-60,Female,Friends,Personalized,Photo Frame,1,699,0,699,Store,Cash,Yes,4
+XM00585,2025-12-21,Delhi,18-25,Female,Colleagues,Clothing,Christmas Sweater,3,1299,15,3312,Online,Card,No,5
+XM00586,2025-12-20,Chennai,60+,Male,Colleagues,Home Decor,LED Fairy Lights,1,449,10,404,Store,UPI,No,5
+XM00587,2025-12-07,Pune,36-45,Male,Friends,Chocolates & Sweets,Dry Fruit Box,2,1299,10,2338,Online,UPI,Yes,5
+XM00588,2025-12-14,Mumbai,18-25,Male,Family,Personalized,Name Cushion,1,799,10,719,Online,UPI,Yes,5
+XM00589,2025-12-08,Delhi,26-35,Male,Colleagues,Home Decor,Scented Candles,1,599,15,509,Online,Card,Yes,5
+XM00590,2025-12-17,Goa,36-45,Male,Partner,Electronics,Bluetooth Earbuds,2,1999,5,3798,Store,UPI,No,4
+XM00591,2025-12-20,Mumbai,26-35,Female,Family,Home Decor,Christmas Tree,1,2199,15,1869,Online,UPI,No,4
+XM00592,2025-12-21,Delhi,18-25,Male,Colleagues,Electronics,Power Bank,2,1299,0,2598,Store,UPI,No,4
+XM00593,2025-12-20,Pune,26-35,Male,Partner,Toys,Doll House,5,1999,0,9995,Online,Cash,Yes,4
+XM00594,2025-12-16,Pune,36-45,Male,Family,Personalized,Engraved Keychain,1,299,10,269,Online,Cash,No,4
+XM00595,2025-12-08,Bengaluru,18-25,Female,Friends,Home Decor,LED Fairy Lights,3,449,10,1212,Online,Card,Yes,5
+XM00596,2025-12-20,Bengaluru,60+,Female,Kids,Home Decor,LED Fairy Lights,2,449,0,898,Online,COD,No,4
+XM00597,2025-12-13,Mumbai,36-45,Male,Friends,Clothing,Christmas Sweater,5,1299,20,5196,Store,Card,Yes,4
+XM00598,2025-12-20,Mumbai,26-35,Female,Kids,Electronics,Power Bank,4,1299,0,5196,Online,UPI,Yes,3
+XM00599,2025-12-13,Delhi,36-45,Female,Kids,Electronics,Smart Watch,1,3499,20,2799,Online,COD,Yes,4
+XM00600,2025-12-16,Goa,46-60,Female,Partner,Toys,Lego Set,1,2999,5,2849,Online,Card,Yes,4
+XM00601,2025-12-14,Goa,18-25,Male,Family,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Store,Cash,Yes,5
+XM00602,2025-12-19,Mumbai,26-35,Male,Family,Home Decor,Scented Candles,3,599,15,1527,Online,Card,Yes,4
+XM00603,2025-12-14,Bengaluru,26-35,Male,Family,Personalized,Engraved Keychain,1,299,20,239,Store,Card,No,4
+XM00604,2025-12-09,Mumbai,36-45,Male,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,10,1169,Online,UPI,Yes,4
+XM00605,2025-12-10,Pune,46-60,Female,Partner,Chocolates & Sweets,Plum Cake,1,549,20,439,Online,Card,Yes,4
+XM00606,2025-12-12,Delhi,26-35,Male,Kids,Toys,Teddy Bear,3,799,0,2397,Store,UPI,Yes,3
+XM00607,2025-12-19,Delhi,18-25,Female,Family,Chocolates & Sweets,Dry Fruit Box,1,1299,10,1169,Online,UPI,No,3
+XM00608,2025-12-16,Goa,46-60,Male,Partner,Clothing,Hoodie,1,1599,20,1279,Online,Cash,Yes,5
+XM00609,2025-12-16,Chennai,36-45,Female,Friends,Clothing,Christmas Sweater,1,1299,0,1299,Online,Card,Yes,4
+XM00610,2025-12-04,Mumbai,46-60,Female,Partner,Personalized,Photo Frame,2,699,0,1398,Store,UPI,Yes,4
+XM00611,2025-12-19,Delhi,46-60,Male,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,20,1039,Store,COD,Yes,3
+XM00612,2025-12-08,Mumbai,26-35,Male,Family,Chocolates & Sweets,Dry Fruit Box,3,1299,0,3897,Online,Cash,No,4
+XM00613,2025-12-15,Hyderabad,26-35,Male,Kids,Toys,Lego Set,4,2999,0,11996,Online,Cash,Yes,3
+XM00614,2025-12-14,Delhi,36-45,Male,Family,Personalized,Engraved Keychain,4,299,10,1076,Online,UPI,No,5
+XM00615,2025-12-22,Delhi,26-35,Female,Kids,Personalized,Name Cushion,1,799,20,639,Store,UPI,No,5
+XM00616,2025-12-14,Chennai,26-35,Female,Kids,Clothing,Hoodie,1,1599,0,1599,Online,Cash,No,4
+XM00617,2025-12-12,Pune,18-25,Male,Friends,Clothing,Winter Scarf,2,699,20,1118,Online,Cash,No,5
+XM00618,2025-12-12,Mumbai,60+,Female,Kids,Home Decor,Christmas Tree,2,2199,10,3958,Online,Card,No,5
+XM00619,2025-12-21,Delhi,18-25,Male,Kids,Home Decor,Christmas Tree,2,2199,20,3518,Store,COD,Yes,5
+XM00620,2025-12-17,Goa,18-25,Male,Kids,Toys,Remote Car,2,1499,0,2998,Store,UPI,No,4
+XM00621,2025-12-14,Pune,26-35,Female,Colleagues,Clothing,Christmas Sweater,1,1299,0,1299,Store,UPI,Yes,5
+XM00622,2025-12-03,Hyderabad,46-60,Female,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Store,Card,Yes,5
+XM00623,2025-12-17,Chennai,18-25,Male,Family,Personalized,Name Cushion,1,799,0,799,Online,UPI,Yes,4
+XM00624,2025-12-23,Mumbai,26-35,Female,Partner,Chocolates & Sweets,Dry Fruit Box,2,1299,20,2078,Online,UPI,No,4
+XM00625,2025-12-18,Bengaluru,26-35,Female,Kids,Toys,Lego Set,1,2999,10,2699,Online,Card,Yes,4
+XM00626,2025-12-18,Kolkata,36-45,Male,Kids,Toys,Teddy Bear,2,799,15,1358,Online,UPI,Yes,4
+XM00627,2025-12-19,Delhi,60+,Female,Kids,Home Decor,Wreath,1,899,0,899,Online,COD,Yes,5
+XM00628,2025-12-14,Mumbai,26-35,Male,Family,Electronics,Bluetooth Earbuds,3,1999,20,4798,Online,Cash,Yes,3
+XM00629,2025-12-17,Chennai,46-60,Male,Friends,Clothing,Winter Scarf,1,699,15,594,Online,UPI,Yes,5
+XM00630,2025-12-18,Bengaluru,60+,Male,Family,Clothing,Hoodie,1,1599,0,1599,Online,UPI,No,5
+XM00631,2025-12-18,Bengaluru,26-35,Female,Kids,Home Decor,Wreath,1,899,5,854,Store,Card,Yes,5
+XM00632,2025-12-20,Pune,46-60,Male,Family,Toys,Lego Set,1,2999,0,2999,Online,COD,Yes,3
+XM00633,2025-12-21,Mumbai,36-45,Male,Family,Toys,Remote Car,1,1499,10,1349,Online,COD,No,4
+XM00634,2025-12-16,Pune,46-60,Male,Friends,Clothing,Hoodie,4,1599,20,5117,Online,Card,No,3
+XM00635,2025-12-23,Pune,26-35,Female,Partner,Personalized,Custom Mug,1,449,15,382,Online,UPI,No,5
+XM00636,2025-12-16,Kolkata,46-60,Male,Family,Electronics,Smart Watch,1,3499,5,3324,Store,Cash,Yes,5
+XM00637,2025-12-17,Delhi,26-35,Male,Kids,Personalized,Custom Mug,5,449,20,1796,Online,Card,Yes,4
+XM00638,2025-12-22,Delhi,26-35,Female,Kids,Chocolates & Sweets,Dry Fruit Box,2,1299,10,2338,Online,COD,No,4
+XM00639,2025-12-16,Delhi,36-45,Male,Friends,Chocolates & Sweets,Plum Cake,1,549,5,522,Store,COD,Yes,3
+XM00640,2025-12-11,Mumbai,18-25,Male,Partner,Toys,Remote Car,2,1499,5,2848,Online,UPI,No,5
+XM00641,2025-12-18,Mumbai,18-25,Female,Friends,Personalized,Custom Mug,5,449,20,1796,Store,UPI,Yes,5
+XM00642,2025-12-07,Kolkata,26-35,Male,Family,Personalized,Engraved Keychain,2,299,20,478,Online,UPI,No,5
+XM00643,2025-12-18,Bengaluru,36-45,Male,Family,Personalized,Photo Frame,1,699,0,699,Store,COD,Yes,4
+XM00644,2025-12-18,Delhi,18-25,Female,Colleagues,Clothing,Santa Cap Set,2,299,15,508,Store,Card,Yes,5
+XM00645,2025-12-14,Pune,36-45,Male,Kids,Personalized,Custom Mug,1,449,20,359,Store,UPI,Yes,3
+XM00646,2025-12-13,Delhi,60+,Female,Kids,Toys,Teddy Bear,2,799,20,1278,Online,UPI,No,4
+XM00647,2025-12-15,Delhi,36-45,Female,Family,Chocolates & Sweets,Plum Cake,2,549,0,1098,Store,COD,Yes,5
+XM00648,2025-12-22,Goa,18-25,Male,Kids,Toys,Doll House,1,1999,0,1999,Store,UPI,Yes,5
+XM00649,2025-12-14,Bengaluru,18-25,Female,Family,Chocolates & Sweets,Dry Fruit Box,2,1299,15,2208,Online,UPI,Yes,4
+XM00650,2025-12-07,Mumbai,26-35,Male,Partner,Chocolates & Sweets,Cookies Jar,1,399,0,399,Store,UPI,No,4
+XM00651,2025-12-10,Pune,18-25,Female,Kids,Clothing,Winter Scarf,1,699,0,699,Online,UPI,Yes,5
+XM00652,2025-12-17,Kolkata,26-35,Female,Friends,Home Decor,Wreath,2,899,5,1708,Online,Card,Yes,4
+XM00653,2025-12-16,Kolkata,36-45,Female,Friends,Clothing,Winter Scarf,2,699,15,1188,Online,Cash,No,5
+XM00654,2025-12-22,Kolkata,26-35,Female,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Online,UPI,Yes,5
+XM00655,2025-12-17,Chennai,60+,Male,Friends,Personalized,Custom Mug,1,449,0,449,Store,COD,Yes,4
+XM00656,2025-12-05,Chennai,36-45,Male,Friends,Home Decor,Scented Candles,1,599,5,569,Online,Card,No,3
+XM00657,2025-12-17,Mumbai,36-45,Male,Kids,Books & Stationery,Novel,1,399,5,379,Online,Cash,Yes,4
+XM00658,2025-12-19,Mumbai,36-45,Female,Kids,Toys,Teddy Bear,2,799,0,1598,Online,Card,No,5
+XM00659,2025-12-17,Pune,60+,Male,Family,Home Decor,LED Fairy Lights,1,449,5,427,Store,Cash,Yes,3
+XM00660,2025-12-09,Mumbai,46-60,Male,Kids,Toys,Doll House,1,1999,20,1599,Online,COD,Yes,4
+XM00661,2025-12-22,Chennai,36-45,Female,Friends,Clothing,Hoodie,4,1599,10,5756,Online,Card,Yes,4
+XM00662,2025-12-14,Mumbai,26-35,Female,Kids,Toys,Teddy Bear,2,799,20,1278,Online,Card,No,4
+XM00663,2025-12-20,Delhi,36-45,Female,Kids,Home Decor,LED Fairy Lights,1,449,0,449,Store,UPI,Yes,5
+XM00664,2025-12-16,Delhi,26-35,Female,Family,Electronics,Bluetooth Earbuds,2,1999,0,3998,Online,UPI,No,4
+XM00665,2025-12-18,Kolkata,36-45,Female,Colleagues,Personalized,Photo Frame,2,699,20,1118,Online,Cash,Yes,5
+XM00666,2025-12-16,Bengaluru,46-60,Female,Kids,Electronics,Smart Watch,1,3499,0,3499,Online,Card,No,5
+XM00667,2025-12-15,Goa,26-35,Male,Friends,Personalized,Photo Frame,2,699,15,1188,Online,UPI,Yes,5
+XM00668,2025-12-15,Delhi,26-35,Male,Kids,Toys,Doll House,2,1999,0,3998,Store,Card,Yes,4
+XM00669,2025-12-11,Kolkata,36-45,Female,Partner,Books & Stationery,Diary & Pen Set,3,499,10,1347,Online,UPI,Yes,4
+XM00670,2025-12-14,Goa,46-60,Male,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,5,1234,Store,Cash,Yes,5
+XM00671,2025-12-14,Chennai,18-25,Female,Kids,Home Decor,LED Fairy Lights,1,449,0,449,Online,UPI,No,5
+XM00672,2025-12-20,Chennai,26-35,Female,Colleagues,Electronics,Bluetooth Speaker,1,2499,15,2124,Store,COD,Yes,3
+XM00673,2025-12-14,Kolkata,18-25,Female,Kids,Clothing,Santa Cap Set,1,299,5,284,Online,UPI,No,4
+XM00674,2025-12-11,Pune,26-35,Male,Friends,Chocolates & Sweets,Dry Fruit Box,2,1299,5,2468,Online,UPI,Yes,4
+XM00675,2025-12-21,Delhi,26-35,Female,Kids,Toys,Remote Car,3,1499,5,4272,Online,Cash,Yes,4
+XM00676,2025-12-18,Bengaluru,46-60,Male,Friends,Home Decor,Christmas Tree,1,2199,15,1869,Store,UPI,Yes,4
+XM00677,2025-12-19,Delhi,18-25,Male,Partner,Electronics,Bluetooth Earbuds,2,1999,0,3998,Online,UPI,No,5
+XM00678,2025-12-09,Mumbai,26-35,Male,Friends,Home Decor,LED Fairy Lights,2,449,0,898,Store,UPI,No,5
+XM00679,2025-12-12,Goa,26-35,Male,Family,Home Decor,Scented Candles,2,599,15,1018,Online,UPI,No,4
+XM00680,2025-12-19,Pune,18-25,Female,Partner,Chocolates & Sweets,Cookies Jar,2,399,0,798,Online,Cash,Yes,4
+XM00681,2025-12-14,Delhi,46-60,Female,Kids,Toys,Remote Car,2,1499,0,2998,Online,Card,Yes,5
+XM00682,2025-12-22,Pune,60+,Male,Kids,Toys,Lego Set,1,2999,10,2699,Online,COD,Yes,5
+XM00683,2025-12-22,Chennai,18-25,Female,Family,Home Decor,Christmas Tree,1,2199,5,2089,Online,Cash,Yes,5
+XM00684,2025-12-17,Mumbai,46-60,Female,Kids,Books & Stationery,Diary & Pen Set,2,499,10,898,Online,UPI,Yes,4
+XM00685,2025-12-15,Chennai,26-35,Male,Family,Personalized,Photo Frame,1,699,0,699,Online,UPI,No,5
+XM00686,2025-12-23,Hyderabad,26-35,Female,Family,Home Decor,Scented Candles,2,599,10,1078,Online,UPI,Yes,5
+XM00687,2025-12-14,Pune,18-25,Female,Colleagues,Home Decor,LED Fairy Lights,1,449,0,449,Store,Card,Yes,5
+XM00688,2025-12-18,Hyderabad,18-25,Female,Partner,Books & Stationery,Art Kit,3,899,0,2697,Store,UPI,No,4
+XM00689,2025-12-09,Mumbai,26-35,Male,Kids,Chocolates & Sweets,Dry Fruit Box,3,1299,15,3312,Store,Card,Yes,4
+XM00690,2025-12-20,Kolkata,26-35,Male,Colleagues,Personalized,Engraved Keychain,3,299,10,807,Store,UPI,Yes,5
+XM00691,2025-12-09,Delhi,26-35,Male,Colleagues,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,Card,Yes,4
+XM00692,2025-12-20,Delhi,26-35,Female,Kids,Personalized,Engraved Keychain,1,299,15,254,Online,UPI,Yes,5
+XM00693,2025-12-23,Chennai,36-45,Female,Kids,Toys,Doll House,1,1999,5,1899,Store,Card,No,3
+XM00694,2025-12-09,Hyderabad,60+,Female,Family,Clothing,Christmas Sweater,1,1299,10,1169,Store,COD,No,4
+XM00695,2025-12-21,Mumbai,26-35,Male,Colleagues,Chocolates & Sweets,Chocolate Hamper,2,999,0,1998,Online,Card,Yes,5
+XM00696,2025-12-16,Pune,36-45,Male,Kids,Clothing,Santa Cap Set,1,299,0,299,Online,UPI,Yes,4
+XM00697,2025-12-16,Mumbai,46-60,Female,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,10,899,Online,Card,Yes,5
+XM00698,2025-12-20,Mumbai,26-35,Male,Partner,Toys,Teddy Bear,1,799,15,679,Store,UPI,No,5
+XM00699,2025-12-22,Kolkata,26-35,Female,Family,Personalized,Photo Frame,1,699,15,594,Store,Cash,Yes,4
+XM00700,2025-12-21,Kolkata,36-45,Female,Friends,Electronics,Bluetooth Speaker,1,2499,20,1999,Online,UPI,No,5
+XM00701,2025-12-21,Bengaluru,36-45,Male,Family,Home Decor,Wreath,4,899,0,3596,Store,Card,Yes,4
+XM00702,2025-12-16,Kolkata,26-35,Male,Friends,Clothing,Christmas Sweater,3,1299,0,3897,Online,COD,Yes,5
+XM00703,2025-12-18,Goa,18-25,Female,Kids,Toys,Teddy Bear,1,799,15,679,Online,Card,No,5
+XM00704,2025-12-24,Mumbai,36-45,Male,Family,Home Decor,LED Fairy Lights,2,449,0,898,Online,UPI,Yes,5
+XM00705,2025-12-15,Goa,36-45,Male,Family,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,UPI,Yes,3
+XM00706,2025-12-20,Goa,26-35,Female,Friends,Personalized,Engraved Keychain,3,299,5,852,Online,Card,No,5
+XM00707,2025-12-15,Chennai,36-45,Male,Kids,Personalized,Custom Mug,1,449,0,449,Online,COD,Yes,4
+XM00708,2025-12-18,Chennai,36-45,Male,Kids,Clothing,Hoodie,1,1599,5,1519,Online,Cash,Yes,5
+XM00709,2025-12-21,Chennai,26-35,Male,Family,Electronics,Bluetooth Earbuds,5,1999,5,9495,Store,Cash,No,5
+XM00710,2025-12-08,Delhi,26-35,Male,Family,Toys,Lego Set,1,2999,0,2999,Store,UPI,Yes,4
+XM00711,2025-12-17,Chennai,26-35,Female,Partner,Clothing,Christmas Sweater,4,1299,10,4676,Online,UPI,No,5
+XM00712,2025-12-15,Hyderabad,18-25,Male,Partner,Toys,Teddy Bear,2,799,15,1358,Store,UPI,Yes,5
+XM00713,2025-12-19,Mumbai,18-25,Female,Family,Clothing,Hoodie,1,1599,10,1439,Store,Card,Yes,5
+XM00714,2025-12-22,Bengaluru,26-35,Female,Partner,Clothing,Hoodie,1,1599,5,1519,Online,Card,No,4
+XM00715,2025-12-18,Pune,46-60,Male,Colleagues,Books & Stationery,Art Kit,2,899,10,1618,Store,UPI,No,3
+XM00716,2025-12-20,Delhi,18-25,Female,Friends,Electronics,Power Bank,1,1299,20,1039,Online,UPI,Yes,3
+XM00717,2025-12-23,Kolkata,26-35,Male,Kids,Clothing,Christmas Sweater,1,1299,5,1234,Online,UPI,Yes,5
+XM00718,2025-12-21,Kolkata,46-60,Male,Colleagues,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,UPI,Yes,5
+XM00719,2025-12-18,Mumbai,26-35,Male,Partner,Books & Stationery,Diary & Pen Set,1,499,15,424,Store,UPI,Yes,5
+XM00720,2025-12-22,Mumbai,26-35,Male,Partner,Toys,Remote Car,1,1499,20,1199,Online,Card,No,4
+XM00721,2025-12-15,Mumbai,46-60,Female,Partner,Clothing,Christmas Sweater,1,1299,5,1234,Store,UPI,Yes,4
+XM00722,2025-12-06,Hyderabad,18-25,Female,Friends,Toys,Lego Set,1,2999,0,2999,Online,UPI,No,4
+XM00723,2025-12-21,Mumbai,26-35,Male,Partner,Toys,Remote Car,3,1499,0,4497,Online,UPI,No,3
+XM00724,2025-12-14,Mumbai,18-25,Female,Family,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,Cash,Yes,5
+XM00725,2025-12-17,Delhi,18-25,Male,Kids,Toys,Lego Set,1,2999,0,2999,Store,UPI,Yes,5
+XM00726,2025-12-22,Chennai,26-35,Female,Kids,Personalized,Custom Mug,1,449,20,359,Store,Card,No,5
+XM00727,2025-12-20,Mumbai,26-35,Female,Kids,Chocolates & Sweets,Cookies Jar,1,399,5,379,Store,Card,Yes,3
+XM00728,2025-12-22,Bengaluru,46-60,Female,Kids,Toys,Remote Car,2,1499,0,2998,Online,UPI,No,5
+XM00729,2025-12-13,Bengaluru,46-60,Male,Partner,Personalized,Name Cushion,2,799,0,1598,Online,Card,No,3
+XM00730,2025-12-21,Goa,26-35,Female,Family,Personalized,Custom Mug,2,449,20,718,Store,UPI,No,4
+XM00731,2025-12-11,Delhi,36-45,Female,Kids,Toys,Remote Car,2,1499,0,2998,Store,UPI,No,4
+XM00732,2025-12-24,Delhi,18-25,Female,Friends,Personalized,Name Cushion,2,799,5,1518,Online,Cash,No,4
+XM00733,2025-12-14,Delhi,18-25,Female,Kids,Electronics,Bluetooth Speaker,3,2499,20,5998,Online,Card,Yes,4
+XM00734,2025-12-20,Delhi,26-35,Female,Family,Personalized,Photo Frame,3,699,15,1782,Online,UPI,No,5
+XM00735,2025-12-16,Kolkata,18-25,Female,Colleagues,Electronics,Smart Watch,2,3499,15,5948,Store,UPI,Yes,3
+XM00736,2025-12-17,Bengaluru,26-35,Female,Family,Chocolates & Sweets,Chocolate Hamper,4,999,20,3197,Online,UPI,Yes,4
+XM00737,2025-12-15,Kolkata,60+,Female,Family,Electronics,Power Bank,1,1299,15,1104,Store,Cash,Yes,5
+XM00738,2025-12-17,Mumbai,46-60,Female,Friends,Electronics,Smart Watch,1,3499,20,2799,Online,Card,No,5
+XM00739,2025-12-22,Chennai,18-25,Male,Friends,Personalized,Photo Frame,1,699,15,594,Store,UPI,Yes,4
+XM00740,2025-12-06,Hyderabad,26-35,Male,Family,Chocolates & Sweets,Dry Fruit Box,5,1299,20,5196,Online,UPI,Yes,5
+XM00741,2025-12-14,Bengaluru,60+,Female,Family,Toys,Lego Set,1,2999,0,2999,Online,Card,Yes,4
+XM00742,2025-12-22,Mumbai,18-25,Male,Family,Electronics,Smart Watch,1,3499,15,2974,Online,Card,Yes,3
+XM00743,2025-12-22,Mumbai,46-60,Male,Family,Personalized,Name Cushion,1,799,20,639,Online,COD,Yes,3
+XM00744,2025-12-22,Bengaluru,36-45,Female,Partner,Clothing,Santa Cap Set,4,299,5,1136,Store,Card,Yes,4
+XM00745,2025-12-17,Mumbai,46-60,Female,Friends,Books & Stationery,Art Kit,2,899,0,1798,Online,UPI,No,5
+XM00746,2025-12-23,Mumbai,26-35,Male,Colleagues,Chocolates & Sweets,Plum Cake,4,549,0,2196,Store,UPI,Yes,5
+XM00747,2025-12-08,Chennai,18-25,Male,Family,Personalized,Name Cushion,5,799,0,3995,Online,Card,Yes,5
+XM00748,2025-12-18,Chennai,46-60,Female,Partner,Chocolates & Sweets,Dry Fruit Box,3,1299,0,3897,Online,UPI,Yes,5
+XM00749,2025-12-22,Chennai,36-45,Female,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Store,UPI,Yes,5
+XM00750,2025-12-10,Chennai,36-45,Female,Family,Home Decor,LED Fairy Lights,1,449,20,359,Online,Card,Yes,5
+XM00751,2025-12-13,Pune,18-25,Male,Partner,Electronics,Bluetooth Speaker,4,2499,10,8996,Store,UPI,No,4
+XM00752,2025-12-13,Chennai,60+,Female,Kids,Personalized,Photo Frame,1,699,20,559,Online,Card,Yes,5
+XM00753,2025-12-02,Bengaluru,18-25,Female,Friends,Home Decor,Scented Candles,2,599,0,1198,Online,UPI,No,5
+XM00754,2025-12-06,Bengaluru,26-35,Male,Kids,Toys,Teddy Bear,2,799,20,1278,Store,UPI,No,4
+XM00755,2025-12-23,Delhi,36-45,Male,Family,Personalized,Name Cushion,1,799,0,799,Store,Card,Yes,4
+XM00756,2025-12-16,Kolkata,36-45,Female,Family,Electronics,Power Bank,2,1299,10,2338,Online,COD,Yes,4
+XM00757,2025-12-24,Mumbai,36-45,Female,Friends,Books & Stationery,Story Book Set,3,699,10,1887,Online,Card,No,5
+XM00758,2025-12-16,Bengaluru,18-25,Female,Family,Electronics,Bluetooth Earbuds,1,1999,15,1699,Online,UPI,Yes,3
+XM00759,2025-12-20,Mumbai,46-60,Male,Kids,Electronics,Power Bank,1,1299,5,1234,Store,Card,No,5
+XM00760,2025-12-18,Delhi,26-35,Male,Family,Books & Stationery,Art Kit,4,899,0,3596,Store,UPI,Yes,5
+XM00761,2025-12-20,Bengaluru,18-25,Female,Partner,Personalized,Name Cushion,1,799,15,679,Store,UPI,Yes,4
+XM00762,2025-12-14,Kolkata,46-60,Male,Kids,Toys,Lego Set,1,2999,0,2999,Store,COD,Yes,3
+XM00763,2025-12-05,Hyderabad,36-45,Male,Family,Electronics,Smart Watch,1,3499,0,3499,Store,Cash,Yes,5
+XM00764,2025-12-17,Delhi,26-35,Male,Kids,Chocolates & Sweets,Plum Cake,2,549,10,988,Online,UPI,Yes,3
+XM00765,2025-12-19,Kolkata,26-35,Female,Kids,Personalized,Name Cushion,2,799,10,1438,Online,COD,Yes,5
+XM00766,2025-12-21,Goa,26-35,Female,Family,Home Decor,Wreath,2,899,0,1798,Store,COD,Yes,4
+XM00767,2025-12-23,Kolkata,36-45,Male,Kids,Personalized,Photo Frame,1,699,10,629,Store,Card,Yes,5
+XM00768,2025-12-22,Chennai,18-25,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,10,899,Store,UPI,No,4
+XM00769,2025-12-21,Hyderabad,26-35,Male,Family,Personalized,Custom Mug,1,449,0,449,Online,COD,Yes,4
+XM00770,2025-12-19,Kolkata,36-45,Male,Kids,Chocolates & Sweets,Chocolate Hamper,4,999,5,3796,Online,UPI,Yes,5
+XM00771,2025-12-18,Goa,26-35,Male,Kids,Toys,Teddy Bear,1,799,5,759,Online,COD,Yes,4
+XM00772,2025-12-16,Kolkata,36-45,Female,Kids,Personalized,Name Cushion,3,799,5,2277,Online,UPI,Yes,5
+XM00773,2025-12-20,Chennai,26-35,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,Card,No,4
+XM00774,2025-12-23,Mumbai,46-60,Male,Partner,Clothing,Hoodie,2,1599,10,2878,Online,Card,Yes,5
+XM00775,2025-12-21,Delhi,18-25,Female,Partner,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,UPI,Yes,4
+XM00776,2025-12-18,Chennai,46-60,Female,Family,Electronics,Bluetooth Speaker,1,2499,20,1999,Store,UPI,Yes,3
+XM00777,2025-12-09,Goa,26-35,Female,Friends,Personalized,Engraved Keychain,1,299,20,239,Online,Card,Yes,4
+XM00778,2025-12-17,Mumbai,26-35,Female,Colleagues,Books & Stationery,Art Kit,3,899,15,2292,Store,UPI,Yes,5
+XM00779,2025-12-07,Pune,36-45,Male,Partner,Chocolates & Sweets,Plum Cake,2,549,10,988,Online,UPI,Yes,5
+XM00780,2025-12-20,Bengaluru,18-25,Male,Friends,Personalized,Photo Frame,1,699,20,559,Online,Card,No,5
+XM00781,2025-12-23,Hyderabad,36-45,Female,Kids,Electronics,Bluetooth Earbuds,4,1999,0,7996,Online,Card,No,5
+XM00782,2025-12-21,Mumbai,36-45,Female,Kids,Toys,Teddy Bear,2,799,15,1358,Online,UPI,Yes,5
+XM00783,2025-12-18,Mumbai,46-60,Male,Family,Personalized,Custom Mug,1,449,10,404,Online,COD,No,5
+XM00784,2025-12-18,Bengaluru,26-35,Female,Kids,Toys,Teddy Bear,1,799,0,799,Online,UPI,No,5
+XM00785,2025-12-13,Mumbai,18-25,Female,Family,Personalized,Name Cushion,1,799,0,799,Store,UPI,Yes,5
+XM00786,2025-12-12,Mumbai,36-45,Male,Friends,Home Decor,Wreath,5,899,10,4046,Online,COD,No,5
+XM00787,2025-12-10,Hyderabad,36-45,Male,Friends,Clothing,Christmas Sweater,5,1299,15,5521,Store,UPI,No,4
+XM00788,2025-12-15,Mumbai,60+,Female,Friends,Toys,Lego Set,1,2999,15,2549,Online,COD,Yes,4
+XM00789,2025-12-15,Mumbai,26-35,Male,Family,Home Decor,LED Fairy Lights,1,449,5,427,Store,Card,No,3
+XM00790,2025-12-14,Mumbai,18-25,Male,Family,Clothing,Santa Cap Set,1,299,20,239,Online,UPI,No,5
+XM00791,2025-12-17,Pune,18-25,Male,Colleagues,Home Decor,Wreath,2,899,5,1708,Online,UPI,Yes,5
+XM00792,2025-12-16,Delhi,36-45,Female,Friends,Clothing,Winter Scarf,1,699,0,699,Online,COD,No,3
+XM00793,2025-12-23,Pune,36-45,Female,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,20,799,Store,UPI,No,5
+XM00794,2025-12-22,Bengaluru,18-25,Female,Partner,Chocolates & Sweets,Plum Cake,1,549,10,494,Online,UPI,Yes,4
+XM00795,2025-12-06,Bengaluru,26-35,Male,Family,Electronics,Smart Watch,1,3499,15,2974,Online,UPI,Yes,5
+XM00796,2025-12-16,Bengaluru,18-25,Female,Partner,Chocolates & Sweets,Chocolate Hamper,2,999,0,1998,Online,UPI,Yes,4
+XM00797,2025-12-16,Kolkata,36-45,Female,Family,Toys,Doll House,2,1999,20,3198,Online,UPI,No,4
+XM00798,2025-12-22,Mumbai,26-35,Female,Colleagues,Home Decor,Christmas Tree,1,2199,15,1869,Online,Cash,Yes,4
+XM00799,2025-12-22,Kolkata,46-60,Male,Friends,Electronics,Smart Watch,1,3499,0,3499,Store,UPI,Yes,5
+XM00800,2025-12-07,Pune,36-45,Female,Kids,Electronics,Smart Watch,2,3499,5,6648,Store,COD,No,4
+XM00801,2025-12-14,Bengaluru,18-25,Female,Kids,Toys,Teddy Bear,1,799,5,759,Online,UPI,Yes,3
+XM00802,2025-12-20,Kolkata,60+,Female,Friends,Clothing,Hoodie,1,1599,10,1439,Online,COD,No,4
+XM00803,2025-12-11,Chennai,18-25,Male,Family,Clothing,Santa Cap Set,1,299,15,254,Online,COD,Yes,5
+XM00804,2025-12-20,Bengaluru,26-35,Male,Friends,Home Decor,Wreath,1,899,15,764,Store,Card,No,3
+XM00805,2025-12-24,Mumbai,18-25,Male,Kids,Personalized,Photo Frame,3,699,5,1992,Online,UPI,Yes,4
+XM00806,2025-12-18,Kolkata,36-45,Female,Family,Books & Stationery,Diary & Pen Set,2,499,20,798,Online,UPI,Yes,4
+XM00807,2025-12-16,Delhi,46-60,Female,Colleagues,Toys,Doll House,2,1999,0,3998,Online,UPI,Yes,5
+XM00808,2025-12-17,Mumbai,36-45,Male,Colleagues,Electronics,Power Bank,1,1299,20,1039,Online,UPI,Yes,3
+XM00809,2025-12-22,Pune,60+,Male,Partner,Toys,Teddy Bear,1,799,20,639,Online,UPI,No,4
+XM00810,2025-12-18,Kolkata,26-35,Female,Friends,Toys,Doll House,2,1999,15,3398,Online,UPI,Yes,5
+XM00811,2025-12-20,Kolkata,36-45,Female,Family,Home Decor,Christmas Tree,1,2199,10,1979,Store,Card,Yes,4
+XM00812,2025-12-20,Pune,18-25,Male,Partner,Chocolates & Sweets,Dry Fruit Box,2,1299,10,2338,Online,COD,Yes,5
+XM00813,2025-12-15,Delhi,18-25,Female,Friends,Personalized,Name Cushion,4,799,10,2876,Online,COD,Yes,5
+XM00814,2025-12-16,Mumbai,26-35,Male,Kids,Toys,Lego Set,1,2999,5,2849,Store,UPI,Yes,4
+XM00815,2025-12-02,Hyderabad,18-25,Female,Friends,Clothing,Winter Scarf,2,699,15,1188,Online,UPI,Yes,3
+XM00816,2025-12-18,Mumbai,46-60,Female,Kids,Toys,Doll House,2,1999,20,3198,Store,UPI,Yes,4
+XM00817,2025-12-23,Delhi,18-25,Female,Kids,Clothing,Christmas Sweater,1,1299,5,1234,Online,Card,Yes,5
+XM00818,2025-12-10,Pune,26-35,Female,Family,Home Decor,Wreath,2,899,15,1528,Store,UPI,No,5
+XM00819,2025-12-23,Pune,46-60,Male,Colleagues,Electronics,Smart Watch,1,3499,15,2974,Online,UPI,Yes,3
+XM00820,2025-12-02,Bengaluru,18-25,Female,Family,Chocolates & Sweets,Cookies Jar,1,399,10,359,Online,UPI,Yes,4
+XM00821,2025-12-08,Mumbai,26-35,Male,Kids,Electronics,Bluetooth Speaker,1,2499,0,2499,Online,Card,No,5
+XM00822,2025-12-22,Mumbai,26-35,Female,Colleagues,Personalized,Engraved Keychain,1,299,0,299,Store,Card,No,4
+XM00823,2025-12-09,Delhi,46-60,Male,Kids,Personalized,Photo Frame,1,699,20,559,Online,Cash,No,4
+XM00824,2025-12-22,Kolkata,46-60,Female,Friends,Toys,Lego Set,4,2999,5,11396,Store,COD,No,5
+XM00825,2025-12-18,Delhi,46-60,Male,Kids,Toys,Remote Car,1,1499,0,1499,Online,Card,Yes,5
+XM00826,2025-12-20,Kolkata,18-25,Male,Friends,Clothing,Christmas Sweater,2,1299,15,2208,Online,Card,No,4
+XM00827,2025-12-11,Goa,18-25,Female,Friends,Clothing,Hoodie,1,1599,15,1359,Online,UPI,Yes,4
+XM00828,2025-12-06,Kolkata,36-45,Female,Partner,Clothing,Christmas Sweater,1,1299,10,1169,Online,Card,No,5
+XM00829,2025-12-06,Delhi,36-45,Male,Friends,Clothing,Christmas Sweater,2,1299,0,2598,Store,COD,No,5
+XM00830,2025-12-18,Delhi,26-35,Female,Family,Home Decor,LED Fairy Lights,2,449,15,763,Online,COD,No,3
+XM00831,2025-12-17,Delhi,60+,Male,Colleagues,Electronics,Bluetooth Speaker,1,2499,0,2499,Store,Card,Yes,4
+XM00832,2025-12-07,Chennai,46-60,Male,Family,Chocolates & Sweets,Chocolate Hamper,1,999,20,799,Store,UPI,Yes,4
+XM00833,2025-12-23,Bengaluru,36-45,Female,Friends,Books & Stationery,Diary & Pen Set,1,499,20,399,Store,Card,Yes,3
+XM00834,2025-12-20,Mumbai,26-35,Male,Kids,Toys,Remote Car,1,1499,0,1499,Online,UPI,Yes,5
+XM00835,2025-12-09,Hyderabad,26-35,Male,Colleagues,Electronics,Bluetooth Earbuds,1,1999,15,1699,Online,Card,Yes,4
+XM00836,2025-12-15,Hyderabad,46-60,Male,Partner,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,UPI,Yes,5
+XM00837,2025-12-18,Delhi,26-35,Male,Kids,Home Decor,Scented Candles,2,599,5,1138,Online,UPI,Yes,5
+XM00838,2025-12-07,Hyderabad,18-25,Female,Partner,Books & Stationery,Story Book Set,1,699,15,594,Store,Cash,No,5
+XM00839,2025-12-19,Delhi,46-60,Female,Kids,Electronics,Power Bank,1,1299,5,1234,Online,Card,Yes,3
+XM00840,2025-12-05,Bengaluru,36-45,Male,Friends,Personalized,Name Cushion,1,799,15,679,Online,Card,Yes,4
+XM00841,2025-12-10,Bengaluru,46-60,Male,Family,Clothing,Santa Cap Set,1,299,20,239,Store,UPI,Yes,3
+XM00842,2025-12-06,Kolkata,26-35,Female,Partner,Personalized,Photo Frame,1,699,0,699,Online,UPI,No,5
+XM00843,2025-12-22,Pune,60+,Male,Friends,Personalized,Custom Mug,5,449,0,2245,Online,COD,Yes,4
+XM00844,2025-12-18,Bengaluru,60+,Male,Friends,Home Decor,Christmas Tree,1,2199,20,1759,Online,Card,Yes,4
+XM00845,2025-12-18,Goa,36-45,Female,Colleagues,Personalized,Engraved Keychain,1,299,5,284,Store,COD,Yes,3
+XM00846,2025-12-23,Chennai,26-35,Male,Kids,Toys,Teddy Bear,1,799,0,799,Online,UPI,Yes,3
+XM00847,2025-12-17,Bengaluru,26-35,Male,Kids,Home Decor,Scented Candles,2,599,0,1198,Store,Card,Yes,5
+XM00848,2025-12-08,Chennai,18-25,Male,Colleagues,Chocolates & Sweets,Plum Cake,1,549,0,549,Store,Cash,Yes,5
+XM00849,2025-12-20,Pune,18-25,Female,Friends,Electronics,Power Bank,1,1299,20,1039,Online,Card,Yes,5
+XM00850,2025-12-15,Hyderabad,26-35,Male,Family,Toys,Doll House,3,1999,20,4798,Store,Card,Yes,5
+XM00851,2025-12-08,Hyderabad,26-35,Female,Partner,Chocolates & Sweets,Dry Fruit Box,1,1299,20,1039,Store,Cash,No,4
+XM00852,2025-12-16,Delhi,26-35,Male,Family,Clothing,Christmas Sweater,1,1299,0,1299,Online,UPI,Yes,5
+XM00853,2025-12-05,Kolkata,26-35,Female,Family,Home Decor,Wreath,2,899,0,1798,Online,UPI,No,4
+XM00854,2025-12-12,Bengaluru,26-35,Male,Partner,Clothing,Hoodie,1,1599,10,1439,Store,Card,Yes,4
+XM00855,2025-12-12,Delhi,18-25,Female,Partner,Electronics,Power Bank,4,1299,20,4157,Online,Card,Yes,4
+XM00856,2025-12-10,Mumbai,46-60,Male,Kids,Toys,Doll House,1,1999,20,1599,Store,UPI,Yes,5
+XM00857,2025-12-14,Hyderabad,18-25,Female,Friends,Clothing,Santa Cap Set,2,299,5,568,Store,Card,No,5
+XM00858,2025-12-15,Mumbai,26-35,Male,Colleagues,Clothing,Santa Cap Set,1,299,20,239,Online,Card,Yes,5
+XM00859,2025-12-23,Mumbai,18-25,Male,Partner,Chocolates & Sweets,Dry Fruit Box,2,1299,0,2598,Store,UPI,No,5
+XM00860,2025-12-14,Bengaluru,36-45,Male,Family,Toys,Lego Set,5,2999,0,14995,Store,Cash,No,4
+XM00861,2025-12-12,Kolkata,26-35,Female,Family,Books & Stationery,Diary & Pen Set,2,499,0,998,Store,Card,No,5
+XM00862,2025-12-16,Delhi,26-35,Female,Kids,Personalized,Engraved Keychain,1,299,15,254,Store,Card,Yes,4
+XM00863,2025-12-06,Hyderabad,46-60,Male,Partner,Electronics,Bluetooth Speaker,4,2499,0,9996,Online,UPI,Yes,3
+XM00864,2025-12-22,Delhi,26-35,Male,Partner,Home Decor,Christmas Tree,1,2199,0,2199,Store,COD,Yes,4
+XM00865,2025-12-06,Hyderabad,18-25,Female,Partner,Toys,Remote Car,5,1499,5,7120,Online,UPI,No,5
+XM00866,2025-12-20,Goa,26-35,Male,Colleagues,Clothing,Santa Cap Set,4,299,15,1017,Online,Card,No,5
+XM00867,2025-12-12,Bengaluru,18-25,Male,Kids,Home Decor,Christmas Tree,1,2199,20,1759,Online,Card,No,5
+XM00868,2025-12-23,Bengaluru,26-35,Male,Colleagues,Home Decor,LED Fairy Lights,1,449,0,449,Online,UPI,Yes,3
+XM00869,2025-12-13,Kolkata,46-60,Male,Family,Home Decor,Scented Candles,3,599,10,1617,Store,UPI,Yes,3
+XM00870,2025-12-17,Goa,26-35,Male,Family,Personalized,Engraved Keychain,1,299,0,299,Online,COD,No,3
+XM00871,2025-12-06,Pune,46-60,Male,Colleagues,Chocolates & Sweets,Dry Fruit Box,2,1299,5,2468,Online,Card,No,5
+XM00872,2025-12-21,Mumbai,18-25,Female,Friends,Clothing,Winter Scarf,1,699,5,664,Online,UPI,No,4
+XM00873,2025-12-16,Mumbai,36-45,Female,Family,Books & Stationery,Diary & Pen Set,5,499,5,2370,Online,UPI,No,4
+XM00874,2025-12-14,Delhi,36-45,Male,Kids,Chocolates & Sweets,Chocolate Hamper,2,999,15,1698,Online,Cash,Yes,4
+XM00875,2025-12-21,Goa,46-60,Male,Family,Home Decor,Wreath,2,899,20,1438,Store,UPI,No,5
+XM00876,2025-12-17,Bengaluru,46-60,Female,Partner,Home Decor,LED Fairy Lights,4,449,20,1437,Store,UPI,No,5
+XM00877,2025-12-11,Bengaluru,26-35,Male,Friends,Books & Stationery,Story Book Set,3,699,5,1992,Online,UPI,Yes,4
+XM00878,2025-12-13,Delhi,18-25,Female,Family,Chocolates & Sweets,Chocolate Hamper,4,999,10,3596,Store,Card,No,4
+XM00879,2025-12-19,Bengaluru,46-60,Female,Friends,Chocolates & Sweets,Chocolate Hamper,1,999,15,849,Online,UPI,No,5
+XM00880,2025-12-18,Delhi,18-25,Male,Friends,Electronics,Smart Watch,2,3499,15,5948,Online,Card,Yes,5
+XM00881,2025-12-22,Hyderabad,26-35,Female,Kids,Clothing,Winter Scarf,1,699,15,594,Store,COD,Yes,4
+XM00882,2025-12-19,Delhi,46-60,Male,Partner,Home Decor,Wreath,1,899,20,719,Store,COD,No,4
+XM00883,2025-12-19,Pune,46-60,Male,Kids,Toys,Doll House,2,1999,5,3798,Store,COD,Yes,5
+XM00884,2025-12-02,Delhi,26-35,Male,Kids,Personalized,Engraved Keychain,5,299,10,1346,Store,Card,No,5
+XM00885,2025-12-15,Bengaluru,36-45,Male,Kids,Electronics,Bluetooth Speaker,1,2499,0,2499,Online,Card,No,4
+XM00886,2025-12-09,Delhi,46-60,Female,Kids,Electronics,Power Bank,2,1299,15,2208,Store,Card,Yes,4
+XM00887,2025-12-15,Hyderabad,18-25,Female,Kids,Electronics,Bluetooth Speaker,1,2499,20,1999,Online,Card,No,4
+XM00888,2025-12-20,Chennai,36-45,Male,Partner,Toys,Lego Set,1,2999,10,2699,Online,Card,No,4
+XM00889,2025-12-08,Bengaluru,60+,Female,Kids,Books & Stationery,Novel,1,399,15,339,Online,UPI,No,4
+XM00890,2025-12-20,Hyderabad,26-35,Female,Friends,Personalized,Photo Frame,2,699,0,1398,Online,Card,Yes,3
+XM00891,2025-12-16,Bengaluru,26-35,Male,Partner,Toys,Teddy Bear,2,799,0,1598,Online,COD,No,5
+XM00892,2025-12-17,Bengaluru,46-60,Male,Family,Chocolates & Sweets,Plum Cake,1,549,0,549,Online,UPI,Yes,4
+XM00893,2025-12-20,Pune,26-35,Female,Partner,Chocolates & Sweets,Plum Cake,2,549,20,878,Store,Cash,No,5
+XM00894,2025-12-20,Kolkata,26-35,Female,Kids,Electronics,Smart Watch,1,3499,0,3499,Online,UPI,Yes,5
+XM00895,2025-12-08,Mumbai,26-35,Male,Family,Personalized,Custom Mug,2,449,10,808,Online,UPI,Yes,4
+XM00896,2025-12-16,Goa,46-60,Female,Friends,Toys,Remote Car,1,1499,5,1424,Store,COD,Yes,3
+XM00897,2025-12-12,Bengaluru,46-60,Male,Kids,Toys,Teddy Bear,1,799,20,639,Store,UPI,Yes,3
+XM00898,2025-12-12,Bengaluru,36-45,Male,Kids,Toys,Remote Car,1,1499,5,1424,Store,Cash,No,4
+XM00899,2025-12-17,Pune,36-45,Male,Colleagues,Electronics,Bluetooth Earbuds,1,1999,0,1999,Store,Card,Yes,5
+XM00900,2025-12-23,Kolkata,26-35,Male,Family,Books & Stationery,Story Book Set,2,699,0,1398,Store,COD,Yes,5
+XM00901,2025-12-22,Mumbai,36-45,Female,Family,Personalized,Name Cushion,1,799,5,759,Online,UPI,Yes,5
+XM00902,2025-12-05,Delhi,18-25,Female,Family,Personalized,Engraved Keychain,1,299,20,239,Online,UPI,Yes,5
+XM00903,2025-12-22,Delhi,36-45,Male,Family,Toys,Remote Car,1,1499,0,1499,Store,COD,No,5
+XM00904,2025-12-18,Kolkata,18-25,Female,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,Card,No,4
+XM00905,2025-12-19,Kolkata,18-25,Female,Colleagues,Personalized,Name Cushion,2,799,10,1438,Online,Cash,Yes,4
+XM00906,2025-12-12,Chennai,18-25,Male,Partner,Chocolates & Sweets,Chocolate Hamper,3,999,0,2997,Online,COD,Yes,4
+XM00907,2025-12-09,Delhi,18-25,Male,Friends,Clothing,Winter Scarf,2,699,5,1328,Online,UPI,Yes,3
+XM00908,2025-12-05,Goa,18-25,Female,Partner,Electronics,Bluetooth Speaker,1,2499,20,1999,Store,Card,Yes,4
+XM00909,2025-12-08,Goa,36-45,Female,Family,Personalized,Photo Frame,1,699,10,629,Store,UPI,Yes,5
+XM00910,2025-12-22,Pune,46-60,Male,Kids,Toys,Teddy Bear,4,799,0,3196,Store,UPI,No,4
+XM00911,2025-12-21,Hyderabad,60+,Female,Partner,Toys,Teddy Bear,1,799,5,759,Online,Card,Yes,4
+XM00912,2025-12-19,Mumbai,46-60,Female,Partner,Home Decor,Wreath,1,899,0,899,Online,Card,Yes,4
+XM00913,2025-12-04,Bengaluru,26-35,Female,Family,Home Decor,Christmas Tree,2,2199,10,3958,Online,UPI,Yes,4
+XM00914,2025-12-22,Kolkata,60+,Male,Family,Clothing,Christmas Sweater,3,1299,0,3897,Online,Cash,Yes,4
+XM00915,2025-12-16,Bengaluru,60+,Male,Kids,Electronics,Power Bank,1,1299,0,1299,Online,UPI,Yes,4
+XM00916,2025-12-08,Kolkata,46-60,Male,Kids,Chocolates & Sweets,Cookies Jar,1,399,15,339,Online,UPI,No,3
+XM00917,2025-12-16,Chennai,26-35,Female,Partner,Home Decor,Scented Candles,1,599,20,479,Online,Card,Yes,4
+XM00918,2025-12-14,Kolkata,18-25,Female,Friends,Clothing,Christmas Sweater,1,1299,20,1039,Store,UPI,Yes,3
+XM00919,2025-12-20,Hyderabad,36-45,Male,Friends,Clothing,Christmas Sweater,1,1299,5,1234,Store,UPI,Yes,5
+XM00920,2025-12-20,Chennai,18-25,Female,Kids,Clothing,Christmas Sweater,2,1299,0,2598,Online,UPI,Yes,5
+XM00921,2025-12-21,Hyderabad,26-35,Female,Family,Books & Stationery,Novel,2,399,5,758,Online,UPI,No,4
+XM00922,2025-12-19,Kolkata,26-35,Male,Friends,Personalized,Custom Mug,3,449,0,1347,Store,Card,No,4
+XM00923,2025-12-19,Kolkata,18-25,Female,Friends,Personalized,Custom Mug,1,449,0,449,Store,Card,No,5
+XM00924,2025-12-21,Mumbai,26-35,Female,Partner,Home Decor,Christmas Tree,1,2199,15,1869,Store,UPI,No,4
+XM00925,2025-12-14,Bengaluru,26-35,Male,Kids,Toys,Doll House,1,1999,0,1999,Online,Card,Yes,4
+XM00926,2025-12-18,Hyderabad,46-60,Male,Family,Personalized,Engraved Keychain,1,299,20,239,Store,UPI,Yes,3
+XM00927,2025-12-16,Delhi,36-45,Male,Kids,Toys,Teddy Bear,2,799,0,1598,Online,UPI,Yes,4
+XM00928,2025-12-14,Hyderabad,26-35,Female,Partner,Home Decor,Wreath,1,899,0,899,Online,Card,Yes,3
+XM00929,2025-12-11,Chennai,18-25,Male,Kids,Clothing,Santa Cap Set,1,299,10,269,Online,UPI,No,5
+XM00930,2025-12-22,Hyderabad,60+,Male,Family,Personalized,Photo Frame,2,699,0,1398,Online,Cash,Yes,4
+XM00931,2025-12-17,Hyderabad,36-45,Female,Friends,Personalized,Engraved Keychain,1,299,10,269,Online,Card,Yes,5
+XM00932,2025-12-14,Pune,46-60,Female,Kids,Clothing,Christmas Sweater,1,1299,15,1104,Store,UPI,No,3
+XM00933,2025-12-10,Bengaluru,60+,Male,Kids,Toys,Lego Set,2,2999,15,5098,Store,UPI,No,4
+XM00934,2025-12-13,Bengaluru,36-45,Male,Kids,Clothing,Hoodie,1,1599,0,1599,Store,UPI,No,5
+XM00935,2025-12-22,Bengaluru,18-25,Female,Kids,Chocolates & Sweets,Cookies Jar,1,399,5,379,Online,Cash,Yes,4
+XM00936,2025-12-19,Mumbai,18-25,Female,Family,Personalized,Photo Frame,4,699,0,2796,Online,COD,No,4
+XM00937,2025-12-15,Mumbai,26-35,Female,Kids,Personalized,Name Cushion,1,799,20,639,Online,UPI,Yes,4
+XM00938,2025-12-17,Kolkata,26-35,Female,Kids,Toys,Teddy Bear,1,799,20,639,Store,UPI,No,4
+XM00939,2025-12-19,Delhi,18-25,Male,Kids,Personalized,Name Cushion,1,799,15,679,Store,Card,No,5
+XM00940,2025-12-21,Delhi,36-45,Female,Kids,Toys,Remote Car,2,1499,5,2848,Store,UPI,Yes,5
+XM00941,2025-12-22,Mumbai,60+,Female,Kids,Home Decor,LED Fairy Lights,1,449,5,427,Online,UPI,Yes,5
+XM00942,2025-12-08,Mumbai,26-35,Male,Kids,Chocolates & Sweets,Cookies Jar,3,399,20,958,Store,Card,No,5
+XM00943,2025-12-11,Delhi,26-35,Female,Partner,Chocolates & Sweets,Plum Cake,4,549,0,2196,Online,Card,Yes,5
+XM00944,2025-12-22,Bengaluru,60+,Male,Partner,Personalized,Name Cushion,1,799,20,639,Online,Cash,Yes,5
+XM00945,2025-12-21,Mumbai,18-25,Male,Kids,Toys,Doll House,1,1999,15,1699,Store,UPI,No,3
+XM00946,2025-12-23,Bengaluru,46-60,Female,Friends,Home Decor,LED Fairy Lights,1,449,0,449,Online,UPI,Yes,5
+XM00947,2025-12-17,Bengaluru,26-35,Male,Partner,Personalized,Name Cushion,1,799,15,679,Store,Card,Yes,5
+XM00948,2025-12-18,Pune,36-45,Female,Kids,Toys,Lego Set,1,2999,15,2549,Online,UPI,Yes,3
+XM00949,2025-12-23,Bengaluru,18-25,Male,Partner,Home Decor,Christmas Tree,1,2199,5,2089,Online,Cash,Yes,5
+XM00950,2025-12-19,Kolkata,26-35,Male,Colleagues,Electronics,Smart Watch,3,3499,20,8398,Online,Card,Yes,3
+XM00951,2025-12-12,Bengaluru,26-35,Female,Kids,Chocolates & Sweets,Chocolate Hamper,3,999,15,2547,Store,UPI,No,5
+XM00952,2025-12-15,Goa,18-25,Female,Friends,Personalized,Name Cushion,3,799,0,2397,Store,Card,Yes,3
+XM00953,2025-12-07,Hyderabad,26-35,Female,Kids,Clothing,Winter Scarf,1,699,0,699,Online,Card,No,4
+XM00954,2025-12-13,Mumbai,36-45,Female,Family,Toys,Remote Car,2,1499,15,2548,Online,UPI,Yes,5
+XM00955,2025-12-09,Goa,46-60,Male,Colleagues,Home Decor,Wreath,1,899,0,899,Online,Card,Yes,4
+XM00956,2025-12-12,Delhi,36-45,Male,Kids,Electronics,Bluetooth Earbuds,2,1999,10,3598,Store,UPI,No,5
+XM00957,2025-12-18,Mumbai,60+,Female,Friends,Personalized,Engraved Keychain,2,299,0,598,Store,Card,Yes,3
+XM00958,2025-12-07,Kolkata,18-25,Female,Colleagues,Personalized,Custom Mug,1,449,5,427,Online,COD,No,4
+XM00959,2025-12-22,Hyderabad,26-35,Female,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,Card,Yes,4
+XM00960,2025-12-23,Mumbai,46-60,Female,Family,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Store,UPI,Yes,3
+XM00961,2025-12-21,Delhi,26-35,Female,Partner,Electronics,Power Bank,5,1299,10,5846,Online,UPI,Yes,5
+XM00962,2025-12-18,Mumbai,18-25,Male,Family,Clothing,Winter Scarf,2,699,15,1188,Online,UPI,Yes,5
+XM00963,2025-12-16,Mumbai,26-35,Male,Colleagues,Clothing,Christmas Sweater,3,1299,20,3118,Online,Cash,No,4
+XM00964,2025-12-10,Chennai,36-45,Female,Kids,Books & Stationery,Diary & Pen Set,1,499,10,449,Store,COD,No,5
+XM00965,2025-12-07,Mumbai,26-35,Female,Friends,Electronics,Bluetooth Speaker,4,2499,15,8497,Online,COD,Yes,5
+XM00966,2025-12-13,Delhi,26-35,Female,Family,Chocolates & Sweets,Dry Fruit Box,2,1299,0,2598,Store,Card,Yes,5
+XM00967,2025-12-15,Chennai,26-35,Female,Partner,Electronics,Bluetooth Earbuds,1,1999,10,1799,Online,COD,No,4
+XM00968,2025-12-20,Mumbai,36-45,Female,Friends,Clothing,Hoodie,4,1599,0,6396,Online,Card,Yes,4
+XM00969,2025-12-10,Delhi,36-45,Male,Kids,Home Decor,LED Fairy Lights,2,449,0,898,Store,UPI,Yes,4
+XM00970,2025-12-11,Delhi,18-25,Female,Colleagues,Chocolates & Sweets,Dry Fruit Box,1,1299,20,1039,Online,Card,No,4
+XM00971,2025-12-07,Bengaluru,18-25,Male,Partner,Toys,Remote Car,1,1499,5,1424,Store,COD,Yes,5
+XM00972,2025-12-19,Bengaluru,46-60,Male,Kids,Home Decor,Scented Candles,1,599,10,539,Online,UPI,Yes,3
+XM00973,2025-12-09,Mumbai,18-25,Male,Friends,Home Decor,Christmas Tree,4,2199,0,8796,Online,Cash,No,4
+XM00974,2025-12-14,Chennai,26-35,Male,Family,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Store,Card,Yes,5
+XM00975,2025-12-20,Mumbai,18-25,Female,Family,Books & Stationery,Novel,1,399,0,399,Store,Card,No,5
+XM00976,2025-12-10,Goa,36-45,Female,Kids,Clothing,Santa Cap Set,3,299,5,852,Online,Card,No,4
+XM00977,2025-12-22,Bengaluru,36-45,Female,Partner,Home Decor,Scented Candles,2,599,10,1078,Store,Card,Yes,4
+XM00978,2025-12-22,Mumbai,18-25,Male,Friends,Electronics,Bluetooth Earbuds,1,1999,20,1599,Online,UPI,No,5
+XM00979,2025-12-14,Pune,26-35,Female,Family,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,UPI,Yes,5
+XM00980,2025-12-12,Delhi,26-35,Female,Family,Clothing,Hoodie,1,1599,5,1519,Store,UPI,No,4
+XM00981,2025-12-16,Delhi,26-35,Female,Kids,Home Decor,Christmas Tree,2,2199,0,4398,Store,UPI,No,5
+XM00982,2025-12-20,Bengaluru,26-35,Female,Kids,Toys,Remote Car,1,1499,5,1424,Store,UPI,No,5
+XM00983,2025-12-20,Goa,26-35,Male,Friends,Toys,Doll House,1,1999,20,1599,Online,UPI,Yes,5
+XM00984,2025-12-08,Bengaluru,26-35,Female,Kids,Toys,Lego Set,2,2999,15,5098,Online,UPI,Yes,4
+XM00985,2025-12-17,Kolkata,18-25,Male,Friends,Clothing,Christmas Sweater,1,1299,20,1039,Online,Card,No,4
+XM00986,2025-12-15,Delhi,26-35,Male,Kids,Toys,Lego Set,2,2999,10,5398,Online,UPI,Yes,5
+XM00987,2025-12-02,Pune,18-25,Male,Colleagues,Home Decor,Christmas Tree,1,2199,15,1869,Online,Card,No,5
+XM00988,2025-12-15,Delhi,60+,Female,Partner,Electronics,Smart Watch,1,3499,20,2799,Online,Cash,Yes,3
+XM00989,2025-12-18,Delhi,36-45,Female,Family,Home Decor,Wreath,2,899,15,1528,Store,Cash,Yes,5
+XM00990,2025-12-17,Mumbai,26-35,Female,Family,Home Decor,Wreath,1,899,20,719,Online,Card,Yes,5
+XM00991,2025-12-14,Chennai,18-25,Female,Kids,Personalized,Name Cushion,2,799,0,1598,Online,COD,Yes,4
+XM00992,2025-12-14,Mumbai,26-35,Male,Partner,Clothing,Hoodie,1,1599,0,1599,Store,UPI,Yes,5
+XM00993,2025-12-18,Pune,26-35,Male,Kids,Home Decor,Wreath,1,899,5,854,Store,Card,Yes,4
+XM00994,2025-12-15,Bengaluru,26-35,Female,Partner,Books & Stationery,Art Kit,1,899,15,764,Store,UPI,No,5
+XM00995,2025-12-15,Goa,18-25,Male,Friends,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,UPI,No,3
+XM00996,2025-12-11,Delhi,26-35,Female,Partner,Chocolates & Sweets,Plum Cake,4,549,5,2086,Store,UPI,Yes,4
+XM00997,2025-12-09,Bengaluru,46-60,Female,Partner,Personalized,Custom Mug,3,449,0,1347,Online,Card,No,5
+XM00998,2025-12-09,Delhi,36-45,Female,Partner,Personalized,Engraved Keychain,1,299,15,254,Online,UPI,Yes,3
+XM00999,2025-12-16,Delhi,18-25,Male,Partner,Chocolates & Sweets,Chocolate Hamper,2,999,5,1898,Online,Cash,No,4
+XM01000,2025-12-13,Hyderabad,36-45,Male,Family,Chocolates & Sweets,Plum Cake,3,549,10,1482,Online,UPI,Yes,5
+XM01001,2025-12-10,Mumbai,36-45,Female,Family,Books & Stationery,Diary & Pen Set,1,499,15,424,Online,UPI,Yes,5
+XM01002,2025-12-06,Kolkata,36-45,Female,Kids,Electronics,Bluetooth Earbuds,1,1999,10,1799,Store,Cash,Yes,5
+XM01003,2025-12-04,Kolkata,18-25,Female,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,UPI,Yes,4
+XM01004,2025-12-20,Hyderabad,46-60,Female,Kids,Chocolates & Sweets,Chocolate Hamper,4,999,10,3596,Online,Cash,Yes,4
+XM01005,2025-12-13,Hyderabad,18-25,Female,Kids,Electronics,Bluetooth Speaker,1,2499,0,2499,Online,Card,Yes,4
+XM01006,2025-12-15,Chennai,26-35,Male,Colleagues,Chocolates & Sweets,Dry Fruit Box,2,1299,5,2468,Online,UPI,Yes,5
+XM01007,2025-12-23,Hyderabad,36-45,Female,Partner,Chocolates & Sweets,Plum Cake,1,549,10,494,Online,UPI,Yes,4
+XM01008,2025-12-16,Bengaluru,18-25,Male,Family,Electronics,Bluetooth Speaker,4,2499,0,9996,Online,Card,Yes,5
+XM01009,2025-12-10,Pune,36-45,Male,Family,Chocolates & Sweets,Plum Cake,5,549,0,2745,Online,Card,No,5
+XM01010,2025-12-18,Bengaluru,18-25,Female,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,5,1234,Online,Card,Yes,4
+XM01011,2025-12-20,Goa,46-60,Male,Partner,Home Decor,Wreath,2,899,15,1528,Store,UPI,No,3
+XM01012,2025-12-17,Goa,26-35,Male,Friends,Books & Stationery,Novel,1,399,20,319,Online,UPI,No,5
+XM01013,2025-12-08,Delhi,46-60,Female,Family,Home Decor,Wreath,2,899,0,1798,Store,COD,Yes,5
+XM01014,2025-12-17,Mumbai,60+,Male,Friends,Clothing,Christmas Sweater,4,1299,0,5196,Online,Card,Yes,5
+XM01015,2025-12-10,Mumbai,36-45,Female,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,10,1169,Online,Cash,Yes,4
+XM01016,2025-12-21,Chennai,18-25,Female,Partner,Chocolates & Sweets,Plum Cake,2,549,10,988,Online,UPI,No,5
+XM01017,2025-12-12,Mumbai,26-35,Male,Kids,Toys,Teddy Bear,2,799,15,1358,Online,UPI,Yes,5
+XM01018,2025-12-12,Hyderabad,36-45,Male,Family,Personalized,Engraved Keychain,1,299,0,299,Store,UPI,No,5
+XM01019,2025-12-13,Chennai,36-45,Male,Partner,Chocolates & Sweets,Dry Fruit Box,2,1299,10,2338,Store,Card,Yes,5
+XM01020,2025-12-15,Chennai,36-45,Female,Friends,Clothing,Winter Scarf,1,699,15,594,Online,UPI,No,4
+XM01021,2025-12-22,Hyderabad,26-35,Female,Kids,Electronics,Power Bank,1,1299,0,1299,Store,UPI,Yes,5
+XM01022,2025-12-06,Mumbai,46-60,Female,Family,Electronics,Power Bank,1,1299,20,1039,Online,UPI,Yes,4
+XM01023,2025-12-16,Chennai,26-35,Male,Kids,Books & Stationery,Diary & Pen Set,3,499,5,1422,Store,UPI,Yes,5
+XM01024,2025-12-17,Pune,26-35,Female,Kids,Toys,Lego Set,2,2999,5,5698,Store,COD,No,5
+XM01025,2025-12-09,Delhi,36-45,Male,Friends,Personalized,Custom Mug,2,449,5,853,Store,UPI,No,3
+XM01026,2025-12-07,Mumbai,18-25,Male,Friends,Clothing,Winter Scarf,1,699,20,559,Store,COD,Yes,4
+XM01027,2025-12-12,Chennai,26-35,Female,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,COD,Yes,5
+XM01028,2025-12-17,Bengaluru,36-45,Female,Family,Toys,Lego Set,4,2999,5,11396,Online,Cash,No,5
+XM01029,2025-12-22,Bengaluru,18-25,Female,Kids,Books & Stationery,Story Book Set,1,699,0,699,Store,COD,No,5
+XM01030,2025-12-24,Delhi,26-35,Female,Friends,Books & Stationery,Diary & Pen Set,1,499,0,499,Store,Card,No,5
+XM01031,2025-12-17,Mumbai,36-45,Female,Kids,Personalized,Engraved Keychain,2,299,20,478,Store,Card,No,4
+XM01032,2025-12-19,Delhi,18-25,Female,Friends,Electronics,Smart Watch,1,3499,5,3324,Store,UPI,Yes,5
+XM01033,2025-12-13,Hyderabad,60+,Male,Family,Chocolates & Sweets,Dry Fruit Box,1,1299,20,1039,Store,Cash,No,5
+XM01034,2025-12-21,Pune,36-45,Male,Kids,Toys,Remote Car,2,1499,10,2698,Store,Cash,No,5
+XM01035,2025-12-08,Mumbai,18-25,Male,Friends,Toys,Lego Set,1,2999,10,2699,Store,UPI,Yes,5
+XM01036,2025-12-21,Hyderabad,26-35,Female,Family,Personalized,Engraved Keychain,3,299,20,718,Online,Card,Yes,5
+XM01037,2025-12-22,Pune,18-25,Female,Family,Toys,Lego Set,1,2999,0,2999,Online,Card,Yes,3
+XM01038,2025-12-19,Hyderabad,18-25,Female,Colleagues,Clothing,Hoodie,1,1599,20,1279,Store,COD,Yes,3
+XM01039,2025-12-09,Bengaluru,26-35,Male,Kids,Toys,Remote Car,3,1499,10,4047,Store,UPI,Yes,4
+XM01040,2025-12-15,Delhi,18-25,Male,Friends,Personalized,Photo Frame,1,699,0,699,Store,Card,No,4
+XM01041,2025-12-20,Delhi,18-25,Female,Partner,Personalized,Custom Mug,5,449,0,2245,Store,UPI,Yes,5
+XM01042,2025-12-18,Bengaluru,18-25,Male,Kids,Toys,Teddy Bear,1,799,0,799,Online,Card,Yes,5
+XM01043,2025-12-12,Mumbai,36-45,Female,Family,Home Decor,Christmas Tree,5,2199,10,9896,Online,UPI,Yes,5
+XM01044,2025-12-12,Mumbai,46-60,Male,Family,Personalized,Custom Mug,1,449,15,382,Store,COD,No,4
+XM01045,2025-12-23,Delhi,26-35,Male,Kids,Clothing,Santa Cap Set,1,299,0,299,Store,COD,Yes,4
+XM01046,2025-12-20,Goa,36-45,Male,Colleagues,Clothing,Christmas Sweater,1,1299,0,1299,Online,UPI,Yes,5
+XM01047,2025-12-10,Delhi,26-35,Female,Kids,Chocolates & Sweets,Chocolate Hamper,2,999,15,1698,Store,COD,No,5
+XM01048,2025-12-20,Chennai,36-45,Male,Family,Electronics,Bluetooth Earbuds,1,1999,15,1699,Store,UPI,No,5
+XM01049,2025-12-11,Delhi,60+,Female,Friends,Home Decor,Scented Candles,3,599,0,1797,Store,UPI,Yes,5
+XM01050,2025-12-17,Delhi,26-35,Male,Colleagues,Personalized,Photo Frame,3,699,0,2097,Online,Card,Yes,5
+XM01051,2025-12-07,Delhi,26-35,Female,Colleagues,Electronics,Smart Watch,1,3499,10,3149,Online,COD,Yes,5
+XM01052,2025-12-13,Delhi,46-60,Female,Kids,Home Decor,Scented Candles,1,599,10,539,Online,Cash,No,5
+XM01053,2025-12-05,Chennai,46-60,Female,Kids,Toys,Teddy Bear,2,799,20,1278,Store,Cash,No,4
+XM01054,2025-12-21,Chennai,26-35,Female,Kids,Toys,Remote Car,3,1499,5,4272,Store,Card,No,4
+XM01055,2025-12-10,Mumbai,46-60,Male,Family,Personalized,Engraved Keychain,1,299,20,239,Store,UPI,No,5
+XM01056,2025-12-18,Kolkata,46-60,Female,Kids,Books & Stationery,Art Kit,1,899,5,854,Online,Card,Yes,3
+XM01057,2025-12-16,Pune,46-60,Female,Kids,Personalized,Engraved Keychain,1,299,0,299,Online,UPI,Yes,4
+XM01058,2025-12-19,Kolkata,26-35,Female,Family,Clothing,Santa Cap Set,1,299,0,299,Online,Card,No,5
+XM01059,2025-12-11,Delhi,26-35,Female,Family,Home Decor,Wreath,3,899,0,2697,Online,COD,Yes,4
+XM01060,2025-12-23,Goa,18-25,Male,Family,Clothing,Christmas Sweater,2,1299,5,2468,Online,Cash,No,5
+XM01061,2025-12-15,Chennai,26-35,Female,Kids,Toys,Remote Car,2,1499,5,2848,Store,UPI,Yes,4
+XM01062,2025-12-07,Hyderabad,36-45,Female,Kids,Toys,Doll House,1,1999,0,1999,Online,Card,No,3
+XM01063,2025-12-14,Delhi,26-35,Female,Kids,Chocolates & Sweets,Plum Cake,2,549,5,1043,Store,UPI,No,4
+XM01064,2025-12-16,Delhi,46-60,Female,Partner,Personalized,Photo Frame,2,699,0,1398,Store,UPI,Yes,4
+XM01065,2025-12-20,Pune,46-60,Female,Kids,Home Decor,Christmas Tree,1,2199,0,2199,Store,COD,Yes,4
+XM01066,2025-12-19,Delhi,26-35,Male,Kids,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,UPI,No,5
+XM01067,2025-12-17,Mumbai,36-45,Male,Family,Electronics,Bluetooth Earbuds,1,1999,20,1599,Online,UPI,Yes,4
+XM01068,2025-12-16,Goa,26-35,Male,Kids,Clothing,Christmas Sweater,1,1299,20,1039,Store,UPI,Yes,5
+XM01069,2025-12-05,Mumbai,26-35,Female,Partner,Chocolates & Sweets,Dry Fruit Box,5,1299,0,6495,Online,Cash,No,5
+XM01070,2025-12-08,Bengaluru,18-25,Female,Family,Home Decor,Scented Candles,4,599,0,2396,Online,COD,No,4
+XM01071,2025-12-14,Mumbai,26-35,Female,Colleagues,Toys,Teddy Bear,1,799,15,679,Online,UPI,Yes,5
+XM01072,2025-12-12,Mumbai,26-35,Female,Kids,Books & Stationery,Story Book Set,1,699,5,664,Online,UPI,Yes,3
+XM01073,2025-12-21,Mumbai,46-60,Male,Family,Electronics,Bluetooth Speaker,1,2499,20,1999,Store,COD,No,4
+XM01074,2025-12-02,Hyderabad,26-35,Male,Family,Personalized,Engraved Keychain,3,299,20,718,Online,UPI,No,5
+XM01075,2025-12-16,Mumbai,36-45,Male,Family,Electronics,Power Bank,3,1299,10,3507,Store,UPI,No,4
+XM01076,2025-12-18,Chennai,26-35,Female,Kids,Personalized,Engraved Keychain,1,299,20,239,Online,UPI,No,5
+XM01077,2025-12-18,Mumbai,18-25,Female,Partner,Books & Stationery,Art Kit,1,899,20,719,Online,COD,Yes,5
+XM01078,2025-12-18,Bengaluru,26-35,Female,Colleagues,Chocolates & Sweets,Plum Cake,1,549,0,549,Online,Cash,No,4
+XM01079,2025-12-10,Goa,46-60,Female,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Store,UPI,Yes,5
+XM01080,2025-12-22,Chennai,26-35,Male,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,UPI,No,5
+XM01081,2025-12-18,Hyderabad,26-35,Male,Kids,Personalized,Custom Mug,1,449,15,382,Store,COD,No,5
+XM01082,2025-12-22,Bengaluru,36-45,Female,Partner,Books & Stationery,Diary & Pen Set,1,499,10,449,Online,Card,Yes,4
+XM01083,2025-12-10,Delhi,60+,Female,Kids,Personalized,Engraved Keychain,2,299,20,478,Online,Card,No,5
+XM01084,2025-12-18,Delhi,18-25,Female,Kids,Toys,Remote Car,3,1499,5,4272,Online,Cash,Yes,5
+XM01085,2025-12-10,Mumbai,46-60,Male,Friends,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Store,UPI,Yes,4
+XM01086,2025-12-24,Hyderabad,36-45,Male,Family,Home Decor,LED Fairy Lights,3,449,20,1078,Store,Card,No,4
+XM01087,2025-12-09,Bengaluru,26-35,Male,Partner,Personalized,Engraved Keychain,1,299,0,299,Store,Card,No,4
+XM01088,2025-12-22,Goa,18-25,Female,Kids,Books & Stationery,Art Kit,1,899,15,764,Online,Card,Yes,3
+XM01089,2025-12-12,Kolkata,36-45,Male,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Online,UPI,Yes,5
+XM01090,2025-12-21,Delhi,26-35,Male,Family,Chocolates & Sweets,Plum Cake,1,549,15,467,Online,Card,No,3
+XM01091,2025-12-23,Mumbai,46-60,Female,Friends,Personalized,Photo Frame,1,699,5,664,Online,Card,Yes,4
+XM01092,2025-12-05,Chennai,46-60,Male,Kids,Toys,Lego Set,1,2999,10,2699,Store,UPI,Yes,4
+XM01093,2025-12-20,Chennai,46-60,Male,Friends,Books & Stationery,Art Kit,1,899,10,809,Store,Card,Yes,5
+XM01094,2025-12-20,Hyderabad,36-45,Female,Partner,Electronics,Bluetooth Speaker,4,2499,0,9996,Store,UPI,No,3
+XM01095,2025-12-01,Bengaluru,36-45,Male,Kids,Electronics,Power Bank,1,1299,0,1299,Online,UPI,Yes,4
+XM01096,2025-12-18,Hyderabad,46-60,Male,Friends,Clothing,Winter Scarf,2,699,0,1398,Online,UPI,Yes,5
+XM01097,2025-12-22,Kolkata,46-60,Female,Family,Chocolates & Sweets,Plum Cake,1,549,5,522,Store,UPI,Yes,3
+XM01098,2025-12-15,Bengaluru,36-45,Male,Colleagues,Books & Stationery,Story Book Set,1,699,20,559,Store,Cash,Yes,3
+XM01099,2025-12-19,Bengaluru,18-25,Male,Colleagues,Home Decor,Scented Candles,3,599,0,1797,Online,UPI,Yes,5
+XM01100,2025-12-21,Delhi,36-45,Female,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Online,UPI,Yes,4
+XM01101,2025-12-21,Bengaluru,36-45,Male,Family,Chocolates & Sweets,Dry Fruit Box,2,1299,15,2208,Store,UPI,Yes,5
+XM01102,2025-12-06,Mumbai,26-35,Female,Kids,Books & Stationery,Novel,1,399,10,359,Online,COD,No,5
+XM01103,2025-12-21,Delhi,46-60,Female,Partner,Personalized,Custom Mug,1,449,10,404,Online,UPI,No,5
+XM01104,2025-12-09,Chennai,26-35,Male,Family,Toys,Doll House,2,1999,15,3398,Store,COD,Yes,4
+XM01105,2025-12-23,Delhi,36-45,Male,Partner,Books & Stationery,Art Kit,1,899,15,764,Online,UPI,No,5
+XM01106,2025-12-18,Mumbai,46-60,Male,Friends,Electronics,Bluetooth Speaker,1,2499,5,2374,Store,UPI,No,5
+XM01107,2025-12-07,Pune,18-25,Female,Kids,Electronics,Smart Watch,1,3499,15,2974,Store,Card,Yes,4
+XM01108,2025-12-12,Pune,46-60,Male,Family,Electronics,Bluetooth Speaker,1,2499,15,2124,Store,UPI,Yes,4
+XM01109,2025-12-21,Delhi,46-60,Male,Friends,Personalized,Photo Frame,1,699,0,699,Online,Card,Yes,3
+XM01110,2025-12-22,Mumbai,18-25,Female,Kids,Clothing,Christmas Sweater,1,1299,15,1104,Online,COD,Yes,4
+XM01111,2025-12-16,Delhi,26-35,Female,Partner,Toys,Lego Set,1,2999,20,2399,Online,Card,No,4
+XM01112,2025-12-08,Pune,26-35,Male,Family,Clothing,Santa Cap Set,2,299,10,538,Online,Cash,Yes,5
+XM01113,2025-12-05,Bengaluru,18-25,Female,Colleagues,Home Decor,LED Fairy Lights,2,449,0,898,Online,UPI,Yes,4
+XM01114,2025-12-20,Kolkata,26-35,Male,Friends,Electronics,Bluetooth Speaker,1,2499,0,2499,Online,UPI,No,3
+XM01115,2025-12-14,Delhi,36-45,Female,Friends,Home Decor,Christmas Tree,2,2199,15,3738,Online,Card,No,4
+XM01116,2025-12-12,Chennai,60+,Female,Family,Personalized,Engraved Keychain,1,299,15,254,Online,COD,No,3
+XM01117,2025-12-09,Mumbai,26-35,Female,Friends,Home Decor,Christmas Tree,1,2199,15,1869,Online,COD,Yes,4
+XM01118,2025-12-21,Pune,60+,Female,Kids,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,UPI,No,5
+XM01119,2025-12-20,Kolkata,46-60,Male,Kids,Toys,Lego Set,2,2999,0,5998,Store,UPI,Yes,4
+XM01120,2025-12-11,Hyderabad,26-35,Male,Kids,Home Decor,Christmas Tree,2,2199,0,4398,Store,Card,Yes,4
+XM01121,2025-12-22,Bengaluru,18-25,Female,Family,Toys,Teddy Bear,1,799,15,679,Online,UPI,No,5
+XM01122,2025-12-17,Goa,46-60,Male,Kids,Home Decor,Wreath,2,899,0,1798,Online,UPI,No,5
+XM01123,2025-12-19,Chennai,26-35,Female,Kids,Personalized,Name Cushion,3,799,5,2277,Online,UPI,Yes,3
+XM01124,2025-12-22,Kolkata,46-60,Male,Friends,Clothing,Winter Scarf,1,699,0,699,Online,UPI,Yes,5
+XM01125,2025-12-13,Chennai,46-60,Male,Partner,Personalized,Engraved Keychain,3,299,0,897,Store,Cash,Yes,5
+XM01126,2025-12-07,Chennai,18-25,Male,Family,Electronics,Power Bank,1,1299,20,1039,Store,UPI,Yes,5
+XM01127,2025-12-21,Chennai,36-45,Male,Kids,Books & Stationery,Art Kit,2,899,10,1618,Online,Card,Yes,4
+XM01128,2025-12-18,Delhi,26-35,Female,Colleagues,Home Decor,LED Fairy Lights,4,449,0,1796,Online,Card,Yes,5
+XM01129,2025-12-09,Hyderabad,26-35,Male,Partner,Chocolates & Sweets,Chocolate Hamper,3,999,20,2398,Store,UPI,No,5
+XM01130,2025-12-22,Delhi,26-35,Male,Partner,Clothing,Christmas Sweater,2,1299,20,2078,Store,Card,Yes,4
+XM01131,2025-12-20,Bengaluru,46-60,Male,Colleagues,Home Decor,Scented Candles,1,599,10,539,Online,Card,Yes,3
+XM01132,2025-12-07,Chennai,36-45,Male,Partner,Home Decor,Scented Candles,1,599,0,599,Online,UPI,Yes,5
+XM01133,2025-12-05,Bengaluru,60+,Male,Colleagues,Clothing,Hoodie,1,1599,0,1599,Store,Card,Yes,5
+XM01134,2025-12-08,Kolkata,18-25,Male,Family,Chocolates & Sweets,Plum Cake,1,549,15,467,Online,UPI,Yes,3
+XM01135,2025-12-22,Delhi,26-35,Female,Family,Home Decor,LED Fairy Lights,1,449,5,427,Store,Cash,Yes,4
+XM01136,2025-12-21,Chennai,46-60,Male,Family,Toys,Lego Set,4,2999,20,9597,Online,Cash,No,5
+XM01137,2025-12-15,Pune,36-45,Male,Partner,Chocolates & Sweets,Cookies Jar,2,399,5,758,Online,UPI,No,5
+XM01138,2025-12-15,Goa,18-25,Female,Partner,Personalized,Engraved Keychain,2,299,15,508,Online,UPI,Yes,3
+XM01139,2025-12-17,Pune,18-25,Male,Family,Electronics,Smart Watch,1,3499,15,2974,Store,Card,Yes,3
+XM01140,2025-12-23,Goa,26-35,Male,Kids,Chocolates & Sweets,Cookies Jar,2,399,10,718,Online,UPI,Yes,3
+XM01141,2025-12-19,Bengaluru,18-25,Male,Partner,Personalized,Photo Frame,1,699,20,559,Online,UPI,Yes,5
+XM01142,2025-12-22,Bengaluru,36-45,Male,Partner,Home Decor,LED Fairy Lights,1,449,0,449,Store,COD,Yes,4
+XM01143,2025-12-14,Mumbai,18-25,Female,Friends,Toys,Teddy Bear,1,799,0,799,Online,COD,Yes,4
+XM01144,2025-12-16,Mumbai,46-60,Female,Kids,Books & Stationery,Diary & Pen Set,2,499,5,948,Store,UPI,Yes,4
+XM01145,2025-12-11,Delhi,60+,Male,Partner,Chocolates & Sweets,Cookies Jar,1,399,15,339,Online,UPI,Yes,3
+XM01146,2025-12-16,Pune,18-25,Female,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Store,UPI,No,3
+XM01147,2025-12-20,Bengaluru,18-25,Female,Kids,Toys,Lego Set,1,2999,5,2849,Online,UPI,Yes,4
+XM01148,2025-12-18,Chennai,26-35,Male,Kids,Toys,Lego Set,1,2999,20,2399,Store,UPI,Yes,4
+XM01149,2025-12-21,Mumbai,18-25,Female,Partner,Chocolates & Sweets,Dry Fruit Box,2,1299,15,2208,Online,Card,Yes,4
+XM01150,2025-12-05,Pune,18-25,Male,Kids,Electronics,Smart Watch,1,3499,5,3324,Online,UPI,Yes,5
+XM01151,2025-12-14,Bengaluru,18-25,Male,Kids,Chocolates & Sweets,Plum Cake,1,549,15,467,Store,Card,Yes,4
+XM01152,2025-12-12,Hyderabad,26-35,Male,Kids,Toys,Lego Set,5,2999,15,12746,Store,COD,Yes,5
+XM01153,2025-12-19,Hyderabad,46-60,Female,Friends,Clothing,Christmas Sweater,1,1299,10,1169,Online,Card,Yes,4
+XM01154,2025-12-23,Chennai,46-60,Male,Kids,Chocolates & Sweets,Plum Cake,2,549,0,1098,Store,UPI,Yes,5
+XM01155,2025-12-08,Bengaluru,26-35,Female,Family,Electronics,Bluetooth Earbuds,2,1999,20,3198,Store,UPI,No,5
+XM01156,2025-12-22,Chennai,36-45,Male,Kids,Clothing,Winter Scarf,1,699,20,559,Online,UPI,Yes,5
+XM01157,2025-12-18,Mumbai,46-60,Male,Partner,Home Decor,LED Fairy Lights,2,449,0,898,Online,UPI,No,5
+XM01158,2025-12-15,Delhi,46-60,Female,Friends,Books & Stationery,Novel,1,399,20,319,Store,UPI,Yes,4
+XM01159,2025-12-17,Mumbai,46-60,Male,Family,Home Decor,LED Fairy Lights,1,449,15,382,Store,Card,Yes,3
+XM01160,2025-12-19,Kolkata,18-25,Female,Family,Toys,Remote Car,1,1499,10,1349,Store,UPI,No,4
+XM01161,2025-12-09,Hyderabad,36-45,Male,Partner,Chocolates & Sweets,Dry Fruit Box,2,1299,15,2208,Store,UPI,No,5
+XM01162,2025-12-14,Chennai,36-45,Male,Kids,Electronics,Smart Watch,2,3499,10,6298,Store,Card,No,3
+XM01163,2025-12-13,Chennai,60+,Male,Kids,Toys,Remote Car,2,1499,0,2998,Online,Card,Yes,4
+XM01164,2025-12-14,Mumbai,26-35,Female,Kids,Home Decor,LED Fairy Lights,1,449,0,449,Store,UPI,Yes,5
+XM01165,2025-12-08,Goa,36-45,Female,Friends,Chocolates & Sweets,Dry Fruit Box,4,1299,5,4936,Online,Cash,Yes,4
+XM01166,2025-12-14,Kolkata,36-45,Female,Partner,Personalized,Photo Frame,1,699,0,699,Online,UPI,No,5
+XM01167,2025-12-17,Pune,18-25,Male,Kids,Electronics,Bluetooth Speaker,2,2499,15,4248,Store,UPI,Yes,5
+XM01168,2025-12-19,Kolkata,18-25,Male,Kids,Personalized,Engraved Keychain,2,299,0,598,Online,COD,No,5
+XM01169,2025-12-11,Kolkata,46-60,Female,Friends,Chocolates & Sweets,Plum Cake,1,549,10,494,Store,Cash,Yes,3
+XM01170,2025-12-20,Kolkata,18-25,Female,Kids,Chocolates & Sweets,Chocolate Hamper,4,999,20,3197,Store,UPI,Yes,5
+XM01171,2025-12-11,Bengaluru,26-35,Female,Kids,Books & Stationery,Art Kit,1,899,0,899,Store,Card,No,3
+XM01172,2025-12-19,Hyderabad,36-45,Female,Friends,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Store,UPI,Yes,3
+XM01173,2025-12-15,Hyderabad,36-45,Male,Colleagues,Clothing,Santa Cap Set,2,299,10,538,Online,COD,No,5
+XM01174,2025-12-17,Kolkata,26-35,Male,Friends,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Online,UPI,Yes,5
+XM01175,2025-12-14,Delhi,26-35,Female,Colleagues,Electronics,Smart Watch,3,3499,5,9972,Online,Cash,No,4
+XM01176,2025-12-20,Bengaluru,60+,Male,Family,Books & Stationery,Art Kit,2,899,10,1618,Store,UPI,Yes,5
+XM01177,2025-12-16,Bengaluru,26-35,Female,Family,Clothing,Hoodie,3,1599,20,3838,Online,Card,No,5
+XM01178,2025-12-23,Bengaluru,26-35,Male,Kids,Electronics,Bluetooth Earbuds,1,1999,0,1999,Online,Card,Yes,5
+XM01179,2025-12-13,Delhi,60+,Male,Kids,Toys,Lego Set,1,2999,20,2399,Store,UPI,Yes,4
+XM01180,2025-12-21,Goa,26-35,Female,Friends,Clothing,Winter Scarf,1,699,0,699,Store,Card,Yes,3
+XM01181,2025-12-13,Bengaluru,18-25,Female,Partner,Personalized,Name Cushion,5,799,5,3795,Online,UPI,No,5
+XM01182,2025-12-16,Mumbai,18-25,Female,Friends,Home Decor,Scented Candles,5,599,20,2396,Store,Card,Yes,5
+XM01183,2025-12-15,Pune,26-35,Male,Partner,Books & Stationery,Story Book Set,2,699,10,1258,Online,UPI,No,5
+XM01184,2025-12-08,Mumbai,18-25,Male,Kids,Toys,Teddy Bear,4,799,5,3036,Online,UPI,Yes,4
+XM01185,2025-12-15,Delhi,26-35,Female,Kids,Toys,Teddy Bear,5,799,0,3995,Store,UPI,Yes,5
+XM01186,2025-12-16,Delhi,26-35,Female,Colleagues,Chocolates & Sweets,Dry Fruit Box,2,1299,20,2078,Store,UPI,No,5
+XM01187,2025-12-07,Hyderabad,18-25,Male,Family,Electronics,Bluetooth Speaker,2,2499,0,4998,Online,COD,Yes,5
+XM01188,2025-12-20,Bengaluru,36-45,Female,Kids,Toys,Doll House,1,1999,20,1599,Online,UPI,Yes,4
+XM01189,2025-12-18,Delhi,26-35,Male,Colleagues,Chocolates & Sweets,Chocolate Hamper,1,999,15,849,Store,UPI,No,5
+XM01190,2025-12-17,Mumbai,26-35,Female,Kids,Books & Stationery,Novel,3,399,5,1137,Store,UPI,No,4
+XM01191,2025-12-22,Mumbai,26-35,Female,Friends,Home Decor,Scented Candles,1,599,5,569,Store,COD,Yes,4
+XM01192,2025-12-12,Chennai,36-45,Female,Family,Home Decor,Wreath,2,899,5,1708,Online,UPI,Yes,3
+XM01193,2025-12-20,Kolkata,18-25,Female,Kids,Toys,Teddy Bear,1,799,5,759,Store,Card,Yes,4
+XM01194,2025-12-09,Mumbai,36-45,Female,Kids,Personalized,Name Cushion,1,799,20,639,Store,Card,Yes,5
+XM01195,2025-12-23,Chennai,60+,Female,Kids,Toys,Teddy Bear,2,799,20,1278,Store,UPI,Yes,4
+XM01196,2025-12-23,Delhi,18-25,Male,Kids,Electronics,Smart Watch,2,3499,0,6998,Online,UPI,Yes,4
+XM01197,2025-12-06,Delhi,36-45,Female,Family,Electronics,Bluetooth Earbuds,2,1999,5,3798,Online,UPI,Yes,3
+XM01198,2025-12-17,Kolkata,26-35,Male,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,UPI,Yes,5
+XM01199,2025-12-15,Goa,36-45,Female,Kids,Toys,Remote Car,1,1499,0,1499,Store,Card,No,4
+XM01200,2025-12-11,Pune,36-45,Male,Partner,Electronics,Bluetooth Speaker,1,2499,0,2499,Store,UPI,Yes,5
+XM01201,2025-12-15,Bengaluru,26-35,Female,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,20,1039,Online,UPI,Yes,5
+XM01202,2025-12-12,Mumbai,26-35,Male,Kids,Toys,Doll House,2,1999,20,3198,Store,UPI,Yes,3
+XM01203,2025-12-09,Bengaluru,36-45,Female,Friends,Home Decor,Wreath,1,899,15,764,Online,Card,Yes,5
+XM01204,2025-12-23,Goa,46-60,Female,Family,Home Decor,LED Fairy Lights,1,449,0,449,Store,Card,No,3
+XM01205,2025-12-09,Bengaluru,26-35,Female,Kids,Clothing,Hoodie,2,1599,0,3198,Online,COD,Yes,5
+XM01206,2025-12-11,Bengaluru,36-45,Female,Colleagues,Clothing,Christmas Sweater,2,1299,20,2078,Online,UPI,Yes,4
+XM01207,2025-12-12,Goa,26-35,Male,Partner,Clothing,Winter Scarf,1,699,10,629,Online,Cash,No,4
+XM01208,2025-12-17,Mumbai,26-35,Female,Kids,Electronics,Smart Watch,2,3499,0,6998,Online,Cash,No,5
+XM01209,2025-12-15,Goa,26-35,Female,Kids,Home Decor,Wreath,2,899,10,1618,Online,Cash,Yes,5
+XM01210,2025-12-08,Goa,26-35,Female,Kids,Chocolates & Sweets,Plum Cake,2,549,15,933,Online,UPI,No,5
+XM01211,2025-12-21,Delhi,36-45,Female,Family,Home Decor,Wreath,1,899,20,719,Online,UPI,No,5
+XM01212,2025-12-16,Goa,36-45,Female,Partner,Personalized,Custom Mug,1,449,10,404,Store,UPI,Yes,5
+XM01213,2025-12-20,Pune,36-45,Female,Family,Clothing,Hoodie,1,1599,10,1439,Online,COD,Yes,5
+XM01214,2025-12-19,Chennai,26-35,Male,Partner,Home Decor,Scented Candles,1,599,15,509,Online,UPI,No,5
+XM01215,2025-12-20,Pune,26-35,Female,Colleagues,Home Decor,Scented Candles,1,599,15,509,Online,Cash,Yes,5
+XM01216,2025-12-21,Pune,26-35,Male,Partner,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Online,Card,No,4
+XM01217,2025-12-21,Chennai,46-60,Male,Kids,Toys,Lego Set,4,2999,0,11996,Online,UPI,Yes,3
+XM01218,2025-12-22,Mumbai,26-35,Male,Family,Toys,Lego Set,4,2999,0,11996,Store,Cash,Yes,3
+XM01219,2025-12-17,Chennai,36-45,Male,Kids,Clothing,Christmas Sweater,1,1299,20,1039,Store,UPI,No,5
+XM01220,2025-12-12,Bengaluru,26-35,Female,Kids,Books & Stationery,Art Kit,2,899,0,1798,Online,UPI,Yes,3
+XM01221,2025-12-18,Delhi,26-35,Male,Kids,Toys,Lego Set,2,2999,0,5998,Online,Card,Yes,5
+XM01222,2025-12-04,Chennai,26-35,Female,Family,Toys,Lego Set,1,2999,0,2999,Online,UPI,No,5
+XM01223,2025-12-12,Bengaluru,26-35,Female,Kids,Personalized,Photo Frame,1,699,15,594,Online,Card,Yes,4
+XM01224,2025-12-12,Goa,18-25,Male,Colleagues,Personalized,Photo Frame,1,699,5,664,Online,UPI,No,5
+XM01225,2025-12-12,Pune,26-35,Female,Family,Personalized,Photo Frame,1,699,0,699,Online,Card,Yes,5
+XM01226,2025-12-07,Chennai,18-25,Male,Friends,Home Decor,Christmas Tree,2,2199,0,4398,Online,UPI,Yes,5
+XM01227,2025-12-11,Mumbai,36-45,Male,Family,Electronics,Bluetooth Speaker,2,2499,5,4748,Store,Card,No,4
+XM01228,2025-12-16,Pune,18-25,Female,Kids,Personalized,Engraved Keychain,1,299,5,284,Online,UPI,No,5
+XM01229,2025-12-12,Chennai,36-45,Female,Kids,Books & Stationery,Art Kit,1,899,10,809,Online,UPI,Yes,4
+XM01230,2025-12-21,Delhi,36-45,Female,Kids,Toys,Lego Set,2,2999,10,5398,Online,Card,No,5
+XM01231,2025-12-21,Delhi,26-35,Male,Family,Books & Stationery,Story Book Set,3,699,20,1678,Online,Card,No,5
+XM01232,2025-12-21,Mumbai,26-35,Male,Kids,Toys,Doll House,2,1999,0,3998,Online,Card,Yes,4
+XM01233,2025-12-19,Kolkata,46-60,Female,Friends,Personalized,Photo Frame,4,699,20,2237,Online,Card,No,5
+XM01234,2025-12-20,Delhi,18-25,Male,Partner,Clothing,Santa Cap Set,3,299,20,718,Online,UPI,No,5
+XM01235,2025-12-17,Mumbai,18-25,Male,Family,Personalized,Photo Frame,3,699,5,1992,Store,UPI,Yes,4
+XM01236,2025-12-17,Goa,46-60,Male,Kids,Clothing,Christmas Sweater,3,1299,10,3507,Online,COD,Yes,5
+XM01237,2025-12-12,Chennai,36-45,Female,Friends,Electronics,Power Bank,1,1299,20,1039,Online,UPI,Yes,3
+XM01238,2025-12-15,Goa,26-35,Male,Colleagues,Home Decor,Scented Candles,2,599,5,1138,Store,UPI,Yes,4
+XM01239,2025-12-18,Bengaluru,46-60,Female,Colleagues,Clothing,Santa Cap Set,4,299,15,1017,Online,UPI,Yes,4
+XM01240,2025-12-10,Kolkata,18-25,Male,Kids,Toys,Teddy Bear,2,799,20,1278,Store,COD,Yes,3
+XM01241,2025-12-15,Chennai,18-25,Male,Partner,Chocolates & Sweets,Chocolate Hamper,2,999,15,1698,Online,COD,No,3
+XM01242,2025-12-16,Kolkata,18-25,Male,Friends,Home Decor,Christmas Tree,2,2199,10,3958,Online,Card,Yes,4
+XM01243,2025-12-20,Goa,26-35,Female,Kids,Toys,Doll House,1,1999,20,1599,Online,UPI,Yes,5
+XM01244,2025-12-13,Goa,60+,Female,Friends,Electronics,Smart Watch,1,3499,5,3324,Online,UPI,Yes,5
+XM01245,2025-12-09,Delhi,36-45,Male,Family,Books & Stationery,Story Book Set,2,699,0,1398,Online,UPI,No,5
+XM01246,2025-12-17,Pune,26-35,Female,Family,Clothing,Winter Scarf,1,699,0,699,Online,UPI,No,5
+XM01247,2025-12-11,Goa,26-35,Female,Kids,Books & Stationery,Story Book Set,1,699,5,664,Online,COD,Yes,4
+XM01248,2025-12-16,Hyderabad,26-35,Male,Family,Clothing,Hoodie,3,1599,20,3838,Online,UPI,Yes,3
+XM01249,2025-12-14,Hyderabad,36-45,Female,Kids,Clothing,Santa Cap Set,3,299,10,807,Store,UPI,No,4
+XM01250,2025-12-11,Bengaluru,26-35,Male,Friends,Home Decor,Scented Candles,2,599,0,1198,Online,UPI,No,3
+XM01251,2025-12-19,Bengaluru,36-45,Male,Friends,Home Decor,Christmas Tree,2,2199,5,4178,Online,Cash,Yes,4
+XM01252,2025-12-17,Bengaluru,36-45,Female,Family,Books & Stationery,Novel,3,399,15,1017,Store,COD,Yes,4
+XM01253,2025-12-16,Chennai,18-25,Female,Friends,Personalized,Name Cushion,1,799,15,679,Online,Card,Yes,5
+XM01254,2025-12-20,Hyderabad,46-60,Female,Kids,Electronics,Bluetooth Earbuds,2,1999,10,3598,Online,UPI,Yes,5
+XM01255,2025-12-18,Mumbai,46-60,Male,Colleagues,Electronics,Power Bank,2,1299,5,2468,Store,UPI,Yes,5
+XM01256,2025-12-21,Hyderabad,18-25,Female,Partner,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,Cash,Yes,4
+XM01257,2025-12-22,Pune,18-25,Female,Kids,Toys,Doll House,1,1999,15,1699,Online,Card,Yes,4
+XM01258,2025-12-14,Hyderabad,36-45,Male,Kids,Toys,Doll House,1,1999,10,1799,Online,Card,No,5
+XM01259,2025-12-09,Pune,18-25,Female,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Store,Card,Yes,5
+XM01260,2025-12-16,Delhi,60+,Female,Partner,Chocolates & Sweets,Chocolate Hamper,5,999,0,4995,Online,Cash,No,4
+XM01261,2025-12-16,Mumbai,26-35,Female,Family,Home Decor,LED Fairy Lights,1,449,10,404,Online,Card,Yes,4
+XM01262,2025-12-21,Mumbai,36-45,Female,Kids,Clothing,Santa Cap Set,1,299,0,299,Online,Cash,Yes,5
+XM01263,2025-12-11,Hyderabad,18-25,Male,Friends,Clothing,Christmas Sweater,2,1299,15,2208,Online,UPI,No,4
+XM01264,2025-12-16,Delhi,26-35,Female,Partner,Toys,Remote Car,1,1499,10,1349,Store,UPI,Yes,5
+XM01265,2025-12-13,Goa,26-35,Male,Family,Toys,Teddy Bear,1,799,0,799,Store,UPI,Yes,3
+XM01266,2025-12-05,Bengaluru,60+,Male,Kids,Electronics,Smart Watch,1,3499,0,3499,Store,Card,Yes,3
+XM01267,2025-12-11,Chennai,36-45,Male,Family,Clothing,Hoodie,2,1599,0,3198,Online,UPI,Yes,4
+XM01268,2025-12-20,Pune,18-25,Female,Colleagues,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Store,UPI,Yes,5
+XM01269,2025-12-10,Delhi,26-35,Male,Family,Books & Stationery,Art Kit,5,899,15,3821,Online,UPI,Yes,5
+XM01270,2025-12-13,Pune,26-35,Female,Kids,Home Decor,LED Fairy Lights,2,449,10,808,Store,UPI,Yes,5
+XM01271,2025-12-04,Delhi,26-35,Male,Partner,Home Decor,Wreath,1,899,20,719,Online,Card,No,5
+XM01272,2025-12-12,Kolkata,18-25,Female,Kids,Chocolates & Sweets,Plum Cake,2,549,5,1043,Online,Card,Yes,5
+XM01273,2025-12-16,Delhi,36-45,Female,Friends,Home Decor,Christmas Tree,1,2199,5,2089,Store,Card,Yes,4
+XM01274,2025-12-20,Bengaluru,26-35,Female,Kids,Chocolates & Sweets,Cookies Jar,1,399,15,339,Online,Card,Yes,5
+XM01275,2025-12-18,Mumbai,26-35,Female,Kids,Home Decor,Christmas Tree,3,2199,15,5607,Online,Cash,Yes,4
+XM01276,2025-12-10,Kolkata,46-60,Male,Kids,Electronics,Bluetooth Speaker,4,2499,5,9496,Store,UPI,Yes,3
+XM01277,2025-12-04,Kolkata,36-45,Male,Kids,Chocolates & Sweets,Dry Fruit Box,2,1299,0,2598,Online,UPI,Yes,5
+XM01278,2025-12-05,Delhi,46-60,Male,Family,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,UPI,Yes,5
+XM01279,2025-12-21,Pune,18-25,Female,Colleagues,Clothing,Santa Cap Set,2,299,0,598,Online,COD,Yes,4
+XM01280,2025-12-11,Delhi,46-60,Female,Friends,Clothing,Hoodie,3,1599,0,4797,Online,UPI,Yes,3
+XM01281,2025-12-19,Goa,36-45,Male,Friends,Home Decor,Scented Candles,1,599,15,509,Online,Card,Yes,5
+XM01282,2025-12-19,Delhi,26-35,Female,Colleagues,Clothing,Christmas Sweater,4,1299,10,4676,Online,UPI,No,5
+XM01283,2025-12-21,Bengaluru,26-35,Male,Kids,Toys,Teddy Bear,2,799,15,1358,Store,UPI,Yes,5
+XM01284,2025-12-07,Bengaluru,18-25,Male,Kids,Toys,Teddy Bear,2,799,15,1358,Store,COD,No,5
+XM01285,2025-12-15,Delhi,36-45,Female,Friends,Home Decor,Wreath,2,899,0,1798,Store,UPI,Yes,3
+XM01286,2025-12-20,Chennai,18-25,Male,Colleagues,Electronics,Smart Watch,1,3499,15,2974,Online,Card,Yes,5
+XM01287,2025-12-01,Kolkata,46-60,Female,Kids,Clothing,Christmas Sweater,1,1299,15,1104,Online,Card,Yes,5
+XM01288,2025-12-18,Delhi,26-35,Male,Kids,Chocolates & Sweets,Chocolate Hamper,2,999,10,1798,Online,UPI,No,5
+XM01289,2025-12-20,Bengaluru,18-25,Male,Kids,Chocolates & Sweets,Cookies Jar,1,399,15,339,Online,UPI,No,5
+XM01290,2025-12-18,Hyderabad,26-35,Female,Family,Toys,Remote Car,1,1499,10,1349,Online,Card,Yes,5
+XM01291,2025-12-18,Delhi,36-45,Male,Kids,Books & Stationery,Story Book Set,1,699,0,699,Online,Card,Yes,5
+XM01292,2025-12-19,Bengaluru,36-45,Male,Kids,Personalized,Engraved Keychain,1,299,15,254,Online,Cash,No,5
+XM01293,2025-12-08,Kolkata,26-35,Male,Family,Chocolates & Sweets,Dry Fruit Box,1,1299,5,1234,Online,Card,No,5
+XM01294,2025-12-02,Kolkata,18-25,Male,Friends,Home Decor,Christmas Tree,1,2199,5,2089,Online,Card,Yes,3
+XM01295,2025-12-22,Delhi,36-45,Male,Family,Chocolates & Sweets,Chocolate Hamper,4,999,15,3397,Online,UPI,Yes,5
+XM01296,2025-12-18,Mumbai,18-25,Male,Kids,Personalized,Name Cushion,1,799,0,799,Online,UPI,No,4
+XM01297,2025-12-09,Hyderabad,26-35,Male,Kids,Personalized,Engraved Keychain,2,299,0,598,Online,UPI,No,3
+XM01298,2025-12-22,Mumbai,46-60,Female,Kids,Clothing,Winter Scarf,4,699,10,2516,Store,UPI,Yes,4
+XM01299,2025-12-06,Delhi,26-35,Female,Kids,Toys,Doll House,2,1999,15,3398,Store,Cash,No,4
+XM01300,2025-12-11,Goa,46-60,Female,Friends,Personalized,Photo Frame,1,699,5,664,Online,Card,Yes,5
+XM01301,2025-12-10,Goa,26-35,Male,Friends,Electronics,Bluetooth Speaker,1,2499,20,1999,Store,Cash,No,4
+XM01302,2025-12-09,Hyderabad,26-35,Male,Friends,Personalized,Photo Frame,2,699,0,1398,Online,Cash,No,5
+XM01303,2025-12-16,Kolkata,26-35,Male,Friends,Personalized,Custom Mug,4,449,0,1796,Online,Card,No,3
+XM01304,2025-12-20,Hyderabad,18-25,Male,Family,Books & Stationery,Diary & Pen Set,1,499,10,449,Online,Cash,No,4
+XM01305,2025-12-19,Bengaluru,26-35,Male,Kids,Toys,Remote Car,1,1499,0,1499,Store,COD,Yes,3
+XM01306,2025-12-14,Chennai,36-45,Male,Kids,Toys,Doll House,1,1999,0,1999,Store,Card,Yes,4
+XM01307,2025-12-17,Chennai,18-25,Male,Friends,Toys,Remote Car,3,1499,10,4047,Store,Card,Yes,4
+XM01308,2025-12-07,Kolkata,18-25,Female,Kids,Toys,Lego Set,2,2999,20,4798,Store,Card,Yes,4
+XM01309,2025-12-15,Mumbai,60+,Male,Kids,Personalized,Engraved Keychain,2,299,0,598,Store,Card,Yes,5
+XM01310,2025-12-11,Delhi,36-45,Male,Kids,Toys,Doll House,1,1999,0,1999,Online,UPI,Yes,5
+XM01311,2025-12-20,Mumbai,36-45,Male,Family,Personalized,Engraved Keychain,1,299,20,239,Store,Card,No,5
+XM01312,2025-12-16,Mumbai,18-25,Female,Kids,Clothing,Winter Scarf,1,699,20,559,Online,UPI,Yes,5
+XM01313,2025-12-18,Bengaluru,36-45,Male,Kids,Books & Stationery,Diary & Pen Set,1,499,0,499,Online,Cash,Yes,5
+XM01314,2025-12-11,Hyderabad,26-35,Male,Family,Chocolates & Sweets,Dry Fruit Box,1,1299,20,1039,Store,Card,Yes,5
+XM01315,2025-12-09,Kolkata,26-35,Female,Partner,Clothing,Hoodie,2,1599,5,3038,Store,UPI,Yes,5
+XM01316,2025-12-20,Goa,26-35,Male,Family,Clothing,Hoodie,1,1599,0,1599,Store,UPI,No,5
+XM01317,2025-12-23,Goa,18-25,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Online,UPI,No,4
+XM01318,2025-12-12,Chennai,26-35,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Online,UPI,Yes,4
+XM01319,2025-12-21,Hyderabad,46-60,Male,Kids,Books & Stationery,Story Book Set,1,699,15,594,Online,Cash,Yes,5
+XM01320,2025-12-18,Hyderabad,26-35,Female,Kids,Toys,Lego Set,5,2999,20,11996,Online,Card,No,4
+XM01321,2025-12-16,Chennai,26-35,Male,Partner,Home Decor,Christmas Tree,1,2199,0,2199,Online,Cash,Yes,4
+XM01322,2025-12-06,Kolkata,46-60,Female,Friends,Toys,Lego Set,2,2999,15,5098,Online,COD,No,4
+XM01323,2025-12-10,Bengaluru,26-35,Female,Family,Electronics,Bluetooth Speaker,1,2499,20,1999,Store,COD,Yes,5
+XM01324,2025-12-21,Bengaluru,36-45,Female,Partner,Personalized,Engraved Keychain,5,299,15,1271,Online,Card,No,5
+XM01325,2025-12-20,Delhi,26-35,Female,Kids,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,Card,Yes,4
+XM01326,2025-12-15,Chennai,36-45,Male,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,10,1169,Online,Cash,Yes,5
+XM01327,2025-12-11,Delhi,46-60,Female,Partner,Electronics,Power Bank,2,1299,5,2468,Online,UPI,No,5
+XM01328,2025-12-14,Pune,36-45,Female,Friends,Clothing,Santa Cap Set,1,299,15,254,Store,UPI,Yes,4
+XM01329,2025-12-06,Delhi,26-35,Male,Family,Chocolates & Sweets,Dry Fruit Box,5,1299,15,5521,Online,Card,No,3
+XM01330,2025-12-23,Mumbai,18-25,Male,Friends,Personalized,Photo Frame,1,699,5,664,Online,UPI,No,4
+XM01331,2025-12-20,Bengaluru,36-45,Female,Kids,Clothing,Christmas Sweater,1,1299,10,1169,Online,UPI,Yes,4
+XM01332,2025-12-11,Hyderabad,18-25,Male,Kids,Personalized,Engraved Keychain,1,299,10,269,Online,Card,Yes,5
+XM01333,2025-12-16,Kolkata,36-45,Female,Partner,Books & Stationery,Story Book Set,1,699,10,629,Online,UPI,No,4
+XM01334,2025-12-19,Kolkata,60+,Female,Family,Chocolates & Sweets,Plum Cake,2,549,15,933,Online,Card,No,4
+XM01335,2025-12-03,Bengaluru,18-25,Male,Kids,Home Decor,Scented Candles,1,599,0,599,Online,UPI,Yes,5
+XM01336,2025-12-11,Goa,26-35,Female,Family,Clothing,Hoodie,2,1599,10,2878,Store,COD,Yes,4
+XM01337,2025-12-18,Mumbai,36-45,Male,Friends,Chocolates & Sweets,Plum Cake,3,549,0,1647,Online,Card,Yes,4
+XM01338,2025-12-22,Goa,36-45,Female,Friends,Home Decor,Wreath,1,899,15,764,Online,UPI,Yes,5
+XM01339,2025-12-12,Delhi,46-60,Female,Partner,Home Decor,Wreath,5,899,10,4046,Online,UPI,No,5
+XM01340,2025-12-15,Bengaluru,36-45,Female,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,Card,No,3
+XM01341,2025-12-02,Goa,18-25,Male,Kids,Toys,Lego Set,2,2999,5,5698,Online,COD,Yes,5
+XM01342,2025-12-22,Pune,36-45,Female,Colleagues,Home Decor,Scented Candles,3,599,10,1617,Online,UPI,No,4
+XM01343,2025-12-07,Pune,46-60,Female,Friends,Home Decor,LED Fairy Lights,1,449,20,359,Online,COD,Yes,3
+XM01344,2025-12-05,Bengaluru,26-35,Female,Kids,Books & Stationery,Art Kit,1,899,10,809,Online,Card,Yes,4
+XM01345,2025-12-19,Mumbai,18-25,Male,Partner,Clothing,Christmas Sweater,1,1299,0,1299,Online,UPI,Yes,5
+XM01346,2025-12-13,Goa,36-45,Female,Kids,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,UPI,Yes,3
+XM01347,2025-12-06,Bengaluru,60+,Female,Friends,Toys,Teddy Bear,3,799,5,2277,Online,Cash,Yes,5
+XM01348,2025-12-22,Kolkata,26-35,Male,Family,Clothing,Winter Scarf,1,699,10,629,Online,UPI,No,5
+XM01349,2025-12-20,Chennai,26-35,Male,Partner,Home Decor,LED Fairy Lights,2,449,10,808,Store,UPI,Yes,4
+XM01350,2025-12-21,Chennai,36-45,Male,Kids,Personalized,Photo Frame,1,699,20,559,Store,UPI,No,4
+XM01351,2025-12-21,Chennai,26-35,Male,Family,Chocolates & Sweets,Cookies Jar,2,399,15,678,Store,UPI,No,5
+XM01352,2025-12-17,Bengaluru,36-45,Female,Family,Home Decor,Wreath,2,899,20,1438,Online,UPI,Yes,5
+XM01353,2025-12-20,Goa,18-25,Female,Friends,Clothing,Hoodie,3,1599,0,4797,Store,UPI,Yes,4
+XM01354,2025-12-05,Delhi,18-25,Female,Family,Home Decor,Scented Candles,1,599,20,479,Store,UPI,No,5
+XM01355,2025-12-20,Bengaluru,26-35,Female,Partner,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,Card,Yes,5
+XM01356,2025-12-15,Kolkata,26-35,Female,Kids,Home Decor,Wreath,3,899,0,2697,Online,Cash,No,5
+XM01357,2025-12-10,Mumbai,36-45,Male,Friends,Toys,Lego Set,1,2999,20,2399,Online,Card,Yes,4
+XM01358,2025-12-11,Mumbai,18-25,Female,Family,Books & Stationery,Art Kit,1,899,5,854,Online,Card,Yes,3
+XM01359,2025-12-02,Mumbai,18-25,Male,Partner,Clothing,Winter Scarf,1,699,20,559,Online,COD,Yes,5
+XM01360,2025-12-10,Kolkata,26-35,Female,Family,Books & Stationery,Story Book Set,2,699,0,1398,Store,COD,Yes,5
+XM01361,2025-12-11,Bengaluru,26-35,Male,Kids,Toys,Remote Car,2,1499,0,2998,Online,UPI,No,5
+XM01362,2025-12-12,Delhi,36-45,Female,Kids,Electronics,Bluetooth Earbuds,2,1999,20,3198,Store,UPI,No,3
+XM01363,2025-12-16,Goa,26-35,Female,Partner,Home Decor,LED Fairy Lights,1,449,20,359,Online,UPI,Yes,4
+XM01364,2025-12-09,Mumbai,26-35,Female,Friends,Clothing,Santa Cap Set,1,299,0,299,Store,UPI,Yes,4
+XM01365,2025-12-15,Chennai,26-35,Female,Kids,Personalized,Custom Mug,1,449,15,382,Online,UPI,No,5
+XM01366,2025-12-23,Kolkata,36-45,Male,Friends,Home Decor,Christmas Tree,1,2199,20,1759,Store,UPI,No,5
+XM01367,2025-12-19,Kolkata,18-25,Female,Family,Electronics,Bluetooth Earbuds,1,1999,0,1999,Store,Cash,No,4
+XM01368,2025-12-06,Kolkata,26-35,Female,Family,Clothing,Winter Scarf,1,699,5,664,Online,COD,No,5
+XM01369,2025-12-19,Bengaluru,36-45,Female,Kids,Personalized,Custom Mug,2,449,10,808,Online,UPI,Yes,3
+XM01370,2025-12-05,Pune,36-45,Female,Colleagues,Electronics,Power Bank,2,1299,10,2338,Online,COD,No,4
+XM01371,2025-12-18,Goa,26-35,Male,Colleagues,Home Decor,Scented Candles,1,599,5,569,Online,COD,No,5
+XM01372,2025-12-09,Chennai,18-25,Female,Colleagues,Chocolates & Sweets,Plum Cake,1,549,0,549,Store,UPI,Yes,3
+XM01373,2025-12-14,Bengaluru,36-45,Male,Kids,Toys,Doll House,1,1999,0,1999,Store,COD,Yes,5
+XM01374,2025-12-23,Delhi,26-35,Male,Kids,Clothing,Santa Cap Set,5,299,0,1495,Online,Card,Yes,4
+XM01375,2025-12-11,Mumbai,18-25,Female,Partner,Home Decor,Scented Candles,1,599,5,569,Online,Card,Yes,4
+XM01376,2025-12-12,Delhi,36-45,Female,Friends,Clothing,Christmas Sweater,5,1299,0,6495,Online,Card,Yes,5
+XM01377,2025-12-19,Kolkata,26-35,Male,Friends,Electronics,Bluetooth Earbuds,1,1999,20,1599,Store,UPI,No,3
+XM01378,2025-12-05,Chennai,46-60,Female,Family,Clothing,Christmas Sweater,1,1299,5,1234,Store,COD,Yes,5
+XM01379,2025-12-12,Goa,26-35,Male,Kids,Toys,Remote Car,1,1499,5,1424,Store,COD,Yes,5
+XM01380,2025-12-07,Delhi,36-45,Female,Family,Clothing,Christmas Sweater,2,1299,0,2598,Online,UPI,Yes,4
+XM01381,2025-12-18,Kolkata,18-25,Female,Friends,Clothing,Christmas Sweater,1,1299,20,1039,Online,UPI,No,4
+XM01382,2025-12-21,Mumbai,36-45,Male,Friends,Toys,Teddy Bear,1,799,0,799,Online,UPI,No,3
+XM01383,2025-12-15,Chennai,18-25,Male,Kids,Books & Stationery,Novel,2,399,0,798,Online,Cash,No,4
+XM01384,2025-12-09,Delhi,36-45,Male,Colleagues,Books & Stationery,Art Kit,1,899,10,809,Store,Card,No,4
+XM01385,2025-12-17,Delhi,36-45,Female,Kids,Electronics,Bluetooth Speaker,1,2499,0,2499,Online,UPI,Yes,4
+XM01386,2025-12-21,Chennai,26-35,Female,Family,Clothing,Santa Cap Set,1,299,0,299,Online,UPI,Yes,4
+XM01387,2025-12-19,Bengaluru,18-25,Female,Friends,Home Decor,LED Fairy Lights,5,449,0,2245,Online,UPI,Yes,4
+XM01388,2025-12-16,Mumbai,26-35,Male,Kids,Electronics,Power Bank,2,1299,5,2468,Online,UPI,No,5
+XM01389,2025-12-20,Bengaluru,26-35,Male,Colleagues,Electronics,Smart Watch,2,3499,5,6648,Online,UPI,Yes,4
+XM01390,2025-12-17,Bengaluru,36-45,Male,Kids,Books & Stationery,Story Book Set,1,699,0,699,Online,Card,Yes,4
+XM01391,2025-12-20,Goa,26-35,Female,Family,Personalized,Engraved Keychain,1,299,5,284,Online,Card,Yes,5
+XM01392,2025-12-20,Hyderabad,46-60,Male,Family,Personalized,Name Cushion,2,799,5,1518,Store,UPI,No,5
+XM01393,2025-12-14,Chennai,46-60,Male,Friends,Clothing,Santa Cap Set,1,299,0,299,Online,Cash,No,3
+XM01394,2025-12-15,Chennai,26-35,Male,Kids,Toys,Doll House,2,1999,0,3998,Store,UPI,Yes,5
+XM01395,2025-12-15,Delhi,26-35,Male,Partner,Home Decor,LED Fairy Lights,1,449,10,404,Online,COD,No,4
+XM01396,2025-12-22,Goa,18-25,Male,Friends,Chocolates & Sweets,Cookies Jar,1,399,15,339,Store,Cash,Yes,3
+XM01397,2025-12-15,Bengaluru,26-35,Male,Kids,Home Decor,LED Fairy Lights,2,449,15,763,Online,UPI,No,5
+XM01398,2025-12-06,Chennai,18-25,Female,Colleagues,Home Decor,LED Fairy Lights,2,449,10,808,Store,UPI,No,5
+XM01399,2025-12-22,Delhi,36-45,Male,Colleagues,Chocolates & Sweets,Dry Fruit Box,1,1299,0,1299,Online,UPI,Yes,5
+XM01400,2025-12-12,Pune,26-35,Female,Kids,Home Decor,Christmas Tree,3,2199,10,5937,Store,UPI,Yes,5
+XM01401,2025-12-13,Delhi,26-35,Male,Friends,Electronics,Power Bank,4,1299,10,4676,Store,COD,No,5
+XM01402,2025-12-12,Pune,46-60,Female,Family,Chocolates & Sweets,Chocolate Hamper,2,999,10,1798,Store,UPI,Yes,5
+XM01403,2025-12-18,Mumbai,46-60,Male,Family,Personalized,Custom Mug,2,449,0,898,Online,UPI,Yes,5
+XM01404,2025-12-20,Chennai,36-45,Male,Friends,Home Decor,Scented Candles,1,599,15,509,Online,Card,Yes,4
+XM01405,2025-12-18,Chennai,36-45,Female,Colleagues,Electronics,Bluetooth Earbuds,2,1999,0,3998,Online,Cash,Yes,5
+XM01406,2025-12-18,Delhi,36-45,Male,Kids,Home Decor,Scented Candles,1,599,5,569,Online,UPI,No,4
+XM01407,2025-12-10,Goa,36-45,Male,Colleagues,Personalized,Custom Mug,1,449,0,449,Store,UPI,Yes,4
+XM01408,2025-12-20,Hyderabad,18-25,Male,Kids,Toys,Doll House,1,1999,0,1999,Online,UPI,Yes,5
+XM01409,2025-12-02,Chennai,36-45,Male,Kids,Toys,Teddy Bear,1,799,20,639,Online,UPI,Yes,3
+XM01410,2025-12-14,Chennai,26-35,Female,Family,Home Decor,LED Fairy Lights,3,449,10,1212,Online,UPI,No,4
+XM01411,2025-12-19,Kolkata,46-60,Female,Family,Toys,Remote Car,4,1499,5,5696,Store,UPI,Yes,5
+XM01412,2025-12-06,Mumbai,18-25,Male,Kids,Chocolates & Sweets,Cookies Jar,2,399,0,798,Store,Card,Yes,4
+XM01413,2025-12-21,Delhi,60+,Female,Family,Chocolates & Sweets,Plum Cake,4,549,0,2196,Store,UPI,No,5
+XM01414,2025-12-10,Hyderabad,26-35,Male,Partner,Personalized,Photo Frame,1,699,20,559,Store,UPI,Yes,4
+XM01415,2025-12-12,Delhi,26-35,Female,Kids,Books & Stationery,Art Kit,1,899,15,764,Online,UPI,Yes,5
+XM01416,2025-12-08,Goa,36-45,Male,Family,Home Decor,Christmas Tree,2,2199,15,3738,Online,UPI,No,5
+XM01417,2025-12-16,Mumbai,18-25,Female,Partner,Chocolates & Sweets,Plum Cake,1,549,5,522,Online,UPI,Yes,5
+XM01418,2025-12-12,Kolkata,18-25,Male,Kids,Home Decor,LED Fairy Lights,1,449,10,404,Online,COD,No,5
+XM01419,2025-12-10,Bengaluru,26-35,Female,Friends,Home Decor,LED Fairy Lights,2,449,5,853,Online,Card,Yes,4
+XM01420,2025-12-11,Delhi,26-35,Male,Partner,Chocolates & Sweets,Cookies Jar,1,399,0,399,Online,Card,Yes,5
+XM01421,2025-12-11,Pune,46-60,Male,Colleagues,Books & Stationery,Novel,1,399,0,399,Online,Cash,Yes,5
+XM01422,2025-12-20,Mumbai,18-25,Female,Friends,Home Decor,Christmas Tree,1,2199,15,1869,Online,COD,Yes,4
+XM01423,2025-12-21,Pune,18-25,Male,Kids,Home Decor,Wreath,1,899,15,764,Online,UPI,Yes,4
+XM01424,2025-12-08,Delhi,18-25,Female,Partner,Chocolates & Sweets,Cookies Jar,1,399,10,359,Online,COD,Yes,4
+XM01425,2025-12-15,Bengaluru,60+,Female,Friends,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Store,Cash,No,5
+XM01426,2025-12-19,Mumbai,46-60,Male,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,15,1104,Store,UPI,Yes,4
+XM01427,2025-12-23,Delhi,26-35,Male,Kids,Personalized,Custom Mug,1,449,10,404,Store,UPI,Yes,4
+XM01428,2025-12-20,Hyderabad,26-35,Female,Colleagues,Personalized,Photo Frame,2,699,5,1328,Store,UPI,Yes,4
+XM01429,2025-12-12,Mumbai,18-25,Female,Colleagues,Chocolates & Sweets,Chocolate Hamper,2,999,5,1898,Online,Cash,No,4
+XM01430,2025-12-21,Hyderabad,46-60,Male,Partner,Personalized,Engraved Keychain,2,299,5,568,Online,UPI,No,4
+XM01431,2025-12-13,Delhi,26-35,Male,Kids,Home Decor,Scented Candles,2,599,5,1138,Online,Card,No,4
+XM01432,2025-12-20,Bengaluru,18-25,Male,Kids,Toys,Lego Set,2,2999,10,5398,Online,COD,Yes,5
+XM01433,2025-12-14,Chennai,36-45,Male,Partner,Clothing,Hoodie,4,1599,20,5117,Online,COD,Yes,5
+XM01434,2025-12-19,Chennai,26-35,Female,Partner,Home Decor,Wreath,3,899,5,2562,Online,Card,No,5
+XM01435,2025-12-15,Bengaluru,18-25,Female,Kids,Home Decor,LED Fairy Lights,2,449,15,763,Online,UPI,No,5
+XM01436,2025-12-19,Mumbai,36-45,Male,Kids,Toys,Doll House,1,1999,15,1699,Online,UPI,No,5
+XM01437,2025-12-10,Delhi,18-25,Female,Kids,Chocolates & Sweets,Plum Cake,2,549,20,878,Online,Cash,Yes,3
+XM01438,2025-12-10,Chennai,18-25,Male,Kids,Books & Stationery,Diary & Pen Set,1,499,10,449,Store,Card,Yes,5
+XM01439,2025-12-12,Goa,26-35,Male,Partner,Personalized,Custom Mug,5,449,0,2245,Online,UPI,Yes,3
+XM01440,2025-12-06,Bengaluru,26-35,Female,Partner,Personalized,Name Cushion,4,799,20,2557,Store,COD,Yes,4
+XM01441,2025-12-18,Mumbai,26-35,Female,Friends,Electronics,Smart Watch,3,3499,0,10497,Store,Card,Yes,5
+XM01442,2025-12-23,Goa,36-45,Male,Kids,Toys,Lego Set,1,2999,20,2399,Online,Cash,Yes,5
+XM01443,2025-12-15,Delhi,46-60,Male,Kids,Chocolates & Sweets,Chocolate Hamper,1,999,0,999,Online,Card,Yes,5
+XM01444,2025-12-12,Pune,26-35,Female,Family,Clothing,Hoodie,2,1599,5,3038,Store,UPI,Yes,4
+XM01445,2025-12-18,Pune,46-60,Female,Friends,Toys,Lego Set,1,2999,5,2849,Store,UPI,Yes,5
+XM01446,2025-12-21,Pune,26-35,Male,Kids,Toys,Doll House,1,1999,0,1999,Online,UPI,Yes,5
+XM01447,2025-12-07,Chennai,18-25,Female,Kids,Electronics,Bluetooth Speaker,1,2499,15,2124,Store,Card,Yes,3
+XM01448,2025-12-18,Goa,46-60,Female,Partner,Electronics,Bluetooth Speaker,4,2499,5,9496,Online,UPI,No,5
+XM01449,2025-12-10,Pune,26-35,Female,Partner,Books & Stationery,Story Book Set,3,699,20,1678,Online,Card,Yes,4
+XM01450,2025-12-21,Mumbai,60+,Male,Kids,Personalized,Name Cushion,2,799,0,1598,Online,Cash,Yes,5
+XM01451,2025-12-06,Mumbai,26-35,Female,Family,Chocolates & Sweets,Dry Fruit Box,2,1299,10,2338,Store,UPI,No,5
+XM01452,2025-12-21,Goa,60+,Female,Family,Electronics,Smart Watch,3,3499,15,8922,Online,Card,No,4
+XM01453,2025-12-10,Mumbai,36-45,Male,Kids,Clothing,Christmas Sweater,2,1299,5,2468,Online,UPI,No,4
+XM01454,2025-12-08,Chennai,46-60,Female,Friends,Toys,Remote Car,4,1499,5,5696,Online,Card,Yes,4
+XM01455,2025-12-12,Delhi,18-25,Female,Family,Personalized,Engraved Keychain,2,299,5,568,Online,UPI,Yes,4
+XM01456,2025-12-16,Delhi,26-35,Female,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,20,799,Store,COD,No,4
+XM01457,2025-12-23,Delhi,26-35,Female,Family,Books & Stationery,Novel,4,399,15,1357,Online,Card,Yes,4
+XM01458,2025-12-17,Bengaluru,18-25,Female,Family,Electronics,Smart Watch,2,3499,5,6648,Store,Cash,No,3
+XM01459,2025-12-16,Goa,36-45,Male,Friends,Home Decor,LED Fairy Lights,1,449,15,382,Store,Card,No,5
+XM01460,2025-12-19,Pune,36-45,Male,Kids,Toys,Remote Car,5,1499,0,7495,Store,Card,No,3
+XM01461,2025-12-07,Delhi,36-45,Female,Kids,Clothing,Christmas Sweater,1,1299,0,1299,Online,UPI,No,5
+XM01462,2025-12-03,Goa,60+,Female,Partner,Chocolates & Sweets,Dry Fruit Box,1,1299,10,1169,Online,UPI,Yes,4
+XM01463,2025-12-12,Kolkata,26-35,Female,Kids,Chocolates & Sweets,Plum Cake,2,549,0,1098,Online,Card,Yes,3
+XM01464,2025-12-17,Goa,26-35,Female,Friends,Personalized,Photo Frame,1,699,20,559,Store,Card,Yes,5
+XM01465,2025-12-17,Delhi,36-45,Female,Kids,Personalized,Custom Mug,1,449,0,449,Store,Cash,Yes,4
+XM01466,2025-12-19,Goa,60+,Male,Kids,Toys,Doll House,1,1999,10,1799,Online,UPI,Yes,5
+XM01467,2025-12-06,Delhi,36-45,Male,Kids,Clothing,Santa Cap Set,3,299,0,897,Online,Card,Yes,5
+XM01468,2025-12-19,Bengaluru,26-35,Male,Family,Toys,Remote Car,1,1499,0,1499,Online,UPI,Yes,4
+XM01469,2025-12-03,Mumbai,26-35,Male,Friends,Books & Stationery,Art Kit,2,899,15,1528,Online,COD,No,3
+XM01470,2025-12-21,Pune,60+,Female,Kids,Clothing,Christmas Sweater,3,1299,5,3702,Online,UPI,Yes,4
+XM01471,2025-12-20,Hyderabad,26-35,Female,Kids,Toys,Lego Set,1,2999,0,2999,Store,Cash,Yes,3
+XM01472,2025-12-19,Chennai,26-35,Male,Colleagues,Electronics,Bluetooth Speaker,2,2499,15,4248,Store,UPI,Yes,4
+XM01473,2025-12-14,Pune,46-60,Female,Partner,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Store,UPI,No,5
+XM01474,2025-12-19,Delhi,36-45,Male,Kids,Personalized,Name Cushion,4,799,0,3196,Online,Cash,No,5
+XM01475,2025-12-19,Chennai,26-35,Male,Kids,Electronics,Smart Watch,1,3499,0,3499,Store,Cash,Yes,4
+XM01476,2025-12-08,Delhi,18-25,Male,Partner,Chocolates & Sweets,Cookies Jar,5,399,0,1995,Online,UPI,Yes,3
+XM01477,2025-12-19,Chennai,36-45,Male,Partner,Clothing,Santa Cap Set,1,299,15,254,Online,UPI,No,4
+XM01478,2025-12-22,Delhi,18-25,Male,Partner,Personalized,Engraved Keychain,2,299,0,598,Store,UPI,Yes,5
+XM01479,2025-12-20,Kolkata,36-45,Male,Friends,Books & Stationery,Art Kit,3,899,5,2562,Online,Card,No,4
+XM01480,2025-12-20,Mumbai,18-25,Male,Friends,Electronics,Bluetooth Speaker,2,2499,15,4248,Store,Cash,Yes,4
+XM01481,2025-12-19,Delhi,46-60,Female,Partner,Chocolates & Sweets,Cookies Jar,1,399,5,379,Store,Card,Yes,4
+XM01482,2025-12-14,Hyderabad,36-45,Male,Partner,Personalized,Photo Frame,3,699,10,1887,Store,Cash,Yes,4
+XM01483,2025-12-09,Bengaluru,36-45,Male,Partner,Home Decor,LED Fairy Lights,1,449,15,382,Online,UPI,Yes,4
+XM01484,2025-12-15,Hyderabad,36-45,Female,Kids,Home Decor,Scented Candles,1,599,15,509,Online,UPI,Yes,5
+XM01485,2025-12-17,Chennai,60+,Female,Kids,Toys,Lego Set,4,2999,5,11396,Online,UPI,No,5
+XM01486,2025-12-22,Mumbai,18-25,Male,Kids,Chocolates & Sweets,Chocolate Hamper,5,999,0,4995,Store,UPI,Yes,4
+XM01487,2025-12-08,Goa,18-25,Male,Colleagues,Chocolates & Sweets,Chocolate Hamper,1,999,5,949,Online,COD,Yes,5
+XM01488,2025-12-23,Bengaluru,36-45,Male,Colleagues,Electronics,Smart Watch,1,3499,10,3149,Online,UPI,No,5
+XM01489,2025-12-15,Delhi,60+,Female,Friends,Chocolates & Sweets,Chocolate Hamper,3,999,15,2547,Online,UPI,Yes,5
+XM01490,2025-12-06,Delhi,36-45,Male,Kids,Toys,Doll House,3,1999,10,5397,Online,COD,No,5
+XM01491,2025-12-19,Mumbai,36-45,Female,Partner,Clothing,Winter Scarf,3,699,5,1992,Store,UPI,Yes,4
+XM01492,2025-12-22,Bengaluru,26-35,Male,Friends,Clothing,Hoodie,2,1599,0,3198,Store,Card,Yes,5
+XM01493,2025-12-23,Bengaluru,36-45,Female,Kids,Toys,Teddy Bear,2,799,20,1278,Store,UPI,Yes,5
+XM01494,2025-12-12,Delhi,18-25,Female,Partner,Books & Stationery,Diary & Pen Set,3,499,20,1198,Store,UPI,Yes,4
+XM01495,2025-12-10,Bengaluru,18-25,Male,Partner,Electronics,Bluetooth Earbuds,3,1999,10,5397,Online,UPI,Yes,5
+XM01496,2025-12-19,Mumbai,26-35,Female,Kids,Toys,Teddy Bear,5,799,10,3596,Online,Card,Yes,5
+XM01497,2025-12-21,Chennai,18-25,Female,Kids,Chocolates & Sweets,Dry Fruit Box,1,1299,20,1039,Store,UPI,No,3
+XM01498,2025-12-22,Chennai,18-25,Female,Family,Electronics,Bluetooth Speaker,3,2499,15,6372,Store,UPI,Yes,5
+XM01499,2025-12-20,Bengaluru,60+,Male,Kids,Home Decor,Christmas Tree,1,2199,5,2089,Online,Cash,No,4
+XM01500,2025-12-05,Goa,18-25,Female,Family,Personalized,Name Cushion,1,799,10,719,Online,UPI,No,4
